@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-01-02",
+  "albumId": "refrac7ions-01",
+  "trackNumber": 2,
+  "title": "KAWAII♡めたもる交響曲",
+  "vocal": "I’m a Cutie Finder",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-01-02.txt",
+    "sha256": "20a0d62603cfc7b0f67f81703b0618bf5be1e0b89237c0d83e5a6de1e6b0355d",
+    "originalFile": "refrac7ions-01-02.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "Q는 영어 Question으로 들리며 답변의 A는 따로 읽지 않습니다. いいね는 감탄과 SNS 반응을 겸하도록 ‘좋아요’로 옮겼습니다.",
+    "涙塗れ는 위키의 로마자와 보유 음원 약 0분 51초의 발음이 달라, 음원에서 들리는 なみだまみれ를 유지했습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "Q1.KAWAIIとは？ A.七色のシンパシー",
+          "pronunciation": "퀘스천 원 카와이이토와 나나이로노 심파시이",
+          "translation": "질문 하나, 귀여움이란? 일곱 빛깔의 공감"
+        },
+        {
+          "number": 2,
+          "original": "Q2.と、言いますと？ A.予測不能トポロジー",
+          "pronunciation": "퀘스천 투 토 이이마스토 요소쿠 후노오 토포로지이",
+          "translation": "질문 둘, 그게 무슨 뜻이죠? 예측 불가 토폴로지"
+        },
+        {
+          "number": 3,
+          "original": "Q3.具体的に？ A.不可侵なヒストリー",
+          "pronunciation": "퀘스천 스리 구타이테키니 후카신나 히스토리이",
+          "translation": "질문 셋, 구체적으로는? 침범할 수 없는 역사"
+        },
+        {
+          "number": 4,
+          "original": "Q4.ちゃんと教えて！ A.しょーがない！",
+          "pronunciation": "퀘스천 포 챤토 오시에테 쇼오가나이",
+          "translation": "질문 넷, 제대로 알려 줘! 어쩔 수 없지!"
+        },
+        {
+          "number": 5,
+          "original": "I'm a Cutie Finder(よっしゃ　いくぞー！)",
+          "pronunciation": "아임 어 큐티 파인더 (욧샤 이쿠조오)",
+          "translation": "난 귀여움을 찾아내는 사람 (좋아, 가자!)"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 6,
+          "original": "し　し　し　森羅万象 KAWAII中毒(ふっ　ふー！)",
+          "pronunciation": "시 시 시 신라반쇼오 카와이이 추우도쿠 (훗 후우)",
+          "translation": "사, 사, 사, 삼라만상이 귀여움 중독 (훗 후!)"
+        },
+        {
+          "number": 7,
+          "original": "きゅ　きゅ　きゅ　吸引しちゃうぞ　きゅいんきゅいん",
+          "pronunciation": "큐 큐 큐 큐우인시챠우조 큐인큐인",
+          "translation": "쭉, 쭉, 쭉, 빨아들일 거야, 슈웅 슈웅"
+        },
+        {
+          "number": 8,
+          "original": "(はい！はい！)",
+          "pronunciation": "(하이 하이)",
+          "translation": "(하이! 하이!)"
+        },
+        {
+          "number": 9,
+          "original": "ぜ　ぜ　ぜ　前代未聞　めたもるふぉーぜ(ふっ　ふー！)",
+          "pronunciation": "제 제 제 젠다이미몬 메타모루포오제 (훗 후우)",
+          "translation": "저, 저, 저, 전대미문의 대변신 (훗 후!)"
+        },
+        {
+          "number": 10,
+          "original": "だ　だ　だ　大発見のオンパレード",
+          "pronunciation": "다 다 다 다이핫켄노 온파레에도",
+          "translation": "대, 대, 대, 대발견의 연속"
+        },
+        {
+          "number": 11,
+          "original": "(はい！はい！はい！はい！)",
+          "pronunciation": "(하이 하이 하이 하이)",
+          "translation": "(하이! 하이! 하이! 하이!)"
+        },
+        {
+          "number": 12,
+          "original": "な　な　な　なんてったって　とにかくもっと(ふっ　ふー！)",
+          "pronunciation": "나 나 나 난텟탓테 토니카쿠 못토 (훗 후우)",
+          "translation": "뭐, 뭐, 뭐, 뭐니 뭐니 해도 아무튼 좀 더 (훗 후!)"
+        },
+        {
+          "number": 13,
+          "original": "キミを　ふにゃふにゃ　ニヤニヤさせたいな",
+          "pronunciation": "키미오 후냐후냐 니야니야 사세타이나",
+          "translation": "네가 사르르 풀어져 실실 웃게 하고 싶어"
+        },
+        {
+          "number": 14,
+          "original": "KAWAIIパワーでわたし変幻自在(いぇーい！)",
+          "pronunciation": "카와이이 파와아데 와타시 헨겐지자이 (예에이)",
+          "translation": "귀여움의 힘으로 난 자유자재로 변신해 (예이!)"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 15,
+          "original": "にっちもさっちも片想い　かわいいね(いいね！)",
+          "pronunciation": "닛치모 삿치모 카타오모이 카와이이네 (이이네)",
+          "translation": "이도 저도 못 하는 짝사랑, 귀엽네 (좋아요!)"
+        },
+        {
+          "number": 16,
+          "original": "涙塗れ　ぐしゃぐしゃなサバイバー(いいね！)",
+          "pronunciation": "나미다마미레 구샤구샤나 사바이바아 (이이네)",
+          "translation": "눈물로 범벅이 돼 엉망진창인 생존자 (좋아요!)"
+        },
+        {
+          "number": 17,
+          "original": "アピれ　とことん　まずはスキンケア",
+          "pronunciation": "아피레 토코톤 마즈와 스킨케아",
+          "translation": "끝까지 어필해, 우선 피부 관리부터"
+        },
+        {
+          "number": 18,
+          "original": "遠回りでも　もーまんたい！(もーまんたい！)",
+          "pronunciation": "토오마와리데모 모오만타이 (모오만타이)",
+          "translation": "멀리 돌아가도 문제없어! (문제없어!)"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 19,
+          "original": "うんともすんとも空振り　かわいいね(いいね！)",
+          "pronunciation": "운토모 슨토모 카라부리 카와이이네 (이이네)",
+          "translation": "감감무소식에 헛스윙, 귀엽네 (좋아요!)"
+        },
+        {
+          "number": 20,
+          "original": "なんでもいいから　交わしたいキミとエンゲージ(いいね！)",
+          "pronunciation": "난데모 이이카라 카와시타이 키미토 엔게에지 (이이네)",
+          "translation": "뭐든 좋으니 너와 약속을 나누고 싶어 (좋아요!)"
+        },
+        {
+          "number": 21,
+          "original": "七転八倒でFIGHT！　猪突猛進なGIRL！",
+          "pronunciation": "싯텐밧토오데 파이트 초토츠모오신나 걸",
+          "translation": "몇 번을 나뒹굴어도 파이팅! 저돌맹진하는 소녀!"
+        },
+        {
+          "number": 22,
+          "original": "いい子いい子まだ？　おねがい！(おねがい！)",
+          "pronunciation": "이이코 이이코 마다 오네가이 (오네가이)",
+          "translation": "잘했다 잘했다, 아직이야? 부탁해! (부탁해!)"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 23,
+          "original": "みーつけたっ！みーつけたっ！みーつけたっ！",
+          "pronunciation": "미이츠케탓 미이츠케탓 미이츠케탓",
+          "translation": "찾았다! 찾았다! 찾았다!"
+        },
+        {
+          "number": 24,
+          "original": "(はい！はい！はい！)",
+          "pronunciation": "(하이 하이 하이)",
+          "translation": "(하이! 하이! 하이!)"
+        },
+        {
+          "number": 25,
+          "original": "みーつけたっ！みーつけたっ！みーつけたっ！",
+          "pronunciation": "미이츠케탓 미이츠케탓 미이츠케탓",
+          "translation": "찾았다! 찾았다! 찾았다!"
+        },
+        {
+          "number": 26,
+          "original": "(はい！はい！はい！)",
+          "pronunciation": "(하이 하이 하이)",
+          "translation": "(하이! 하이! 하이!)"
+        },
+        {
+          "number": 27,
+          "original": "みーつけたっ！(はい！はい！はい！)",
+          "pronunciation": "미이츠케탓 (하이 하이 하이)",
+          "translation": "찾았다! (하이! 하이! 하이!)"
+        },
+        {
+          "number": 28,
+          "original": "みーつけたっ！(はい！はい！はい！)",
+          "pronunciation": "미이츠케탓 (하이 하이 하이)",
+          "translation": "찾았다! (하이! 하이! 하이!)"
+        },
+        {
+          "number": 29,
+          "original": "みーつけたっ！みーつけたっ！(はい！はい！へんしん！)",
+          "pronunciation": "미이츠케탓 미이츠케탓 (하이 하이 헨신)",
+          "translation": "찾았다! 찾았다! (하이! 하이! 변신!)"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 30,
+          "original": "キモチは重なるファイナリー",
+          "pronunciation": "키모치와 카사나루 파이나리이",
+          "translation": "마침내 마음이 겹쳐져"
+        },
+        {
+          "number": 31,
+          "original": "いま　ぎゅ　ぎゅっと信じてる",
+          "pronunciation": "이마 규 귯토 신지테루",
+          "translation": "지금 꼭, 굳게 믿고 있어"
+        },
+        {
+          "number": 32,
+          "original": "こういう健気さがかわいい(はい！はい！はい！はい！)",
+          "pronunciation": "코오이우 케나게사가 카와이이 (하이 하이 하이 하이)",
+          "translation": "이런 기특한 모습이 귀여워 (하이! 하이! 하이! 하이!)"
+        },
+        {
+          "number": 33,
+          "original": "夢見がちなとこまでかわいすぎ！(いぇー！)",
+          "pronunciation": "유메미가치나 토코마데 카와이스기 (예에)",
+          "translation": "꿈꾸길 좋아하는 것까지 너무 귀여워! (예!)"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 34,
+          "original": "ほら、キミとわたしならバイナリーだね",
+          "pronunciation": "호라 키미토 와타시나라 바이나리이다네",
+          "translation": "봐, 너와 나라면 둘이 한 쌍이네"
+        },
+        {
+          "number": 35,
+          "original": "ぱっ　ぱっと繋がってく",
+          "pronunciation": "팟 팟토 츠나갓테쿠",
+          "translation": "팟, 순식간에 이어져 가"
+        },
+        {
+          "number": 36,
+          "original": "キミに気付かせたいかわいさ　みるみるうちにキャパ超え",
+          "pronunciation": "키미니 키즈카세타이 카와이사 미루미루 우치니 캬파고에",
+          "translation": "네가 알아줬으면 하는 귀여움이 눈 깜짝할 새 한도 초과"
+        },
+        {
+          "number": 37,
+          "original": "あいらびゅー",
+          "pronunciation": "아이 라뷰우",
+          "translation": "사랑해"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 38,
+          "original": "やばい！また既読すらつかない　信じたくない　やい　やい",
+          "pronunciation": "야바이 마타 키도쿠스라 츠카나이 신지타쿠나이 야이 야이",
+          "translation": "큰일이야! 또 읽음조차 안 떠, 믿고 싶지 않아, 야이 야이"
+        },
+        {
+          "number": 39,
+          "original": "脈ナシ濃厚　伝え切る前に諦めちゃいそう...",
+          "pronunciation": "먀쿠 나시 노오코오 츠타에키루 마에니 아키라메챠이소오",
+          "translation": "가망이 거의 없어, 다 전하기도 전에 포기할 것 같아…"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 40,
+          "original": "わあ！？急に止まった！",
+          "pronunciation": "와아 큐우니 토맛타",
+          "translation": "와아!? 갑자기 멈췄어!"
+        },
+        {
+          "number": 41,
+          "original": "なにこれ？なんなの？どうなっちゃうのぉ～！？",
+          "pronunciation": "나니 코레 난나노 도오 낫챠우노오",
+          "translation": "뭐야 이거? 뭔데? 어떻게 되는 거야~!?"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 42,
+          "original": "私なんかじゃ届くはずないと閉じ込めた想い",
+          "pronunciation": "와타시난카자 토도쿠 하즈 나이토 토지코메타 오모이",
+          "translation": "나 같은 애는 닿을 리 없다며 가둬 둔 마음"
+        },
+        {
+          "number": 43,
+          "original": "手を伸ばしても隙間をすり抜けるだけで",
+          "pronunciation": "테오 노바시테모 스키마오 스리누케루다케데",
+          "translation": "손을 뻗어도 틈새로 빠져나갈 뿐이라"
+        },
+        {
+          "number": 44,
+          "original": "君が最後にくれたあの言葉",
+          "pronunciation": "키미가 사이고니 쿠레타 아노 코토바",
+          "translation": "네가 마지막으로 내게 해 준 그 말"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 45,
+          "original": "「も～！ダメダメダメ！！なんかちがーう！",
+          "pronunciation": "모오 다메 다메 다메 난카 치가아우",
+          "translation": "“참! 안 돼 안 돼 안 돼!! 뭔가 달라!"
+        },
+        {
+          "number": 46,
+          "original": "この世界観、わたしっぽくなぁーい！」",
+          "pronunciation": "코노 세카이칸 와타싯포쿠 나아이",
+          "translation": "이런 세계관, 나답지 않아!”"
+        },
+        {
+          "number": 47,
+          "original": "がむしゃらで　ドタバタで　一方通行　なにが悪いんです？",
+          "pronunciation": "가무샤라데 도타바타데 잇포오츠우코오 나니가 와루인데스",
+          "translation": "앞뒤 안 보고 우당탕탕 나 혼자 직진하는 게 뭐가 나쁜데요?"
+        },
+        {
+          "number": 48,
+          "original": "(いぇーい！)",
+          "pronunciation": "(예에이)",
+          "translation": "(예이!)"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 49,
+          "original": "し　し　し　森羅万象　KAWAII中毒(ふっ　ふー！)",
+          "pronunciation": "시 시 시 신라반쇼오 카와이이 추우도쿠 (훗 후우)",
+          "translation": "사, 사, 사, 삼라만상이 귀여움 중독 (훗 후!)"
+        },
+        {
+          "number": 50,
+          "original": "きゅ　きゅ　きゅ　吸引しちゃうぞ　きゅいんきゅいん",
+          "pronunciation": "큐 큐 큐 큐우인시챠우조 큐인큐인",
+          "translation": "쭉, 쭉, 쭉, 빨아들일 거야, 슈웅 슈웅"
+        },
+        {
+          "number": 51,
+          "original": "(はい！はい！)",
+          "pronunciation": "(하이 하이)",
+          "translation": "(하이! 하이!)"
+        },
+        {
+          "number": 52,
+          "original": "ぜ　ぜ　ぜ　前代未聞　めたもるふぉーぜ(ふっ　ふー！)",
+          "pronunciation": "제 제 제 젠다이미몬 메타모루포오제 (훗 후우)",
+          "translation": "저, 저, 저, 전대미문의 대변신 (훗 후!)"
+        },
+        {
+          "number": 53,
+          "original": "だ　だ　だ　大発見のオンパレード",
+          "pronunciation": "다 다 다 다이핫켄노 온파레에도",
+          "translation": "대, 대, 대, 대발견의 연속"
+        },
+        {
+          "number": 54,
+          "original": "(はい！はい！はい！はい！)",
+          "pronunciation": "(하이 하이 하이 하이)",
+          "translation": "(하이! 하이! 하이! 하이!)"
+        },
+        {
+          "number": 55,
+          "original": "な　な　な　なんてったって　とにかくもっと(ふっ　ふー！)",
+          "pronunciation": "나 나 나 난텟탓테 토니카쿠 못토 (훗 후우)",
+          "translation": "뭐, 뭐, 뭐, 뭐니 뭐니 해도 아무튼 좀 더 (훗 후!)"
+        },
+        {
+          "number": 56,
+          "original": "キミを　ふにゃふにゃ　ニヤニヤさせたいな",
+          "pronunciation": "키미오 후냐후냐 니야니야 사세타이나",
+          "translation": "네가 사르르 풀어져 실실 웃게 하고 싶어"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 57,
+          "original": "KAWAIIパワーでわたし変幻自在",
+          "pronunciation": "카와이이 파와아데 와타시 헨겐지자이",
+          "translation": "귀여움의 힘으로 난 자유자재로 변신해"
+        },
+        {
+          "number": 58,
+          "original": "てんてこまいまい　てんてこまいまいビーム☆",
+          "pronunciation": "텐테코 마이마이 텐테코 마이마이 비이무",
+          "translation": "정신없이 빙빙, 정신없이 빙빙 빔☆"
+        },
+        {
+          "number": 59,
+          "original": "全キミ洗脳かいしー！",
+          "pronunciation": "젠키미 센노오 카이시이",
+          "translation": "너의 전부를 세뇌하기 시작!"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "lines": [
+        {
+          "number": 60,
+          "original": "Q5.KAWAIIとは？ A.無限大のエモーション",
+          "pronunciation": "퀘스천 파이브 카와이이토와 무겐다이나 에모오숀",
+          "translation": "질문 다섯, 귀여움이란? 무한한 감정"
+        },
+        {
+          "number": 61,
+          "original": "Q6.えっと、つまりは...？",
+          "pronunciation": "퀘스천 식스 엣토 츠마리와",
+          "translation": "질문 여섯, 음, 그러니까…?"
+        },
+        {
+          "number": 62,
+          "original": "A.キミにかわいいって言わせたいんです。",
+          "pronunciation": "키미니 카와이잇테 이와세타인데스",
+          "translation": "네 입에서 귀엽단 말이 나오게 하고 싶어요."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "lines": [
+        {
+          "number": 63,
+          "original": "やっぱっぱ　張り切ってくぞ！",
+          "pronunciation": "얏팟파 하리킷테쿠조",
+          "translation": "역시, 역시 힘차게 가자!"
+        },
+        {
+          "number": 64,
+          "original": "やっぱっぱ I'm a Cutie Finder(さいこー！いぇーい！)",
+          "pronunciation": "얏팟파 아임 어 큐티 파인더 (사이코오 예에이)",
+          "translation": "역시, 역시 난 귀여움을 찾아내는 사람 (최고! 예이!)"
+        }
+      ]
+    }
+  ]
+}

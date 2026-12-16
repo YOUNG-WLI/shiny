@@ -1,16 +1,25 @@
 # 가사 데이터 검토
 
-입력: 사용자가 작성한 `manual_input/*.txt`. 원문 파일은 수정하지 않았습니다.
+HOPEFUL FE@THERS는 기존 입력 원문을 유지했습니다. PJ: REFRAC7IONS는 음원 태그, 청취한 일부 구절과 짧은 발췌를 구분해 곡별로 출처를 표시했습니다. 미공개곡은 제외했습니다.
 
-발음은 원문과 괄호 속 지정 읽기에 근거한 한글 근사 표기이며 음원 대조는 하지 않았습니다. 영어 발음도 한글로 근사 표기했습니다. 한국어 번역은 비공식 문맥 번역입니다.
+줄 수는 사이트에 표시하는 분량입니다. 한글 발음은 근사 표기이며 한국어 번역은 비공식입니다.
 
-| 앨범 | 곡 수 | 가사 줄 수 | 검토 문서 |
-|---|---:|---:|---|
-| Team.Stella | 10 | 434 | [가사 검토](laca-25301.md) |
-| Team.Luna | 10 | 392 | [가사 검토](laca-25302.md) |
-| Team.Sol | 11 | 493 | [가사 검토](laca-25303.md) |
+| 시리즈 | 앨범·유닛 | 곡 수 | 가사 줄 수 | 검토 문서 |
+|---|---|---:|---:|---|
+| HOPEFUL FE@THERS | Team.Stella | 10 | 434 | [가사 검토](laca-25301.md) |
+| HOPEFUL FE@THERS | Team.Luna | 10 | 392 | [가사 검토](laca-25302.md) |
+| HOPEFUL FE@THERS | Team.Sol | 11 | 493 | [가사 검토](laca-25303.md) |
+| PJ: REFRAC7IONS | I’m a Cutie Finder | 3 | 154 | [가사 검토](refrac7ions-01.md) |
+| PJ: REFRAC7IONS | Fumage | 3 | 76 | [가사 검토](refrac7ions-02.md) |
+| PJ: REFRAC7IONS | Sonic Heart (and Signal) | 3 | 92 | [가사 검토](refrac7ions-03.md) |
+| PJ: REFRAC7IONS | ∑ Desire | 3 | 161 | [가사 검토](refrac7ions-04.md) |
+| PJ: REFRAC7IONS | ザ・ふたりトラベラー | 3 | 55 | [가사 검토](refrac7ions-05.md) |
+| PJ: REFRAC7IONS | 彼岸流 | 3 | 59 | [가사 검토](refrac7ions-06.md) |
+| PJ: REFRAC7IONS | No 1 feel alone | 2 | 2 | [가사 검토](refrac7ions-07.md) |
 
-총 **31곡 · 1319줄 · 324연**.
+총 **51곡 · 1918줄 · 486연**.
+
+[PJ: REFRAC7IONS 가창 파트 검토](parts.md)
 
 [곡별 검토 메모](notes.md)
 

@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-03-01",
+  "albumId": "refrac7ions-03",
+  "trackNumber": 1,
+  "title": "ボーダーレス・ノンストレス",
+  "vocal": "Sonic Heart (and Signal)",
+  "source": {
+    "type": "local-transcription",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-03-01.txt",
+    "sha256": "dc8b283ccf397d28c26602c65fa9ea5607d87ad7b3758f50cea1e6c899c291da",
+    "originalFile": "refrac7ions-03-01.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "MP3 태그에는 Oh Yeah!!가 중복되어 있어 보유 음원을 듣고 도입, 후렴, 끝부분을 옮겼습니다. 빠른 랩과 겹치는 추임새 등은 생략했습니다.",
+    "반복으로 들렸던 후렴은 どっかん과 六感의 각운입니다. 위키의 로마자와 歌ネット의 한자 표기를 대조해 고쳤습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "One, two, three, four！",
+          "pronunciation": "원 투 스리 포",
+          "translation": "하나, 둘, 셋, 넷!"
+        },
+        {
+          "number": 2,
+          "original": "飛べ！飛べ！",
+          "pronunciation": "토베 토베",
+          "translation": "날아! 날아!"
+        },
+        {
+          "number": 3,
+          "original": "ボーダーレス・ノンストレスで！",
+          "pronunciation": "보오다아레스 논스토레스데",
+          "translation": "경계도 스트레스도 없이!"
+        },
+        {
+          "number": 4,
+          "original": "(Hey！Hey！)",
+          "pronunciation": "(헤이 헤이)",
+          "translation": "(헤이! 헤이!)"
+        },
+        {
+          "number": 5,
+          "original": "これじゃつまんないね",
+          "pronunciation": "코레자 츠만나이네",
+          "translation": "이래선 재미없잖아"
+        },
+        {
+          "number": 6,
+          "original": "(Hey！Hey！)",
+          "pronunciation": "(헤이 헤이)",
+          "translation": "(헤이! 헤이!)"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 7,
+          "original": "生きにくい世の中で",
+          "pronunciation": "이키니쿠이 요노나카데",
+          "translation": "살기 팍팍한 세상에서"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 8,
+          "original": "教えてよ！",
+          "pronunciation": "오시에테요",
+          "translation": "가르쳐 줘!"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 9,
+          "original": "右左 前後ろ",
+          "pronunciation": "미기 히다리 마에 우시로",
+          "translation": "오른쪽 왼쪽, 앞뒤로"
+        },
+        {
+          "number": 10,
+          "original": "掻き乱せ いっせーの！",
+          "pronunciation": "카키미다세 잇세에노",
+          "translation": "휘저어 버려, 하나 둘!"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 11,
+          "original": "さあ 夢高らか",
+          "pronunciation": "사아 유메 타카라카",
+          "translation": "자, 꿈을 드높이"
+        },
+        {
+          "number": 12,
+          "original": "大声でせーの！",
+          "pronunciation": "오오고에데 세에노",
+          "translation": "큰 소리로 하나 둘!"
+        },
+        {
+          "number": 13,
+          "original": "どっかん！ 六感！",
+          "pronunciation": "돗칸 롯칸",
+          "translation": "펑! 육감!"
+        },
+        {
+          "number": 14,
+          "original": "研ぎ澄まして",
+          "pronunciation": "토기스마시테",
+          "translation": "날카롭게 벼려"
+        },
+        {
+          "number": 15,
+          "original": "フルボリュームで行け！",
+          "pronunciation": "후루보류우무데 이케",
+          "translation": "최대 음량으로 가!"
+        },
+        {
+          "number": 16,
+          "original": "掻き回せ ロックンロールで！",
+          "pronunciation": "카키마와세 롯쿤로오루데",
+          "translation": "휘저어 버려, 로큰롤로!"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 17,
+          "original": "飛べ (飛べ) 飛べ (飛べ)",
+          "pronunciation": "토베 (토베) 토베 (토베)",
+          "translation": "날아 (날아) 날아 (날아)"
+        },
+        {
+          "number": 18,
+          "original": "ボーダーレス・ノンストレスで！",
+          "pronunciation": "보오다아레스 논스토레스데",
+          "translation": "경계도 스트레스도 없이!"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 19,
+          "original": "よそ見はダメダメ",
+          "pronunciation": "요소미와 다메 다메",
+          "translation": "한눈팔면 안 돼, 안 돼"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 20,
+          "original": "咲き誇れ！",
+          "pronunciation": "사키호코레",
+          "translation": "활짝 피어라!"
+        },
+        {
+          "number": 21,
+          "original": "飛べ (飛べ) 飛べ (飛べ)",
+          "pronunciation": "토베 (토베) 토베 (토베)",
+          "translation": "날아 (날아) 날아 (날아)"
+        },
+        {
+          "number": 22,
+          "original": "ボーダーレス・ノンストレスで！",
+          "pronunciation": "보오다아레스 논스토레스데",
+          "translation": "경계도 스트레스도 없이!"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 23,
+          "original": "Wo oh oh Wo oh oh",
+          "pronunciation": "워 오 오 워 오 오",
+          "translation": "워 오 오 워 오 오"
+        },
+        {
+          "number": 24,
+          "original": "箍外せ！",
+          "pronunciation": "타가 하즈세",
+          "translation": "고삐를 풀어 버려!"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 25,
+          "original": "One, two, three, four！",
+          "pronunciation": "원 투 스리 포",
+          "translation": "하나, 둘, 셋, 넷!"
+        },
+        {
+          "number": 26,
+          "original": "さあ 夢高らか",
+          "pronunciation": "사아 유메 타카라카",
+          "translation": "자, 꿈을 드높이"
+        },
+        {
+          "number": 27,
+          "original": "大声でせーの！",
+          "pronunciation": "오오고에데 세에노",
+          "translation": "큰 소리로 하나 둘!"
+        },
+        {
+          "number": 28,
+          "original": "どっかん！ 六感！",
+          "pronunciation": "돗칸 롯칸",
+          "translation": "펑! 육감!"
+        },
+        {
+          "number": 29,
+          "original": "研ぎ澄まして",
+          "pronunciation": "토기스마시테",
+          "translation": "날카롭게 벼려"
+        },
+        {
+          "number": 30,
+          "original": "フルボリュームで行け！",
+          "pronunciation": "후루보류우무데 이케",
+          "translation": "최대 음량으로 가!"
+        },
+        {
+          "number": 31,
+          "original": "掻き回せ！",
+          "pronunciation": "카키마와세",
+          "translation": "휘저어 버려!"
+        },
+        {
+          "number": 32,
+          "original": "直球勝負！",
+          "pronunciation": "촛큐우 쇼오부",
+          "translation": "정면 승부!"
+        },
+        {
+          "number": 33,
+          "original": "怖くはないよ！",
+          "pronunciation": "코와쿠와 나이요",
+          "translation": "무섭지 않아!"
+        },
+        {
+          "number": 34,
+          "original": "ロックンロールで！",
+          "pronunciation": "롯쿤로오루데",
+          "translation": "로큰롤로!"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 35,
+          "original": "飛べ (飛べ) 飛べ (飛べ)",
+          "pronunciation": "토베 (토베) 토베 (토베)",
+          "translation": "날아 (날아) 날아 (날아)"
+        },
+        {
+          "number": 36,
+          "original": "ボーダーレス・ノンストレスで！",
+          "pronunciation": "보오다아레스 논스토레스데",
+          "translation": "경계도 스트레스도 없이!"
+        },
+        {
+          "number": 37,
+          "original": "(Hey！Hey！)",
+          "pronunciation": "(헤이 헤이)",
+          "translation": "(헤이! 헤이!)"
+        },
+        {
+          "number": 38,
+          "original": "これじゃつまんないね",
+          "pronunciation": "코레자 츠만나이네",
+          "translation": "이래선 재미없잖아"
+        },
+        {
+          "number": 39,
+          "original": "(Hey！Hey！)",
+          "pronunciation": "(헤이 헤이)",
+          "translation": "(헤이! 헤이!)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-02-02",
+  "albumId": "refrac7ions-02",
+  "trackNumber": 2,
+  "title": "Naraku",
+  "vocal": "Fumage",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-02-02.txt",
+    "sha256": "64a392dced456d3aff811a5cbe683a4d2fa3a0df8ee75c5e0ddd7668eeb2a561",
+    "originalFile": "refrac7ions-02-02.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "微笑う는 도입부에서 わらう로 들립니다. 午前24時는 원문 표현을 살렸습니다.",
+    "誘う의 위키 로마자는 izanau입니다. 보유 음원의 약 1분 32초에서 さそう로 들려 ‘사소우’를 유지했습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "不機嫌に微笑う救世主(メシア)",
+          "pronunciation": "후키겐니 와라우 메시아",
+          "translation": "언짢은 듯 웃는 메시아"
+        },
+        {
+          "number": 2,
+          "original": "ドレスのような鎧",
+          "pronunciation": "도레스노 요오나 요로이",
+          "translation": "드레스 같은 갑옷"
+        },
+        {
+          "number": 3,
+          "original": "闇が光　表は裏",
+          "pronunciation": "야미가 히카리 오모테와 우라",
+          "translation": "어둠이 빛이고 겉은 속"
+        },
+        {
+          "number": 4,
+          "original": "午前24時の覚醒",
+          "pronunciation": "고젠 니주우요지노 카쿠세이",
+          "translation": "오전 24시의 각성"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 5,
+          "original": "憂き雲　穴だらけの部屋",
+          "pronunciation": "우키구모 아나다라케노 헤야",
+          "translation": "시름 어린 구름, 구멍투성이 방"
+        },
+        {
+          "number": 6,
+          "original": "手招きする黒い霧",
+          "pronunciation": "테마네키스루 쿠로이 키리",
+          "translation": "손짓하는 검은 안개"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 7,
+          "original": "吸って吐いて　何処が底",
+          "pronunciation": "슷테 하이테 도코가 소코",
+          "translation": "들이쉬고 내쉬고, 어디가 바닥일까"
+        },
+        {
+          "number": 8,
+          "original": "静寂は斑(まだら)模様",
+          "pronunciation": "세이자쿠와 마다라모요오",
+          "translation": "고요는 얼룩무늬"
+        },
+        {
+          "number": 9,
+          "original": "沈む天国　ラビリンス　ただ抜け殻",
+          "pronunciation": "시즈무 텐고쿠 라비린스 타다 누케가라",
+          "translation": "가라앉는 천국, 미궁, 그저 빈 껍데기"
+        },
+        {
+          "number": 10,
+          "original": "飛び立つ魚　虚無　泳ぐ蛾",
+          "pronunciation": "토비타츠 사카나 쿄무 오요구 가",
+          "translation": "날아오르는 물고기, 허무, 헤엄치는 나방"
+        },
+        {
+          "number": 11,
+          "original": "酔えば都　さあ　奈落の世界へ",
+          "pronunciation": "요에바 미야코 사아 나라쿠노 세카이에",
+          "translation": "취하면 어디든 낙원, 자, 나락의 세계로"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 12,
+          "original": "葬り去られた神話",
+          "pronunciation": "호오무리사라레타 신와",
+          "translation": "역사 속에 묻혀 버린 신화"
+        },
+        {
+          "number": 13,
+          "original": "眩暈誘う　メロディ",
+          "pronunciation": "메마이 사소우 메로디",
+          "translation": "현기증을 부르는 멜로디"
+        },
+        {
+          "number": 14,
+          "original": "碧い毒　錆び付く牙",
+          "pronunciation": "아오이 도쿠 사비츠쿠 키바",
+          "translation": "푸른 독, 녹스는 송곳니"
+        },
+        {
+          "number": 15,
+          "original": "夢と悲劇の共生",
+          "pronunciation": "유메토 히게키노 쿄오세이",
+          "translation": "꿈과 비극의 공생"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 16,
+          "original": "鱗は剥がれ溶けた",
+          "pronunciation": "우로코와 하가레 토케타",
+          "translation": "비늘은 벗겨져 녹아 버렸어"
+        },
+        {
+          "number": 17,
+          "original": "すすり泣く　渦の中",
+          "pronunciation": "스스리나쿠 우즈노 나카",
+          "translation": "흐느껴 우는 소용돌이 속"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 18,
+          "original": "鈍色　引きずり込まれる",
+          "pronunciation": "니비이로 히키즈리코마레루",
+          "translation": "잿빛, 그 속으로 끌려 들어가"
+        },
+        {
+          "number": 19,
+          "original": "逆再生の蟻地獄",
+          "pronunciation": "갸쿠사이세이노 아리지고쿠",
+          "translation": "거꾸로 재생되는 개미지옥"
+        },
+        {
+          "number": 20,
+          "original": "召しませ　狂気のフルコース",
+          "pronunciation": "메시마세 쿄오키노 후루코오스",
+          "translation": "들어 보시지요, 광기의 풀코스"
+        },
+        {
+          "number": 21,
+          "original": "五里霧中　もはや道連れ",
+          "pronunciation": "고리무추우 모하야 미치즈레",
+          "translation": "오리무중, 이젠 길동무"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 22,
+          "original": "吸って吐いて　何処が底",
+          "pronunciation": "슷테 하이테 도코가 소코",
+          "translation": "들이쉬고 내쉬고, 어디가 바닥일까"
+        },
+        {
+          "number": 23,
+          "original": "静寂は斑(まだら)模様",
+          "pronunciation": "세이자쿠와 마다라모요오",
+          "translation": "고요는 얼룩무늬"
+        },
+        {
+          "number": 24,
+          "original": "沈む天国　ラビリンス　ただ抜け殻",
+          "pronunciation": "시즈무 텐고쿠 라비린스 타다 누케가라",
+          "translation": "가라앉는 천국, 미궁, 그저 빈 껍데기"
+        },
+        {
+          "number": 25,
+          "original": "飛び立つ魚　虚無　泳ぐ蛾",
+          "pronunciation": "토비타츠 사카나 쿄무 오요구 가",
+          "translation": "날아오르는 물고기, 허무, 헤엄치는 나방"
+        },
+        {
+          "number": 26,
+          "original": "酔えば都　さあ　奈落の世界へ",
+          "pronunciation": "요에바 미야코 사아 나라쿠노 세카이에",
+          "translation": "취하면 어디든 낙원, 자, 나락의 세계로"
+        }
+      ]
+    }
+  ]
+}

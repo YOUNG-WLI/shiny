@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-03-02",
+  "albumId": "refrac7ions-03",
+  "trackNumber": 2,
+  "title": "Oh Yeah!!",
+  "vocal": "Sonic Heart (and Signal)",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-03-02.txt",
+    "sha256": "0b304483ff610b472986df0af12b9ffa6b790e0895710ee5f26afe555cf6c4bf",
+    "originalFile": "refrac7ions-03-02.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "眼裏는 まなうら로 들립니다. 証明은 무대를 밝히는 照明과 소리가 같습니다.",
+    "동일한 가사가 다른 트랙 태그에도 있어 이 곡의 파일만 사용했습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 2,
+          "original": "立ち止まる理由はないのさ",
+          "pronunciation": "타치도마루 리유우와 나이노사",
+          "translation": "멈춰 설 이유는 없어"
+        },
+        {
+          "number": 3,
+          "original": "私が　声の限り　歌う限り",
+          "pronunciation": "와타시가 코에노 카기리 우타우 카기리",
+          "translation": "내가 목청껏 노래하는 한"
+        },
+        {
+          "number": 4,
+          "original": "“見たことない景色　迎えに行こう”",
+          "pronunciation": "미타 코토 나이 케시키 무카에니 이코오",
+          "translation": "“본 적 없는 풍경을 맞으러 가자”"
+        },
+        {
+          "number": 5,
+          "original": "騒ぎ出すこの胸がうるさい",
+          "pronunciation": "사와기다스 코노 무네가 우루사이",
+          "translation": "술렁이기 시작한 이 가슴이 시끄러워"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 6,
+          "original": "ワクワクに飛び込んで",
+          "pronunciation": "와쿠와쿠니 토비콘데",
+          "translation": "설렘 속으로 뛰어들어"
+        },
+        {
+          "number": 7,
+          "original": "ドライヴはフルテンで",
+          "pronunciation": "도라이부와 후루텐데",
+          "translation": "드라이브는 최대로 올리고"
+        },
+        {
+          "number": 8,
+          "original": "揺らせこのステージを",
+          "pronunciation": "유라세 코노 스테에지오",
+          "translation": "흔들어 봐, 이 무대를"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 9,
+          "original": "ときめく瞬間は待ってくんない",
+          "pronunciation": "토키메쿠 슌칸와 맛테쿤나이",
+          "translation": "가슴 뛰는 순간은 기다려 주지 않아"
+        },
+        {
+          "number": 10,
+          "original": "(ドキドキはもう止めらんないの)",
+          "pronunciation": "(도키도키와 모오 토메란나이노)",
+          "translation": "(두근거림은 이제 멈출 수 없어)"
+        },
+        {
+          "number": 11,
+          "original": "さあ息を吸って",
+          "pronunciation": "사아 이키오 슷테",
+          "translation": "자, 숨을 들이쉬고"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 12,
+          "original": "いくよ　せーの",
+          "pronunciation": "이쿠요 세에노",
+          "translation": "간다, 하나 둘"
+        },
+        {
+          "number": 13,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 14,
+          "original": "思うまま叫んで",
+          "pronunciation": "오모우 마마 사켄데",
+          "translation": "마음 가는 대로 외쳐"
+        },
+        {
+          "number": 15,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 16,
+          "original": "このハート捕まえなきゃね",
+          "pronunciation": "코노 하아토 츠카마에나캬네",
+          "translation": "이 마음을 붙잡아야지"
+        },
+        {
+          "number": 17,
+          "original": "Are you ready？　地球を蹴り",
+          "pronunciation": "아 유 레디 치큐우오 케리",
+          "translation": "준비됐어? 지구를 박차고"
+        },
+        {
+          "number": 18,
+          "original": "メロディよ　飛んでいけ",
+          "pronunciation": "메로디요 톤데이케",
+          "translation": "멜로디여, 날아가라"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 19,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 20,
+          "original": "身体を置き去って",
+          "pronunciation": "카라다오 오키삿테",
+          "translation": "몸은 뒤에 남겨 둔 채"
+        },
+        {
+          "number": 21,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 22,
+          "original": "ただ君のど真ん中へ",
+          "pronunciation": "타다 키미노 도만나카에",
+          "translation": "오직 네 한가운데로"
+        },
+        {
+          "number": 23,
+          "original": "辿り着いた君と叫ぶよ　Oh Yeah！！ Yeah！！",
+          "pronunciation": "타도리츠이타 키미토 사케부요 오 예 예",
+          "translation": "마침내 만난 너와 외칠게, 오 예!! 예!!"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 24,
+          "original": "立ち上がる理由の在処に",
+          "pronunciation": "타치아가루 리유우노 아리카니",
+          "translation": "다시 일어설 이유가 어디 있는지"
+        },
+        {
+          "number": 25,
+          "original": "迷ってしまわないように",
+          "pronunciation": "마욧테 시마와나이 요오니",
+          "translation": "헤매지 않도록"
+        },
+        {
+          "number": 26,
+          "original": "此処に歌うよ",
+          "pronunciation": "코코니 우타우요",
+          "translation": "여기서 노래할게"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 27,
+          "original": "ヘッドフォンで蓋をした日常の空白の",
+          "pronunciation": "헷도폰데 후타오 시타 니치조오노 쿠우하쿠노",
+          "translation": "헤드폰으로 덮어 둔 일상의 빈틈 속"
+        },
+        {
+          "number": 28,
+          "original": "眼裏にステージを",
+          "pronunciation": "마나우라니 스테에지오",
+          "translation": "감은 눈 안쪽에 무대를"
+        },
+        {
+          "number": 29,
+          "original": "照らし出す　たったひとつの証明",
+          "pronunciation": "테라시다스 탓타 히토츠노 쇼오메이",
+          "translation": "밝혀 주는 단 하나의 증명"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 30,
+          "original": "止まない心臓　ダイナモにして",
+          "pronunciation": "야마나이 신조오 다이나모니 시테",
+          "translation": "멈추지 않는 심장을 발전기 삼아"
+        },
+        {
+          "number": 31,
+          "original": "ビートに任せ　さあ",
+          "pronunciation": "비이토니 마카세 사아",
+          "translation": "비트에 몸을 맡겨, 자"
+        },
+        {
+          "number": 32,
+          "original": "叫べ　Oh Yeah！！",
+          "pronunciation": "사케베 오 예",
+          "translation": "외쳐, 오 예!!"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 33,
+          "original": "言葉にさえなれない気持ちは(気持ちは)",
+          "pronunciation": "코토바니사에 나레나이 키모치와 (키모치와)",
+          "translation": "말조차 되지 못한 마음은 (마음은)"
+        },
+        {
+          "number": 34,
+          "original": "喉の奥でずっと待ってる",
+          "pronunciation": "노도노 오쿠데 즛토 맛테루",
+          "translation": "목 안쪽에서 줄곧 기다리고 있어"
+        },
+        {
+          "number": 35,
+          "original": "君の合図を　君と出会う日を",
+          "pronunciation": "키미노 아이즈오 키미토 데아우 히오",
+          "translation": "네 신호를, 너와 만날 날을"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 36,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 37,
+          "original": "飛べる羽根は無くても",
+          "pronunciation": "토베루 하네와 나쿠테모",
+          "translation": "날아갈 날개는 없어도"
+        },
+        {
+          "number": 38,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 39,
+          "original": "音符になって飛んでいくから",
+          "pronunciation": "온푸니 낫테 톤데이쿠카라",
+          "translation": "음표가 되어 날아갈 테니까"
+        },
+        {
+          "number": 40,
+          "original": "突き抜けろ　最大スピードで",
+          "pronunciation": "츠키누케로 사이다이 스피이도데",
+          "translation": "뚫고 나가, 최고 속도로"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 41,
+          "original": "いくよ　せーの",
+          "pronunciation": "이쿠요 세에노",
+          "translation": "간다, 하나 둘"
+        },
+        {
+          "number": 42,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 43,
+          "original": "思うまま叫んで",
+          "pronunciation": "오모우 마마 사켄데",
+          "translation": "마음 가는 대로 외쳐"
+        },
+        {
+          "number": 44,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 45,
+          "original": "このハート捕まえなきゃね",
+          "pronunciation": "코노 하아토 츠카마에나캬네",
+          "translation": "이 마음을 붙잡아야지"
+        },
+        {
+          "number": 46,
+          "original": "Are you ready？　地球を蹴り",
+          "pronunciation": "아 유 레디 치큐우오 케리",
+          "translation": "준비됐어? 지구를 박차고"
+        },
+        {
+          "number": 47,
+          "original": "メロディよ　飛んでいけ",
+          "pronunciation": "메로디요 톤데이케",
+          "translation": "멜로디여, 날아가라"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 48,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 49,
+          "original": "身体を置き去って",
+          "pronunciation": "카라다오 오키삿테",
+          "translation": "몸은 뒤에 남겨 둔 채"
+        },
+        {
+          "number": 50,
+          "original": "(Oh Yeah！！)",
+          "pronunciation": "(오 예)",
+          "translation": "(오 예!!)"
+        },
+        {
+          "number": 51,
+          "original": "ただ君のど真ん中へ",
+          "pronunciation": "타다 키미노 도만나카에",
+          "translation": "오직 네 한가운데로"
+        },
+        {
+          "number": 52,
+          "original": "辿り着いた君と叫ぶよ　Oh Yeah！！",
+          "pronunciation": "타도리츠이타 키미토 사케부요 오 예",
+          "translation": "마침내 만난 너와 외칠게, 오 예!!"
+        }
+      ]
+    }
+  ]
+}

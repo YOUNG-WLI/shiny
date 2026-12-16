@@ -14,6 +14,7 @@
   <a class="skip-link" href="#lyrics">가사로 바로 가기</a>
   <header class="site-header">
     <p class="site-name">한 소절</p>
+    <nav id="series-picker" aria-label="시리즈 선택"></nav>
     <div class="song-picker">
       <label for="song-select">곡 선택</label>
       <select id="song-select" disabled><option>곡을 불러오는 중…</option></select>
@@ -35,6 +36,27 @@
       <p id="song-album"></p>
       <h1 id="song-title" lang="ja"></h1>
       <p id="song-vocal" lang="ja"></p>
+      <p id="song-source" hidden>
+        <span></span>
+        <a id="primary-source" target="_blank" rel="noopener noreferrer"></a>
+        <a id="wiki-source" target="_blank" rel="noopener noreferrer" hidden>로마자·영어 번역 · Project iM@S</a>
+      </p>
+      <div id="part-view" hidden>
+        <div class="part-tools">
+          <label><input type="checkbox" id="part-toggle" aria-controls="lyrics"> 파트 색상</label>
+          <button type="button" id="part-info" aria-expanded="false" aria-controls="part-details">
+            <span id="part-count"></span> · 기준과 출처
+          </button>
+        </div>
+        <div id="part-details" hidden>
+          <div id="part-members"></div>
+          <p>이름 옆의 점은 아이돌의 고유색입니다. 가사는 흰 바탕에서 읽기 좋게 색을 조정했습니다.
+            함께 부르면 이름을 나란히, 순서대로 부르면 화살표로 표시합니다.</p>
+          <p id="part-note"></p>
+          <div id="part-links"></div>
+        </div>
+      </div>
+      <p id="part-unavailable" hidden>이 곡의 파트는 아직 확인하지 못했습니다.</p>
     </header>
     <div id="load-error" role="alert" hidden>곡 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.</div>
     <article id="lyrics" aria-label="일본어 원문, 한글 발음, 한국어 번역" tabindex="-1"></article>
@@ -44,7 +66,7 @@
       <a id="next-song" hidden>다음 곡 →</a>
     </nav>
   </main>
-  <footer><a href="#" id="back-to-top">맨 위로 ↑</a><p>한 소절 · HOPEFUL FE@THERS</p></footer>
+  <footer><a href="#" id="back-to-top">맨 위로 ↑</a><p>한 소절 · <span id="series-name"></span></p></footer>
   <p id="status" class="sr-only" role="status"></p>
   <noscript><p class="noscript">가사를 보려면 브라우저에서 JavaScript를 켜주세요.</p></noscript>
 </body>

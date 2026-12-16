@@ -1,12 +1,34 @@
 # 한 소절
 
-샤이니 컬러즈 HOPEFUL FE@THERS 31곡의 일본어 원문, 한글 발음, 한국어 번역을 함께 읽는 정적 웹사이트입니다.
+샤이니 컬러즈의 일본어 가사, 한글 발음, 한국어 번역을 함께 읽는 정적 웹사이트입니다. 화면 위에서 HOPEFUL FE@THERS 31곡과 PJ: REFRAC7IONS 20곡을 전환합니다.
+
+## PJ: REFRAC7IONS
+
+2026년 12월 16일 기준으로 [유닛별 곡 목록](data/refrac7ions.json)에 싱글 14곡과 미리듣기가 공개된 신곡 6곡을 기록했습니다. 싱글의 게임 버전과 반주는 중복 수록하지 않았습니다. 03은 유닛의 세 번째 곡을 가리킵니다. No 1 feel alone의 세 번째 곡은 미공개로 표시하고 곡 수와 이동 대상에서 제외했습니다.
+
+| 유닛 | 01 | 02 | 03 |
+|---|---|---|---|
+| [I’m a Cutie Finder](data/review/refrac7ions-01.md) | 음원 태그 | 음원 태그 | [キミ恋Cue世主♡](https://www.youtube.com/watch?v=umyvkJ2is4I) |
+| [Fumage](data/review/refrac7ions-02.md) | 음원 태그 | 음원 태그 | [Monad](https://www.youtube.com/watch?v=pBRaeYBlwpk) |
+| [Sonic Heart (and Signal)](data/review/refrac7ions-03.md) | 청취 일부 | 음원 태그 | [完全上昇DAYS](https://www.youtube.com/watch?v=6eklCeWdotc) |
+| [∑ Desire](data/review/refrac7ions-04.md) | 음원 태그 | 음원 태그 | [Broken Halo](https://www.youtube.com/watch?v=ZSzA8EKbFTM) |
+| [ザ・ふたりトラベラー](data/review/refrac7ions-05.md) | 청취 일부 | 청취 일부 | [ロンリー・デイト水性白書](https://www.youtube.com/watch?v=uC8bq3u1ScU) |
+| [彼岸流](data/review/refrac7ions-06.md) | 청취 일부 | 청취 일부 | [還り水-KAERIMIZU-](https://www.youtube.com/watch?v=A0vFI9nPuHw) |
+| [No 1 feel alone](data/review/refrac7ions-07.md) | 한 소절 | 한 소절 | 미공개 |
+
+싱글 14곡에는 歌ネット의 전체 가사와 Project iM@S Wiki의 일본어·로마자·영어 번역 표를 연결했습니다. [유닛별 검토 문서](data/review/README.md)에서 대조 당시의 위키 판도 열 수 있습니다. 신곡은 공식 미리듣기에서 한 소절씩 골라 들리는 대로 적고 해당 구간으로 연결했습니다. 청취본은 일부 구간을 생략했고 한자 표기와 발음에 추정이 포함됩니다. 원본 음원은 배포 파일에 포함되지 않습니다.
+
+## 아이돌별 파트 색상
+
+PJ: REFRAC7IONS에서 **파트 색상**을 켜면 가창자가 바뀔 때 이름과 [아이돌 고유색](https://imas-db.jp/misc/color.html)이 보입니다. 일본어, 한글 발음, 한국어 번역은 흰 바탕에서 읽기 좋게 색의 밝기를 조정했습니다. 여러 명이 함께 부를 때는 이름을 나란히 표시하고 전원 합창은 ‘전원’으로 표시합니다. 한 줄에서 파트가 바뀌면 이름 사이의 화살표와 구절별 색으로 순서를 확인할 수 있습니다.
+
+싱글 14곡에 수록된 가사 일부 또는 전체에 적용했습니다. **기준과 출처**를 열면 해당 유닛의 색과 참고한 자료를 확인할 수 있습니다. 팬 자료와 음원·MV를 대조한 비공식 배정입니다. 자료가 엇갈리는 줄과 청취 추정은 별도로 표시하고 미확인 구절은 검정으로 유지했습니다. 세 번째 곡 6개는 미리듣기 한 소절의 담당을 확인하지 못했습니다. [곡별 근거와 미확인 줄](data/review/parts.md)을 참고하세요.
 
 ## 화면
 
-- 흰색 배경, 중앙 정렬, 원문·발음·번역 모두 같은 16px 검은색 볼드체
-- 줄별 버튼이나 강조 없이 원문의 연 구분만 여백으로 표시
-- 앨범별 곡 선택, 이전·다음 곡, 주소의 곡 ID로 직접 이동
+- 흰색 배경, 중앙 정렬, 원문·발음·번역 모두 같은 16px 볼드체
+- 파트 색상을 끄면 이름 표시가 사라지고 원래의 검은색 가사와 연 구분을 유지합니다. HOPEFUL FE@THERS는 기존 표시 방식을 그대로 사용합니다.
+- 시리즈 안에서 앨범·유닛별 곡 선택과 이전·다음 곡 이동. 주소에 곡 ID를 붙여 직접 열 수 있습니다. 예를 들어 `index.html#refrac7ions-02-01`은 Fumage의 Karma를 엽니다.
 - 보기 설정에서 세 종류의 가사를 켜고 끄거나 글자 크기를 함께 조절
 - 현재 기기의 마지막 곡과 보기 설정 저장
 
@@ -47,6 +69,7 @@ python scripts/validate_lyrics.py --write-review
 
 - [데이터 설명](data/README.md)
 - [앨범별 가사 검토](data/review/README.md)
+- [PJ 가창 파트 검토](data/review/parts.md)
 - [읽기·해석 검토 메모](data/review/notes.md)
 
-개발용 브라우저 검증은 `python scripts/verify_ui.py`로 실행합니다. Chrome과 `.tools/python`에 설치된 `websocket-client`가 필요합니다. 31곡 전체의 원문 대응, 동일한 글자 스타일, 표시 설정, 모바일 화면과 로컬 파일 접근을 확인합니다.
+개발용 브라우저 검증은 `python scripts/verify_ui.py`로 실행합니다. Chrome과 `.tools/python`에 설치된 `websocket-client`가 필요합니다. 두 시리즈의 모든 곡을 열어 원문 대응, 이동 순서, 미공개곡 제외, 출처 표시, 글자 스타일, 보기 설정, 모바일 화면과 로컬 파일 접근을 확인합니다.

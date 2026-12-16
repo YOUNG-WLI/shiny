@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-06-01",
+  "albumId": "refrac7ions-06",
+  "trackNumber": 1,
+  "title": "散花-sanka-",
+  "vocal": "彼岸流",
+  "source": {
+    "type": "local-transcription",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-06-01.txt",
+    "sha256": "c18e49bbca951e9d51683e87cae06e9772f5d8ef9155527f97148e4610d0afcb",
+    "originalFile": "refrac7ions-06-01.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 음원의 절과 후렴 일부를 옮겼습니다. 明日는 あす, 艶色는 あでいろ로 읽었습니다.",
+    "위키와 歌ネット를 참고해 약 40초, 1분 30초의 연결 어미와 꿈에 관한 표현을 바로잡았습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "花と咲け 闇綻び",
+          "pronunciation": "하나토 사케 야미 호코로비",
+          "translation": "꽃으로 피어라, 어둠이 풀리며"
+        },
+        {
+          "number": 2,
+          "original": "過ぎゆく日々",
+          "pronunciation": "스기유쿠 히비",
+          "translation": "흘러가는 나날"
+        },
+        {
+          "number": 3,
+          "original": "縋るように 胸を染めゆく",
+          "pronunciation": "스가루 요오니 무네오 소메유쿠",
+          "translation": "매달리듯 가슴을 물들여 가네"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 4,
+          "original": "儚さ纏う遠い空",
+          "pronunciation": "하카나사 마토우 토오이 소라",
+          "translation": "덧없음을 두른 먼 하늘"
+        },
+        {
+          "number": 5,
+          "original": "星のしずくは降らずに",
+          "pronunciation": "호시노 시즈쿠와 후라즈니",
+          "translation": "별의 이슬은 내리지 않고"
+        },
+        {
+          "number": 6,
+          "original": "この手が憂いてる",
+          "pronunciation": "코노 테가 우레이테루",
+          "translation": "이 손이 시름에 잠겨 있네"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 7,
+          "original": "ゆらゆら 駆けゆく 駆け抜ける",
+          "pronunciation": "유라유라 카케유쿠 카케누케루",
+          "translation": "하늘하늘 달려가네, 달려 나가네"
+        },
+        {
+          "number": 8,
+          "original": "明日へと 明日までと",
+          "pronunciation": "아스에토 아스마데토",
+          "translation": "내일을 향해, 내일까지라며"
+        },
+        {
+          "number": 9,
+          "original": "行方も知らぬのなら 迷えばいい",
+          "pronunciation": "유쿠에모 시라누노나라 마요에바 이이",
+          "translation": "갈 곳도 모른다면 헤매도 좋아"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 10,
+          "original": "花と咲け たそがれの世",
+          "pronunciation": "하나토 사케 타소가레노 요",
+          "translation": "꽃으로 피어라, 황혼의 세상에서"
+        },
+        {
+          "number": 11,
+          "original": "艶色失うとしても",
+          "pronunciation": "아데이로 우시나우토 시테모",
+          "translation": "고운 빛깔을 잃는다 해도"
+        },
+        {
+          "number": 12,
+          "original": "ああ 薫れるまま",
+          "pronunciation": "아아 카오레루 마마",
+          "translation": "아아, 향기를 머금은 채"
+        },
+        {
+          "number": 13,
+          "original": "今と咲け",
+          "pronunciation": "이마토 사케",
+          "translation": "지금이란 듯 피어라"
+        },
+        {
+          "number": 14,
+          "original": "揺れる空に ひとひら散りぬるを",
+          "pronunciation": "유레루 소라니 히토히라 치리누루오",
+          "translation": "흔들리는 하늘에 한 잎 져 버리거늘"
+        },
+        {
+          "number": 15,
+          "original": "夜を行け 舞い上がれ",
+          "pronunciation": "요루오 유케 마이아가레",
+          "translation": "밤을 헤치고 가라, 날아올라라"
+        },
+        {
+          "number": 16,
+          "original": "止まぬ風に枯れる",
+          "pronunciation": "야마누 카제니 카레루",
+          "translation": "그치지 않는 바람에 시들어 가는"
+        },
+        {
+          "number": 17,
+          "original": "この朽ち狂う花びらでも",
+          "pronunciation": "코노 쿠치쿠루우 하나비라데모",
+          "translation": "미친 듯이 스러지는 이 꽃잎이라도"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 18,
+          "original": "仰ぐ雲に 片手翳して",
+          "pronunciation": "아오구 쿠모니 카타테 카자시테",
+          "translation": "올려다본 구름에 한 손을 뻗어"
+        },
+        {
+          "number": 19,
+          "original": "引き寄せ合う運命",
+          "pronunciation": "히키요세아우 운메이",
+          "translation": "서로를 끌어당기는 운명"
+        },
+        {
+          "number": 20,
+          "original": "因果の糸結びて",
+          "pronunciation": "인가노 이토 무스비테",
+          "translation": "인과의 실을 맺고"
+        },
+        {
+          "number": 21,
+          "original": "見し夢 貴方は誰ぞ",
+          "pronunciation": "미시 유메 아나타와 다레조",
+          "translation": "꿈속에서 본 그대는 누구인가"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 22,
+          "original": "朝の音 現は空を偽り",
+          "pronunciation": "아사노 오토 우츠츠와 소라오 이츠와리",
+          "translation": "아침의 소리, 현실은 하늘을 속이고"
+        },
+        {
+          "number": 23,
+          "original": "染める赤",
+          "pronunciation": "소메루 아카",
+          "translation": "물들이는 붉은빛"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 24,
+          "original": "その時を待つ背中",
+          "pronunciation": "소노 토키오 마츠 세나카",
+          "translation": "그때를 기다리는 뒷모습"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 25,
+          "original": "ここで咲け たそがれても",
+          "pronunciation": "코코데 사케 타소가레테모",
+          "translation": "여기서 피어라, 해가 저물어도"
+        },
+        {
+          "number": 26,
+          "original": "群青を求めたとしても",
+          "pronunciation": "군조오오 모토메타토 시테모",
+          "translation": "군청빛을 갈구한다 해도"
+        },
+        {
+          "number": 27,
+          "original": "ああ 満ちないまま",
+          "pronunciation": "아아 미치나이 마마",
+          "translation": "아아, 채워지지 않은 채"
+        },
+        {
+          "number": 28,
+          "original": "いつか果てる",
+          "pronunciation": "이츠카 하테루",
+          "translation": "언젠가 다하리라"
+        },
+        {
+          "number": 29,
+          "original": "全ては果ててゆく",
+          "pronunciation": "스베테와 하테테유쿠",
+          "translation": "모든 것이 끝을 향해 가네"
+        },
+        {
+          "number": 30,
+          "original": "なら一度 舞い上がれ",
+          "pronunciation": "나라 이치도 마이아가레",
+          "translation": "그렇다면 한 번 날아올라라"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 31,
+          "original": "ひらひら舞い上がれ",
+          "pronunciation": "히라히라 마이아가레",
+          "translation": "팔랑팔랑 날아올라라"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 32,
+          "original": "夜の帳 破りながら",
+          "pronunciation": "요루노 토바리 야부리나가라",
+          "translation": "밤의 장막을 찢으며"
+        },
+        {
+          "number": 33,
+          "original": "今を生きよ 刹那な夢",
+          "pronunciation": "이마오 이키요 세츠나나 유메",
+          "translation": "지금을 살아라, 찰나의 꿈이여"
+        },
+        {
+          "number": 34,
+          "original": "美しくあれ",
+          "pronunciation": "우츠쿠시쿠 아레",
+          "translation": "아름다워라"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 35,
+          "original": "花と咲け たそがれの世",
+          "pronunciation": "하나토 사케 타소가레노 요",
+          "translation": "꽃으로 피어라, 황혼의 세상에서"
+        },
+        {
+          "number": 36,
+          "original": "艶色失うとしても",
+          "pronunciation": "아데이로 우시나우토 시테모",
+          "translation": "고운 빛깔을 잃는다 해도"
+        },
+        {
+          "number": 37,
+          "original": "ああ 薫れるまま",
+          "pronunciation": "아아 카오레루 마마",
+          "translation": "아아, 향기를 머금은 채"
+        },
+        {
+          "number": 38,
+          "original": "今と咲け",
+          "pronunciation": "이마토 사케",
+          "translation": "지금이란 듯 피어라"
+        },
+        {
+          "number": 39,
+          "original": "揺れる空に ひとひら散りぬるを",
+          "pronunciation": "유레루 소라니 히토히라 치리누루오",
+          "translation": "흔들리는 하늘에 한 잎 져 버리거늘"
+        },
+        {
+          "number": 40,
+          "original": "夜を行け 舞い上がれ",
+          "pronunciation": "요루오 유케 마이아가레",
+          "translation": "밤을 헤치고 가라, 날아올라라"
+        },
+        {
+          "number": 41,
+          "original": "止まぬ風に枯れる",
+          "pronunciation": "야마누 카제니 카레루",
+          "translation": "그치지 않는 바람에 시들어 가는"
+        },
+        {
+          "number": 42,
+          "original": "この朽ち狂う花びらでも",
+          "pronunciation": "코노 쿠치쿠루우 하나비라데모",
+          "translation": "미친 듯이 스러지는 이 꽃잎이라도"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 43,
+          "original": "ほら 全ては あゝ 諸行無常",
+          "pronunciation": "호라 스베테와 아아 쇼교오무조오",
+          "translation": "보아라, 모든 것이 아아, 제행무상"
+        },
+        {
+          "number": 44,
+          "original": "枯れてゆく",
+          "pronunciation": "카레테유쿠",
+          "translation": "시들어 가네"
+        },
+        {
+          "number": 45,
+          "original": "ほら 私は あゝ 諸行無常",
+          "pronunciation": "호라 와타시와 아아 쇼교오무조오",
+          "translation": "보아라, 나 또한 아아, 제행무상"
+        },
+        {
+          "number": 46,
+          "original": "咲いた",
+          "pronunciation": "사이타",
+          "translation": "피어났어"
+        }
+      ]
+    }
+  ]
+}

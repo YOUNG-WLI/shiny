@@ -13,6 +13,7 @@ import threading
 import time
 import urllib.request
 from pathlib import Path
+from catalog import albums, track_id
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / '.tools/python'))
@@ -25,6 +26,17 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
 
 
 def run():
+    expected = {}
+    for series, album in albums():
+        group = expected.setdefault(series, {'ids': [], 'pending': 0, 'lines': 0, 'wiki': {}})
+        group['pending'] += len(album.get('unreleased', []))
+        for track in album['tracks']:
+            group['ids'].append(track_id(album, track))
+            if 'wikiUrl' in track:
+                group['wiki'][track_id(album, track)] = track['wikiUrl']
+            lyric = json.loads((ROOT / 'data' / track['lyricsFile']).read_text(encoding='utf-8'))
+            group['lines'] += sum(len(s['lines']) for s in lyric['stanzas'])
+    assert len(expected['HOPEFUL FE@THERS']['ids']) == 31 and expected['HOPEFUL FE@THERS']['lines'] == 1319
     server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(QuietHandler, directory=str(ROOT / 'dist')))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     process = socket = None
@@ -75,7 +87,8 @@ def run():
                 def load(url):
                     navigation = cdp('Page.navigate', {'url': url})
                     for _ in range(100):
-                        if evaluate('document.readyState === "complete" && !!document.querySelector(".lyric-text")'):
+                        if evaluate('document.readyState === "complete" && location.href === ' + json.dumps(url) +
+                                    ' && document.querySelector("#song-select")?.value === location.hash.slice(1)'):
                             return
                         time.sleep(.05)
                     raise RuntimeError({'navigation': navigation, 'errors': runtime_errors, 'page': evaluate('({url:location.href,body:document.body?.innerText.slice(0,500),data:typeof window.SONGBOOK_DATA})')})
@@ -85,24 +98,113 @@ def run():
                 for width, height in [(1280, 1000), (390, 1000), (320, 850)]:
                     cdp('Emulation.setDeviceMetricsOverride', {'width': width, 'height': height, 'deviceScaleFactor': 1, 'mobile': width < 600})
                     load(url + '#laca-25301-01')
+                    evaluate('window.expected = ' + json.dumps(expected))
                     result = evaluate('''(async () => {
                       const check = (ok, name) => { if (!ok) throw Error(name); };
                       const $ = s => document.querySelector(s);
                       const tick = () => new Promise(resolve => setTimeout(resolve, 25));
-                      check(SONGBOOK_DATA.length === 31, '31 songs');
-                      check($('#song-select').options.length === 31, '31 song choices');
-                      let total = 0;
+                      const rgb = hex => 'rgb(' + hex.slice(1).match(/../g).map(v => parseInt(v, 16)).join(', ') + ')';
+                      const contrast = hex => {
+                        const linear = hex.slice(1).match(/../g).map(v => parseInt(v, 16)/255)
+                          .map(c => c <= .04045 ? c/12.92 : ((c+.055)/1.055)**2.4);
+                        return 1.05 / (.05 + .2126*linear[0] + .7152*linear[1] + .0722*linear[2]);
+                      };
+                      const series = [...document.querySelectorAll('#series-picker a')];
+                      check(series.map(a => a.textContent).join() === Object.keys(expected).join(), 'series links');
+                      const ids = Object.values(expected).flatMap(group => group.ids);
+                      check(SONGBOOK_DATA.map(song => song.id).join() === ids.join(), 'catalog order');
+                      series[1].click(); await tick();
+                      check($('#song-select').value === series[1].hash.slice(1) && $('#series-picker [aria-current]') === series[1], 'open second collection');
+                      $('#song-select').selectedIndex = $('#song-select').selectedIndex === 2 ? 1 : 2;
+                      $('#song-select').dispatchEvent(new Event('change')); await tick();
+                      const selected = location.hash;
+                      series[0].click(); await tick(); series[1].click(); await tick();
+                      check(location.hash === selected && $('#song-select').value === selected.slice(1), 'return to song');
+                      let total = 0, assigned = 0, split = 0;
                       for (const song of SONGBOOK_DATA) {
                         location.hash = song.id; await tick();
                         check($('#song-title').textContent === song.title, 'song navigation');
+                        const group = expected[song.series];
+                        const index = group.ids.indexOf(song.id);
+                        const options = [...$('#song-select').options];
+                        check(options.filter(o => !o.disabled).map(o => o.value).join() === group.ids.join(), 'song choices');
+                        check(options.filter(o => o.disabled && !o.value).length === group.pending, 'pending songs');
+                        check($('#series-picker [aria-current]').textContent === song.series, 'active series');
+                        check($('#song-position').textContent === (index+1)+' / '+group.ids.length, 'position');
+                        for (const [name, id] of [['previous', group.ids[index-1]], ['next', group.ids[index+1]]]) {
+                          const link = $('#'+name+'-song');
+                          check(id ? !link.hidden && link.hash === '#'+id : link.hidden, 'series boundary');
+                        }
+                        check($('#song-source').hidden === !song.source, 'source visibility');
+                        if (song.source) {
+                          check($('#primary-source').href === song.source.url && $('#song-source span').textContent === song.source.description, 'source');
+                        }
+                        const wiki = $('#wiki-source');
+                        const url = group.wiki[song.id];
+                        check(url ? wiki.href === url && wiki.offsetWidth > 0 :
+                              wiki.hidden && !wiki.hasAttribute('href'), 'wiki reference '+song.id);
                         const source = song.stanzas.flatMap(s => s.lines);
                         const rows = [...document.querySelectorAll('.lyric-line')];
                         check(rows.length === source.length, 'line counts');
                         check(document.querySelectorAll('.stanza').length === song.stanzas.length, 'stanzas');
+                        const parts = song.parts;
+                        const count = Object.keys(parts?.lines || {}).length;
+                        check($('#part-view').hidden === !count && $('#part-details').hidden, 'part controls');
+                        check($('#part-unavailable').hidden === (!parts || count > 0), 'unassigned track');
+                        if (count) {
+                          check($('#part-toggle').checked && $('#part-count').textContent === count+'/'+rows.length+'줄', 'part coverage');
+                          $('#part-info').click();
+                          check(!$('#part-details').hidden && $('#part-info').getAttribute('aria-expanded') === 'true', 'show part info');
+                          const members = [...document.querySelectorAll('#part-members .singer')];
+                          check(members.length === Object.keys(parts.members).length, 'unit size');
+                          Object.values(parts.members).forEach((idol, i) => {
+                            check(members[i].textContent === idol.name && contrast(idol.ink) >= 4.5, 'member contrast');
+                            check(getComputedStyle(members[i], '::before').backgroundColor === rgb(idol.color), 'member color');
+                          });
+                          const urls = [...document.querySelectorAll('#part-links a')].map(a => a.href);
+                          check(urls.join() === [...Object.values(parts.sources), parts.colorSource].join(), 'part sources');
+                          check(document.documentElement.scrollWidth <= innerWidth, 'part guide no overflow');
+                          $('#part-info').click();
+                        } else check(!$('.part-label'), 'no unverified labels');
                         for (let i = 0; i < source.length; i++) {
-                          for (const layer of ['original', 'pronunciation', 'translation']) {
-                            check(rows[i].querySelector('.'+layer).textContent === source[i][layer], 'exact text');
+                          const part = parts?.lines[i+1];
+                          if (part) assigned++;
+                          if (part?.cuts) split++;
+                          for (const [k, layer] of ['original', 'pronunciation', 'translation'].entries()) {
+                            const node = rows[i].querySelector('.'+layer);
+                            check(node.textContent === source[i][layer], 'exact text');
+                            const phrases = part?.cuts ? [...node.querySelectorAll('.phrase')] : [node];
+                            check(phrases.length === (part?.voices.length || 1), 'phrase count');
+                            let start = 0;
+                            for (const [j, phrase] of phrases.entries()) {
+                              const idol = parts?.members[part?.voices[j]];
+                              check(getComputedStyle(phrase).color === rgb(idol?.ink || '#000000'), 'lyric color');
+                              const end = part?.cuts?.[j]?.[k];
+                              check(phrase.textContent === Array.from(source[i][layer]).slice(start,end).join(''), 'phrase boundary');
+                              start = end;
+                            }
                           }
+                        }
+                        if (song.id === 'refrac7ions-02-02') {
+                          check(rows[8].querySelector('.ensemble') && rows[8].querySelector('.singer').textContent === '키리코', 'chorus into solo');
+                          check(rows[9].querySelector('.part-label').innerText.includes('→'), 'singer change');
+                          $('#part-toggle').click();
+                          check(!$('.part-label').offsetHeight && [...document.querySelectorAll('.lyric-text,.phrase')].every(
+                            node => getComputedStyle(node).color === rgb('#000000')), 'plain lyrics mode');
+                          check(JSON.parse(localStorage.getItem('han-sojeol-reader-v2')).showParts === false, 'save color mode');
+                          $('#part-toggle').click();
+                        }
+                        if (song.id === 'refrac7ions-04-02') {
+                          check(rows[57].querySelector('.unassigned') && !parts.lines[58], 'unassigned cue');
+                          check(rows[21].querySelectorAll('.singer').length === 3 &&
+                                rows[58].querySelector('.ensemble'), 'different chorus assignments');
+                        }
+                        if (song.id === 'refrac7ions-03-01') {
+                          check(rows[16].querySelectorAll('.original .phrase').length === 4, 'four voices in sequence');
+                          check(rows[7].querySelector('.part-status')?.textContent === '자료 간 차이', 'disagreement flag');
+                        }
+                        if (song.id === 'refrac7ions-07-02') {
+                          check($('.part-status')?.textContent === '청취 추정', 'estimate flag');
                         }
                         const styles = ['original', 'pronunciation', 'translation'].map(layer => getComputedStyle($('.'+layer)));
                         for (const key of ['fontSize', 'fontWeight', 'lineHeight', 'color', 'textAlign']) {
@@ -112,7 +214,7 @@ def run():
                         check(document.documentElement.scrollWidth <= innerWidth, 'no overflow');
                         total += rows.length;
                       }
-                      check(total === 1319, 'all lyric lines');
+                      check(total === Object.values(expected).reduce((n, group) => n+group.lines, 0), 'all lyric lines');
                       check($('#next-song').hidden, 'last-song navigation');
                       location.hash = SONGBOOK_DATA[0].id; await tick();
                       check($('#previous-song').hidden, 'first-song navigation');
@@ -134,14 +236,39 @@ def run():
                       const saved = JSON.parse(localStorage.getItem('han-sojeol-reader-v2'));
                       check(saved.size === before && saved.currentId === SONGBOOK_DATA[0].id, 'save preferences');
                       check(document.documentElement.scrollWidth <= innerWidth, 'settings no overflow');
-                      return {songs:31, lines:total, fontSize:getComputedStyle($('.original')).fontSize, width:innerWidth};
+                      return {songs:ids.length, lines:total, assigned, split, fontSize:getComputedStyle($('.original')).fontSize, width:innerWidth};
                     })()''')
                     print('PASS browser:', json.dumps(result))
+                    load(url + '#refrac7ions-04-01')
+                    evaluate("document.querySelector('#part-toggle').click()")
+                    load(url + '#refrac7ions-02-01')
+                    assert evaluate("!document.querySelector('#part-toggle').checked && !document.querySelector('.part-label').offsetHeight")
+                    evaluate("document.querySelector('#part-toggle').click()")
+                    if width == 320:
+                        load(url + '#refrac7ions-01-02')
+                        assert evaluate('''(() => {
+                          const $ = s => document.querySelector(s);
+                          $('.settings').open = true;
+                          for (let n=0; n<12; n++) $('#larger').click();
+                          const fits = document.documentElement.scrollWidth <= innerWidth &&
+                            getComputedStyle($('.phrase')).fontSize === '28px';
+                          for (let n=0; n<12; n++) $('#smaller').click();
+                          return fits;
+                        })()''')
                     if width in [1280, 390]:
-                        image = cdp('Page.captureScreenshot', {'format': 'png', 'captureBeyondViewport': False})
-                        (artifacts / f'ui-{width}.png').write_bytes(base64.b64decode(image['data']))
+                        for name, song in [('ui', 'laca-25301-01'), ('pj', 'refrac7ions-02-01'),
+                                           ('duet', 'refrac7ions-02-02'), ('parts', 'refrac7ions-01-02'),
+                                           ('preview', 'refrac7ions-02-03')]:
+                            load(url + '#' + song)
+                            if name == 'duet':
+                                evaluate("document.querySelectorAll('.lyric-line')[6].scrollIntoView()")
+                            image = cdp('Page.captureScreenshot', {'format': 'png', 'captureBeyondViewport': False})
+                            (artifacts / f'{name}-{width}.png').write_bytes(base64.b64decode(image['data']))
                 load((ROOT / 'index.html').as_uri() + '#laca-25303-11')
                 assert evaluate('document.querySelector("#song-select").value') == 'laca-25303-11'
+                load((ROOT / 'index.html').as_uri() + '#refrac7ions-07-02')
+                assert evaluate('document.querySelector("#next-song").hidden')
+                assert not runtime_errors, runtime_errors
                 print('PASS direct file access and song deep link')
             finally:
                 if socket:

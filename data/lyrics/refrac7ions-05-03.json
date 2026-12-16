@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-05-03",
+  "albumId": "refrac7ions-05",
+  "trackNumber": 3,
+  "title": "ロンリー・デイト水性白書",
+  "vocal": "ザ・ふたりトラベラー",
+  "source": {
+    "type": "preview-excerpt",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-05-03.txt",
+    "sha256": "c5bdaeec141f2980d408f6aa63bf75b3b72245e3c92005f6cc6faaaad743c1a5",
+    "originalFile": "refrac7ions-05-03.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "공식 미리듣기에서 한 소절을 듣고 적었습니다. 한자 표기와 띄어쓰기, 문장부호는 추정이며 미공개 부분은 보충하지 않았습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "ドライブへと連れてって",
+          "pronunciation": "도라이부에토 츠레텟테",
+          "translation": "드라이브에 데려가 줘"
+        }
+      ]
+    }
+  ]
+}

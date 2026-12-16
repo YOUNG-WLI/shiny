@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-05-02",
+  "albumId": "refrac7ions-05",
+  "trackNumber": 2,
+  "title": "街角メランコリー",
+  "vocal": "ザ・ふたりトラベラー",
+  "source": {
+    "type": "local-transcription",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-05-02.txt",
+    "sha256": "757a374abc0e6a621ed595be4e7674c305be2ea926f445621d3c2843880d3eed",
+    "originalFile": "refrac7ions-05-02.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 음원 약 2분 2초 분량을 듣고 옮긴 단축판입니다. 겹쳐 부르는 부분과 한자 표기에 추정이 있습니다. 마지막 행은 위키와 歌ネット를 대조해 조사를 바로잡았습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "一人きりの部屋 鳴らない電話のベル",
+          "pronunciation": "히토리키리노 헤야 나라나이 덴와노 베루",
+          "translation": "혼자뿐인 방, 울리지 않는 전화벨"
+        },
+        {
+          "number": 2,
+          "original": "ダメね 行かなくちゃ",
+          "pronunciation": "다메네 이카나쿠챠",
+          "translation": "이러면 안 되지, 가야겠어"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 3,
+          "original": "平気なふりした赤いハイヒールで",
+          "pronunciation": "헤이키나 후리시타 아카이 하이히이루데",
+          "translation": "아무렇지 않은 척 빨간 하이힐을 신고"
+        },
+        {
+          "number": 4,
+          "original": "虚しさと繰り出すわ",
+          "pronunciation": "무나시사토 쿠리다스와",
+          "translation": "허전함과 함께 거리로 나갈래"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 5,
+          "original": "白く煙った (あの喫茶店)",
+          "pronunciation": "시로쿠 케붓타 (아노 킷사텐)",
+          "translation": "하얗게 연기가 자욱한 (그 찻집)"
+        },
+        {
+          "number": 6,
+          "original": "あなたを探す",
+          "pronunciation": "아나타오 사가스",
+          "translation": "당신을 찾아"
+        },
+        {
+          "number": 7,
+          "original": "どうして 想いが募ってしまうの",
+          "pronunciation": "도오시테 오모이가 츠놋테 시마우노",
+          "translation": "어째서 그리움만 더해 가는 걸까"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 8,
+          "original": "今日も街角メランコリー",
+          "pronunciation": "쿄오모 마치카도 메랑코리이",
+          "translation": "오늘도 길모퉁이의 멜랑콜리"
+        },
+        {
+          "number": 9,
+          "original": "あなたがいない街",
+          "pronunciation": "아나타가 이나이 마치",
+          "translation": "당신이 없는 거리"
+        },
+        {
+          "number": 10,
+          "original": "後悔なんて何一つもない恋をしたのに",
+          "pronunciation": "코오카이난테 나니 히토츠모 나이 코이오 시타노니",
+          "translation": "후회라곤 하나도 없는 사랑을 했는데"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 11,
+          "original": "そっと街角メランコリー",
+          "pronunciation": "솟토 마치카도 메랑코리이",
+          "translation": "가만히, 길모퉁이의 멜랑콜리"
+        },
+        {
+          "number": 12,
+          "original": "誰も気づかないで",
+          "pronunciation": "다레모 키즈카나이데",
+          "translation": "아무도 눈치채지 말아 줘"
+        },
+        {
+          "number": 13,
+          "original": "戻らない時 探し彷徨いたいだけ",
+          "pronunciation": "모도라나이 토키 사가시 사마요이타이다케",
+          "translation": "돌아오지 않을 시간을 찾아 헤매고 싶을 뿐이야"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 14,
+          "original": "あなた想って",
+          "pronunciation": "아나타 오못테",
+          "translation": "당신을 그리며"
+        }
+      ]
+    }
+  ]
+}

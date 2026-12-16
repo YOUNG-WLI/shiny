@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-02-01",
+  "albumId": "refrac7ions-02",
+  "trackNumber": 1,
+  "title": "Karma",
+  "vocal": "Fumage",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-02-01.txt",
+    "sha256": "8024c64979c1eef7567bba8f87cc87194aed11f9873cf7752696b43d86ae0657",
+    "originalFile": "refrac7ions-02-01.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "宿命의 지정 읽기 さが와 －120°의 발음을 도입부에서 확인했습니다. 戯言은 위키 로마자와 보유 음원 약 2분 2초를 대조해 たわごと로 수정했습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "ただ宿命(さが)",
+          "pronunciation": "타다 사가",
+          "translation": "그저 타고난 숙명"
+        },
+        {
+          "number": 2,
+          "original": "螺旋状に伸びた影",
+          "pronunciation": "라센조오니 노비타 카게",
+          "translation": "나선 모양으로 뻗은 그림자"
+        },
+        {
+          "number": 3,
+          "original": "子守唄のような不協和音",
+          "pronunciation": "코모리우타노 요오나 후쿄오와온",
+          "translation": "자장가 같은 불협화음"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 4,
+          "original": "メビウスの輪",
+          "pronunciation": "메비우스노 와",
+          "translation": "뫼비우스의 띠"
+        },
+        {
+          "number": 5,
+          "original": "－120°の熱にうなされたのは　一体　誰",
+          "pronunciation": "마이나스 햐쿠니주우도노 네츠니 우나사레타노와 잇타이 다레",
+          "translation": "영하 120도의 열에 시달리며 신음한 건 대체 누구"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 6,
+          "original": "思考は不自由なソラ",
+          "pronunciation": "시코오와 후지유우나 소라",
+          "translation": "생각은 자유롭지 못한 하늘"
+        },
+        {
+          "number": 7,
+          "original": "祈り　叫び　閉ざされた",
+          "pronunciation": "이노리 사케비 토자사레타",
+          "translation": "기도도 외침도 가로막혔어"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 8,
+          "original": "逆さま　イカサマ　ピエロ",
+          "pronunciation": "사카사마 이카사마 피에로",
+          "translation": "거꾸로 선 사기꾼 피에로"
+        },
+        {
+          "number": 9,
+          "original": "幾億千年に一人の確率",
+          "pronunciation": "이쿠오쿠센넨니 히토리노 카쿠리츠",
+          "translation": "수억 수천 년에 한 명 나올 확률"
+        },
+        {
+          "number": 10,
+          "original": "よってらっしゃい　見てらっしゃい　損よ",
+          "pronunciation": "욧테랏샤이 미테랏샤이 손요",
+          "translation": "어서 오세요, 구경하세요, 놓치면 손해예요"
+        },
+        {
+          "number": 11,
+          "original": "赤い罪の果実は食べ頃",
+          "pronunciation": "아카이 츠미노 카지츠와 타베고로",
+          "translation": "붉은 죄의 열매는 먹기 좋게 익었어"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 12,
+          "original": "シロクロ　善悪　混ぜろ",
+          "pronunciation": "시로쿠로 젠아쿠 마제로",
+          "translation": "흑백도 선악도 뒤섞어라"
+        },
+        {
+          "number": 13,
+          "original": "ワレはいずこ　愛しい細胞の欠片",
+          "pronunciation": "와레와 이즈코 이토시이 사이보오노 카케라",
+          "translation": "나는 어디에, 사랑스러운 세포 조각이여"
+        },
+        {
+          "number": 14,
+          "original": "因果応報　自業自得",
+          "pronunciation": "인가오오호오 지고오지토쿠",
+          "translation": "인과응보, 자업자득"
+        },
+        {
+          "number": 15,
+          "original": "嗚呼　まさに",
+          "pronunciation": "아아 마사니",
+          "translation": "아아, 그야말로"
+        },
+        {
+          "number": 16,
+          "original": "無様　カルマ",
+          "pronunciation": "부자마 카루마",
+          "translation": "꼴사나운 카르마"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 17,
+          "original": "惑う蛾",
+          "pronunciation": "마도우 가",
+          "translation": "갈피를 못 잡는 나방"
+        },
+        {
+          "number": 18,
+          "original": "罠にかかった亡霊",
+          "pronunciation": "와나니 카캇타 보오레이",
+          "translation": "덫에 걸린 망령"
+        },
+        {
+          "number": 19,
+          "original": "太陽を飲み込む水平線",
+          "pronunciation": "타이요오오 노미코무 스이헤이센",
+          "translation": "태양을 집어삼키는 수평선"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 20,
+          "original": "白昼夢",
+          "pronunciation": "하쿠추우무",
+          "translation": "백일몽"
+        },
+        {
+          "number": 21,
+          "original": "曲がり角の先は壁",
+          "pronunciation": "마가리카도노 사키와 카베",
+          "translation": "모퉁이를 돌면 벽"
+        },
+        {
+          "number": 22,
+          "original": "名前を無くしたのは何度目",
+          "pronunciation": "나마에오 나쿠시타노와 난도메",
+          "translation": "이름을 잃은 건 몇 번째일까"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 23,
+          "original": "昨日は行方知れず",
+          "pronunciation": "키노오와 유쿠에 시레즈",
+          "translation": "어제는 행방불명"
+        },
+        {
+          "number": 24,
+          "original": "どんな意味を託された",
+          "pronunciation": "돈나 이미오 타쿠사레타",
+          "translation": "어떤 의미가 맡겨졌을까"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 25,
+          "original": "汚(けが)れた　がらくた　林檎",
+          "pronunciation": "케가레타 가라쿠타 링고",
+          "translation": "더럽혀진 고물딱지 사과"
+        },
+        {
+          "number": 26,
+          "original": "鏡の前横切る絶望の化身",
+          "pronunciation": "카가미노 마에 요코기루 제츠보오노 케신",
+          "translation": "거울 앞을 가로지르는 절망의 화신"
+        },
+        {
+          "number": 27,
+          "original": "一切合切　壊れてしまえ",
+          "pronunciation": "잇사이갓사이 코와레테 시마에",
+          "translation": "남김없이 다 부서져 버려"
+        },
+        {
+          "number": 28,
+          "original": "愚かなる堕天使の戯言",
+          "pronunciation": "오로카나루 다텐시노 타와고토",
+          "translation": "어리석은 타락 천사의 헛소리"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 29,
+          "original": "何故何故　パパママ　嫌よ",
+          "pronunciation": "나제나제 파파마마 이야요",
+          "translation": "왜, 왜, 아빠 엄마, 싫어요"
+        },
+        {
+          "number": 30,
+          "original": "道は半ば　希望は雀の涙",
+          "pronunciation": "미치와 나카바 키보오와 스즈메노 나미다",
+          "translation": "갈 길은 아직 절반, 희망은 쥐꼬리만큼"
+        },
+        {
+          "number": 31,
+          "original": "遊びませ　輪廻転生",
+          "pronunciation": "아소비마세 린네텐세이",
+          "translation": "한바탕 노시지요, 윤회전생"
+        },
+        {
+          "number": 32,
+          "original": "それゆえに",
+          "pronunciation": "소레 유에니",
+          "translation": "그러하기에"
+        },
+        {
+          "number": 33,
+          "original": "マグマ　業(ごう)",
+          "pronunciation": "마구마 고오",
+          "translation": "마그마, 업"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 34,
+          "original": "脈打つ秒針",
+          "pronunciation": "먀쿠우츠 뵤오신",
+          "translation": "맥박 치는 초침"
+        },
+        {
+          "number": 35,
+          "original": "凍てつく指先",
+          "pronunciation": "이테츠쿠 유비사키",
+          "translation": "얼어붙는 손끝"
+        },
+        {
+          "number": 36,
+          "original": "合わない焦点が空(くう)を舞う",
+          "pronunciation": "아와나이 쇼오텐가 쿠우오 마우",
+          "translation": "맞지 않는 초점이 허공을 춤춰"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 37,
+          "original": "檻の中　羽ばたく蝶",
+          "pronunciation": "오리노 나카 하바타쿠 초오",
+          "translation": "우리 안에서 날갯짓하는 나비"
+        },
+        {
+          "number": 38,
+          "original": "回る走馬灯　メリーゴーランド",
+          "pronunciation": "마와루 소오마토오 메리이고오란도",
+          "translation": "돌아가는 주마등, 회전목마"
+        },
+        {
+          "number": 39,
+          "original": "カタルシス解放",
+          "pronunciation": "카타루시스 카이호오",
+          "translation": "카타르시스 해방"
+        },
+        {
+          "number": 40,
+          "original": "病みに抗う",
+          "pronunciation": "야미니 아라가우",
+          "translation": "병든 마음에 맞서"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 41,
+          "original": "逆さま　イカサマ　ピエロ",
+          "pronunciation": "사카사마 이카사마 피에로",
+          "translation": "거꾸로 선 사기꾼 피에로"
+        },
+        {
+          "number": 42,
+          "original": "幾億千年に一人の確率",
+          "pronunciation": "이쿠오쿠센넨니 히토리노 카쿠리츠",
+          "translation": "수억 수천 년에 한 명 나올 확률"
+        },
+        {
+          "number": 43,
+          "original": "よってらっしゃい　見てらっしゃい　損よ",
+          "pronunciation": "욧테랏샤이 미테랏샤이 손요",
+          "translation": "어서 오세요, 구경하세요, 놓치면 손해예요"
+        },
+        {
+          "number": 44,
+          "original": "赤い罪の果実　食べ頃",
+          "pronunciation": "아카이 츠미노 카지츠 타베고로",
+          "translation": "붉은 죄의 열매, 먹기 좋게 익었어"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "lines": [
+        {
+          "number": 45,
+          "original": "シロクロ　善悪　混ぜろ",
+          "pronunciation": "시로쿠로 젠아쿠 마제로",
+          "translation": "흑백도 선악도 뒤섞어라"
+        },
+        {
+          "number": 46,
+          "original": "ワレはいずこ　愛しい細胞の欠片",
+          "pronunciation": "와레와 이즈코 이토시이 사이보오노 카케라",
+          "translation": "나는 어디에, 사랑스러운 세포 조각이여"
+        },
+        {
+          "number": 47,
+          "original": "因果応報　自業自得",
+          "pronunciation": "인가오오호오 지고오지토쿠",
+          "translation": "인과응보, 자업자득"
+        },
+        {
+          "number": 48,
+          "original": "嗚呼　まさに",
+          "pronunciation": "아아 마사니",
+          "translation": "아아, 그야말로"
+        },
+        {
+          "number": 49,
+          "original": "無様　カルマ",
+          "pronunciation": "부자마 카루마",
+          "translation": "꼴사나운 카르마"
+        }
+      ]
+    }
+  ]
+}

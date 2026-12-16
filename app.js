@@ -3,17 +3,19 @@
 (() => {
   const $ = selector => document.querySelector(selector);
   const songs = Array.isArray(window.SONGBOOK_DATA) ? window.SONGBOOK_DATA : [];
+  const collections = new Map();
   const layers = ['original', 'pronunciation', 'translation'];
   const storageKey = 'han-sojeol-reader-v2';
   let preferences = {};
   try { preferences = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch { /* Reading also works without storage. */ }
   let size = Number.isFinite(preferences.size) ? Math.max(12, Math.min(28, preferences.size)) : 16;
+  let showParts = preferences.showParts !== false;
   const visible = Object.fromEntries(layers.map(layer => [layer, preferences.visible?.[layer] !== false]));
   if (!Object.values(visible).some(Boolean)) layers.forEach(layer => { visible[layer] = true; });
   let currentId;
 
   function savePreferences() {
-    try { localStorage.setItem(storageKey, JSON.stringify({size, visible, currentId})); } catch { /* Optional device preferences. */ }
+    try { localStorage.setItem(storageKey, JSON.stringify({size, visible, showParts, currentId})); } catch { /* Optional device preferences. */ }
   }
 
   function updateView() {
@@ -21,6 +23,8 @@
     $('#font-size').textContent = `${size}px`;
     $('#smaller').disabled = size <= 12;
     $('#larger').disabled = size >= 28;
+    $('#part-toggle').checked = showParts;
+    $('#lyrics').classList.toggle('show-parts', showParts);
     for (const layer of layers) {
       $(`[data-layer="${layer}"]`).checked = visible[layer];
       $('#lyrics').classList.toggle(`hide-${layer}`, !visible[layer]);
@@ -34,37 +38,178 @@
     } catch { return undefined; }
   }
 
+  function populatePicker(tracks) {
+    const picker = $('#song-select');
+    picker.replaceChildren();
+    const groups = new Map();
+    for (const song of tracks) {
+      if (!groups.has(song.albumId)) {
+        const group = document.createElement('optgroup');
+        group.label = song.albumName;
+        groups.set(song.albumId, group);
+        picker.append(group);
+      }
+      const group = groups.get(song.albumId);
+      const number = String(song.trackNumber).padStart(2, '0');
+      group.append(new Option(`${number}. ${song.title} — ${song.vocal}`, song.id));
+      for (const pending of song.unreleased || []) {
+        const option = new Option(`${String(pending).padStart(2, '0')}. 미공개`, '');
+        option.disabled = true;
+        group.append(option);
+      }
+    }
+  }
+
+  function span(className, text) {
+    const node = document.createElement('span');
+    node.className = className;
+    node.textContent = text;
+    return node;
+  }
+
+  function singerName(idol) {
+    const name = span('singer', idol.name);
+    name.title = idol.ja;
+    name.style.setProperty('--swatch', idol.color);
+    name.style.setProperty('--part-ink', idol.ink);
+    return name;
+  }
+
+  function partLabel(part, members) {
+    const label = document.createElement('div');
+    label.className = 'part-label';
+    part.voices.forEach((voice, index) => {
+      if (index) label.append(span('handoff', '→'));
+      if (voice === 'unknown') {
+        label.append(span('unassigned', '미확인'));
+      } else if (voice === 'all') {
+        const group = span('ensemble', '');
+        for (const idol of Object.values(members)) {
+          const dot = span('dot', '');
+          dot.style.setProperty('--swatch', idol.color);
+          group.append(dot);
+        }
+        group.append('전원');
+        label.append(group);
+      } else {
+        for (const id of voice.split('+')) label.append(singerName(members[id]));
+      }
+    });
+    if (part.status) label.append(span('part-status', part.status === 'estimate' ? '청취 추정' : '자료 간 차이'));
+    return label;
+  }
+
+  function partDetails(open) {
+    $('#part-info').setAttribute('aria-expanded', String(open));
+    $('#part-details').hidden = !open;
+  }
+
+  function renderPartInfo(song) {
+    const parts = song.parts;
+    const rows = Object.values(parts?.lines || {});
+    partDetails(false);
+    $('#part-view').hidden = !rows.length;
+    $('#part-unavailable').hidden = !parts || rows.length > 0;
+    $('#part-links').replaceChildren();
+    $('#part-members').replaceChildren();
+    if (!rows.length) return;
+    const total = song.stanzas.reduce((count, stanza) => count + stanza.lines.length, 0);
+    $('#part-count').textContent = `${rows.length}/${total}줄`;
+    $('#part-members').append(...Object.values(parts.members).map(singerName));
+    const note = ['수록된 가사에서 한 구절 이상 배정한 줄을 셌습니다.'];
+    if (rows.some(row => row.status !== 'estimate')) note.push('팬 자료를 참고한 비공식 구분입니다.');
+    if (rows.some(row => row.status === 'estimate')) note.push('‘청취 추정’은 음원과 뮤직비디오를 참고해 추정한 파트입니다.');
+    if (rows.some(row => row.status === 'disputed')) note.push('‘자료 간 차이’는 참고 자료의 배정이 서로 다른 부분입니다.');
+    $('#part-note').textContent = note.join(' ');
+    for (const [title, href] of Object.entries({...parts.sources, '아이돌 색상표': parts.colorSource})) {
+      const link = document.createElement('a');
+      link.href = href;
+      link.textContent = title;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      $('#part-links').append(link);
+    }
+  }
+
+  function renderText(text, layer, part, members) {
+    const node = document.createElement('p');
+    node.className = `lyric-text ${layer}`;
+    node.lang = layer === 'original' ? 'ja' : 'ko';
+    if (!part?.cuts) {
+      node.textContent = text;
+      return node;
+    }
+    const chars = Array.from(text);
+    let start = 0;
+    part.voices.forEach((voice, index) => {
+      const end = part.cuts[index]?.[layers.indexOf(layer)] ?? chars.length;
+      const phrase = span('phrase', chars.slice(start, end).join(''));
+      if (members[voice]) phrase.style.setProperty('--part-ink', members[voice].ink);
+      node.append(phrase);
+      start = end;
+    });
+    return node;
+  }
+
   function renderSong(id, moveToTop = false) {
-    const index = songs.findIndex(song => song.id === id);
-    if (index < 0) return;
-    const song = songs[index];
+    const song = songs.find(item => item.id === id);
+    if (!song) return;
+    const {tracks, link} = collections.get(song.series);
+    const index = tracks.indexOf(song);
+    if (!link.hasAttribute('aria-current')) {
+      for (const item of collections.values()) item.link.removeAttribute('aria-current');
+      link.setAttribute('aria-current', 'true');
+      populatePicker(tracks);
+    }
+    link.href = `#${id}`;
     currentId = id;
     $('#song-select').value = id;
     $('#song-title').textContent = song.title;
     $('#song-vocal').textContent = song.vocal;
-    $('#song-album').textContent = `HOPEFUL FE@THERS · ${song.albumName} · ${String(song.trackNumber).padStart(2, '0')}`;
-    $('#song-position').textContent = `${index + 1} / ${songs.length}`;
+    $('#series-name').textContent = song.series;
+    const group = song.albumName === song.vocal ? '' : ` · ${song.albumName}`;
+    $('#song-album').textContent = `${song.series}${group} · ${String(song.trackNumber).padStart(2, '0')}`;
+    $('#song-position').textContent = `${index + 1} / ${tracks.length}`;
+    $('#song-source').hidden = !song.source;
+    if (song.source) {
+      $('#song-source span').textContent = song.source.description;
+      $('#primary-source').textContent = song.source.label;
+      $('#primary-source').href = song.source.url;
+    }
+    const wiki = $('#wiki-source');
+    wiki.hidden = !song.source?.wikiUrl;
+    if (wiki.hidden) wiki.removeAttribute('href');
+    else wiki.href = song.source.wikiUrl;
     document.title = `${song.title} · 한 소절`;
+    renderPartInfo(song);
+    const parts = song.parts;
+    const hasParts = parts && Object.keys(parts.lines).length > 0;
     const fragment = document.createDocumentFragment();
     for (const stanza of song.stanzas) {
       const block = document.createElement('div');
       block.className = 'stanza';
+      let lastPart;
       for (const line of stanza.lines) {
         const group = document.createElement('div');
         group.className = 'lyric-line';
+        const part = parts?.lines[line.number];
+        if (hasParts) {
+          const current = part || {voices: ['unknown']};
+          const identity = current.voices.join('>') + (current.status || '');
+          if (identity !== lastPart || current.cuts) group.append(partLabel(current, parts.members));
+          lastPart = identity;
+          const solo = !current.cuts && parts.members[current.voices[0]];
+          if (solo) group.style.setProperty('--part-ink', solo.ink);
+        }
         for (const layer of layers) {
-          const text = document.createElement('p');
-          text.className = `lyric-text ${layer}`;
-          text.lang = layer === 'original' ? 'ja' : 'ko';
-          text.textContent = line[layer];
-          group.append(text);
+          group.append(renderText(line[layer], layer, part, parts?.members));
         }
         block.append(group);
       }
       fragment.append(block);
     }
     $('#lyrics').replaceChildren(fragment);
-    for (const [selector, target] of [['#previous-song', songs[index - 1]], ['#next-song', songs[index + 1]]]) {
+    for (const [selector, target] of [['#previous-song', tracks[index - 1]], ['#next-song', tracks[index + 1]]]) {
       const link = $(selector);
       link.hidden = !target;
       if (target) { link.href = `#${target.id}`; link.title = target.title; }
@@ -76,21 +221,23 @@
   }
 
   if (!songs.length) { $('#load-error').hidden = false; return; }
-  $('#song-select').replaceChildren();
-  const groups = new Map();
   for (const song of songs) {
-    if (!groups.has(song.albumId)) {
-      const group = document.createElement('optgroup');
-      group.label = song.albumName;
-      groups.set(song.albumId, group);
-      $('#song-select').append(group);
+    if (!collections.has(song.series)) {
+      const link = document.createElement('a');
+      link.textContent = song.series;
+      link.href = `#${song.id}`;
+      $('#series-picker').append(link);
+      collections.set(song.series, {link, tracks: []});
     }
-    const option = document.createElement('option');
-    option.value = song.id;
-    option.textContent = `${String(song.trackNumber).padStart(2, '0')}. ${song.title} — ${song.vocal}`;
-    groups.get(song.albumId).append(option);
+    collections.get(song.series).tracks.push(song);
   }
   $('#song-select').disabled = false;
+  $('#part-toggle').addEventListener('change', event => {
+    showParts = event.target.checked;
+    updateView();
+    savePreferences();
+  });
+  $('#part-info').addEventListener('click', () => partDetails($('#part-details').hidden));
   $('#song-select').addEventListener('change', event => { location.hash = event.target.value; });
   window.addEventListener('hashchange', () => {
     const song = hashSong();

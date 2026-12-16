@@ -1,0 +1,299 @@
+{
+  "series": "PJ: REFRAC7IONS",
+  "verifiedAt": "2026-12-16",
+  "albums": [
+    {
+      "id": "refrac7ions-01",
+      "title": "PJ: REFRAC7IONS — I’m a Cutie Finder",
+      "artist": "I’m a Cutie Finder",
+      "catalogNumber": "LACM-24821",
+      "releaseDate": "2026-01-07",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24821/",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "カウントダウンラブ",
+          "vocal": "I’m a Cutie Finder",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/384587/",
+          "wikiUrl": "https://project-imas.wiki/Countdown_Love#Lyrics",
+          "wikiRevision": 374175,
+          "inputFile": "refrac7ions/refrac7ions-01-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-01-01.json"
+        },
+        {
+          "number": 2,
+          "title": "KAWAII♡めたもる交響曲",
+          "vocal": "I’m a Cutie Finder",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/386006/",
+          "wikiUrl": "https://project-imas.wiki/KAWAII%E2%99%A1Metamorsymphony#Lyrics",
+          "wikiRevision": 374176,
+          "inputFile": "refrac7ions/refrac7ions-01-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-01-02.json"
+        },
+        {
+          "number": 3,
+          "title": "キミ恋Cue世主♡",
+          "vocal": "I’m a Cutie Finder",
+          "sourceType": "preview-excerpt",
+          "previewUrl": "https://www.youtube.com/watch?v=umyvkJ2is4I",
+          "startSeconds": 4,
+          "durationSeconds": 107,
+          "inputFile": "refrac7ions/refrac7ions-01-03.txt",
+          "lyricsFile": "lyrics/refrac7ions-01-03.json"
+        }
+      ]
+    },
+    {
+      "id": "refrac7ions-02",
+      "title": "PJ: REFRAC7IONS — Fumage",
+      "artist": "Fumage",
+      "catalogNumber": "LACM-24822",
+      "releaseDate": "2026-02-04",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24822/",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Karma",
+          "vocal": "Fumage",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/385546/",
+          "wikiUrl": "https://project-imas.wiki/Karma_(SHINY_COLORS_song)#Lyrics",
+          "wikiRevision": 374179,
+          "inputFile": "refrac7ions/refrac7ions-02-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-02-01.json"
+        },
+        {
+          "number": 2,
+          "title": "Naraku",
+          "vocal": "Fumage",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/387421/",
+          "wikiUrl": "https://project-imas.wiki/Naraku#Lyrics",
+          "wikiRevision": 374180,
+          "inputFile": "refrac7ions/refrac7ions-02-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-02-02.json"
+        },
+        {
+          "number": 3,
+          "title": "Monad",
+          "vocal": "Fumage",
+          "sourceType": "preview-excerpt",
+          "previewUrl": "https://www.youtube.com/watch?v=pBRaeYBlwpk",
+          "startSeconds": 16,
+          "durationSeconds": 77,
+          "inputFile": "refrac7ions/refrac7ions-02-03.txt",
+          "lyricsFile": "lyrics/refrac7ions-02-03.json"
+        }
+      ]
+    },
+    {
+      "id": "refrac7ions-03",
+      "title": "PJ: REFRAC7IONS — Sonic Heart (and Signal)",
+      "artist": "Sonic Heart (and Signal)",
+      "catalogNumber": "LACM-24823",
+      "releaseDate": "2026-03-04",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24823/",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "ボーダーレス・ノンストレス",
+          "vocal": "Sonic Heart (and Signal)",
+          "sourceType": "local-transcription",
+          "lyricsUrl": "https://www.uta-net.com/song/386202/",
+          "wikiUrl": "https://project-imas.wiki/Borderless_Nonstress#Lyrics",
+          "wikiRevision": 374182,
+          "inputFile": "refrac7ions/refrac7ions-03-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-03-01.json"
+        },
+        {
+          "number": 2,
+          "title": "Oh Yeah!!",
+          "vocal": "Sonic Heart (and Signal)",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/389100/",
+          "wikiUrl": "https://project-imas.wiki/Oh_Yeah!!#Lyrics",
+          "wikiRevision": 374183,
+          "inputFile": "refrac7ions/refrac7ions-03-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-03-02.json"
+        },
+        {
+          "number": 3,
+          "title": "完全上昇DAYS",
+          "vocal": "Sonic Heart (and Signal)",
+          "sourceType": "preview-excerpt",
+          "previewUrl": "https://www.youtube.com/watch?v=6eklCeWdotc",
+          "startSeconds": 30,
+          "durationSeconds": 89,
+          "inputFile": "refrac7ions/refrac7ions-03-03.txt",
+          "lyricsFile": "lyrics/refrac7ions-03-03.json"
+        }
+      ]
+    },
+    {
+      "id": "refrac7ions-04",
+      "title": "PJ: REFRAC7IONS — ∑ Desire",
+      "artist": "∑ Desire",
+      "catalogNumber": "LACM-24824",
+      "releaseDate": "2026-04-01",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24824/",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "SUPER DUPER DREAMER",
+          "vocal": "∑ Desire",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/390691/",
+          "wikiUrl": "https://project-imas.wiki/SUPER_DUPER_DREAMER#Lyrics",
+          "wikiRevision": 374184,
+          "inputFile": "refrac7ions/refrac7ions-04-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-04-01.json"
+        },
+        {
+          "number": 2,
+          "title": "BEAST MODE",
+          "vocal": "∑ Desire",
+          "sourceType": "local-tag",
+          "lyricsUrl": "https://www.uta-net.com/song/390690/",
+          "wikiUrl": "https://project-imas.wiki/BEAST_MODE#Lyrics",
+          "wikiRevision": 374185,
+          "inputFile": "refrac7ions/refrac7ions-04-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-04-02.json"
+        },
+        {
+          "number": 3,
+          "title": "Broken Halo",
+          "vocal": "∑ Desire",
+          "sourceType": "preview-excerpt",
+          "previewUrl": "https://www.youtube.com/watch?v=ZSzA8EKbFTM",
+          "startSeconds": 18,
+          "durationSeconds": 80,
+          "inputFile": "refrac7ions/refrac7ions-04-03.txt",
+          "lyricsFile": "lyrics/refrac7ions-04-03.json"
+        }
+      ]
+    },
+    {
+      "id": "refrac7ions-05",
+      "title": "PJ: REFRAC7IONS — ザ・ふたりトラベラー",
+      "artist": "ザ・ふたりトラベラー",
+      "catalogNumber": "LACM-24825",
+      "releaseDate": "2026-04-29",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24825/",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Ring Ring Ringの魔法",
+          "vocal": "ザ・ふたりトラベラー",
+          "sourceType": "local-transcription",
+          "lyricsUrl": "https://www.uta-net.com/song/389782/",
+          "wikiUrl": "https://project-imas.wiki/Ring_Ring_Ring_no_Mahou#Lyrics",
+          "wikiRevision": 374186,
+          "inputFile": "refrac7ions/refrac7ions-05-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-05-01.json"
+        },
+        {
+          "number": 2,
+          "title": "街角メランコリー",
+          "vocal": "ザ・ふたりトラベラー",
+          "sourceType": "local-transcription",
+          "lyricsUrl": "https://www.uta-net.com/song/392397/",
+          "wikiUrl": "https://project-imas.wiki/Machikado_Melancholy#Lyrics",
+          "wikiRevision": 374187,
+          "inputFile": "refrac7ions/refrac7ions-05-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-05-02.json"
+        },
+        {
+          "number": 3,
+          "title": "ロンリー・デイト水性白書",
+          "vocal": "ザ・ふたりトラベラー",
+          "sourceType": "preview-excerpt",
+          "previewUrl": "https://www.youtube.com/watch?v=uC8bq3u1ScU",
+          "startSeconds": 15,
+          "durationSeconds": 99,
+          "inputFile": "refrac7ions/refrac7ions-05-03.txt",
+          "lyricsFile": "lyrics/refrac7ions-05-03.json"
+        }
+      ]
+    },
+    {
+      "id": "refrac7ions-06",
+      "title": "PJ: REFRAC7IONS — 彼岸流",
+      "artist": "彼岸流",
+      "catalogNumber": "LACM-24826",
+      "releaseDate": "2026-06-03",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24826/",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "散花-sanka-",
+          "vocal": "彼岸流",
+          "sourceType": "local-transcription",
+          "lyricsUrl": "https://www.uta-net.com/song/391530/",
+          "wikiUrl": "https://project-imas.wiki/Sanka#Lyrics",
+          "wikiRevision": 374188,
+          "inputFile": "refrac7ions/refrac7ions-06-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-06-01.json"
+        },
+        {
+          "number": 2,
+          "title": "紅花-benibana-",
+          "vocal": "彼岸流",
+          "sourceType": "local-transcription",
+          "lyricsUrl": "https://www.uta-net.com/song/394129/",
+          "wikiUrl": "https://project-imas.wiki/Benibana#Lyrics",
+          "wikiRevision": 374189,
+          "inputFile": "refrac7ions/refrac7ions-06-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-06-02.json"
+        },
+        {
+          "number": 3,
+          "title": "還り水-KAERIMIZU-",
+          "vocal": "彼岸流",
+          "sourceType": "preview-excerpt",
+          "previewUrl": "https://www.youtube.com/watch?v=A0vFI9nPuHw",
+          "startSeconds": 1,
+          "durationSeconds": 90,
+          "inputFile": "refrac7ions/refrac7ions-06-03.txt",
+          "lyricsFile": "lyrics/refrac7ions-06-03.json"
+        }
+      ]
+    },
+    {
+      "id": "refrac7ions-07",
+      "title": "PJ: REFRAC7IONS — No 1 feel alone",
+      "artist": "No 1 feel alone",
+      "catalogNumber": "LACM-24827",
+      "releaseDate": "2026-07-01",
+      "url": "https://shinycolors.lantis.jp/releaseinfo/lacm-24827/",
+      "unreleased": [
+        3
+      ],
+      "tracks": [
+        {
+          "number": 1,
+          "title": "Tokyo自由系*ガール",
+          "vocal": "No 1 feel alone",
+          "sourceType": "lyrics-excerpt",
+          "lyricsUrl": "https://www.uta-net.com/song/393001/",
+          "wikiUrl": "https://project-imas.wiki/Tokyo_Jiyuu-kei*Girl#Lyrics",
+          "wikiRevision": 374190,
+          "inputFile": "refrac7ions/refrac7ions-07-01.txt",
+          "lyricsFile": "lyrics/refrac7ions-07-01.json"
+        },
+        {
+          "number": 2,
+          "title": "My time",
+          "vocal": "No 1 feel alone",
+          "sourceType": "lyrics-excerpt",
+          "lyricsUrl": "https://www.uta-net.com/song/395535/",
+          "wikiUrl": "https://project-imas.wiki/My_time#Lyrics",
+          "wikiRevision": 374191,
+          "inputFile": "refrac7ions/refrac7ions-07-02.txt",
+          "lyricsFile": "lyrics/refrac7ions-07-02.json"
+        }
+      ]
+    }
+  ]
+}

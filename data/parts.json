@@ -1,0 +1,284 @@
+{
+  "colorSource": "https://imas-db.jp/misc/color.html",
+  "idols": {
+    "mano": {"name":"마노","ja":"櫻木真乃","color":"#ffbad6"},
+    "hiori": {"name":"히오리","ja":"風野灯織","color":"#144384"},
+    "meguru": {"name":"메구루","ja":"八宮めぐる","color":"#ffe012"},
+    "kogane": {"name":"코가네","ja":"月岡恋鐘","color":"#f84cad"},
+    "mamimi": {"name":"마미미","ja":"田中摩美々","color":"#a846fb"},
+    "sakuya": {"name":"사쿠야","ja":"白瀬咲耶","color":"#006047"},
+    "yuika": {"name":"유이카","ja":"三峰結華","color":"#3b91c4"},
+    "kiriko": {"name":"키리코","ja":"幽谷霧子","color":"#d9f2ff"},
+    "kaho": {"name":"카호","ja":"小宮果穂","color":"#e5461c"},
+    "chiyoko": {"name":"치요코","ja":"園田智代子","color":"#f93b90"},
+    "juri": {"name":"쥬리","ja":"西城樹里","color":"#ffc602"},
+    "rinze": {"name":"린제","ja":"杜野凛世","color":"#89c3eb"},
+    "natsuha": {"name":"나츠하","ja":"有栖川夏葉","color":"#90e667"},
+    "amana": {"name":"아마나","ja":"大崎甘奈","color":"#f54275"},
+    "tenka": {"name":"텐카","ja":"大崎甜花","color":"#e75bec"},
+    "chiyuki": {"name":"치유키","ja":"桑山千雪","color":"#fafafa"},
+    "asahi": {"name":"아사히","ja":"芹沢あさひ","color":"#f30100"},
+    "fuyuko": {"name":"후유코","ja":"黛冬優子","color":"#5aff19"},
+    "mei": {"name":"메이","ja":"和泉愛依","color":"#ff00ff"},
+    "toru": {"name":"토오루","ja":"浅倉透","color":"#50d0d0"},
+    "madoka": {"name":"마도카","ja":"樋口円香","color":"#be1e3e"},
+    "koito": {"name":"코이토","ja":"福丸小糸","color":"#7967c3"},
+    "hinana": {"name":"히나나","ja":"市川雛菜","color":"#ffc639"},
+    "nichika": {"name":"니치카","ja":"七草にちか","color":"#a6cdb6"},
+    "mikoto": {"name":"미코토","ja":"緋田美琴","color":"#760f10"},
+    "luca": {"name":"루카","ja":"斑鳩ルカ","color":"#35281f"},
+    "hana": {"name":"하나","ja":"鈴木羽那","color":"#e0b5d3"},
+    "haruki": {"name":"하루키","ja":"郁田はるき","color":"#ead7a4"}
+  },
+  "units": {
+    "refrac7ions-01": ["fuyuko","chiyoko","hana","nichika","tenka"],
+    "refrac7ions-02": ["toru","kiriko"],
+    "refrac7ions-03": ["meguru","kaho","kogane","hinana"],
+    "refrac7ions-04": ["asahi","madoka","mikoto","luca","juri","mamimi"],
+    "refrac7ions-05": ["haruki","mano"],
+    "refrac7ions-06": ["natsuha","mei","chiyuki","hiori","sakuya"],
+    "refrac7ions-07": ["rinze","amana","koito","yuika"]
+  },
+  "tracks": {
+    "refrac7ions-01-01": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=coeqXQcLsdc",
+        "팬 파트표": "https://ameblo.jp/bakebakemon/entry-12956562430.html",
+        "팬 파트표 2": "https://ameblo.jp/bingo69p/entry-12987598206.html"
+      },
+      "parts": {
+        "34": {"voices":["hana","all"],"cuts":[["(BANG","(뱅","(빵"]]},
+        "84": {"voices":["fuyuko","all"],"cuts":[["(BANG","(뱅","(빵"]]},
+        "89": {"voices":["fuyuko","all"],"cuts":[["絶対","젯타이","꼭이야"]]},
+        "1,6,8-9,39,41,53-54,76-79,83": "fuyuko",
+        "2,7,19,21,23-24,33,46,56,58,74,88": "hana",
+        "3,18,20,22,35,37,44-45,69-70,72,87": "tenka",
+        "4,10-11,28-29,40,42-43,55,57,59-60,71,86": "chiyoko",
+        "5,12-13,36,38,47-49,64-65,73,85": "nichika",
+        "14-17,25-27,30-32,50-52,61-63,66-68,75,80-82": "all"
+      },
+      "disputed": "9,19,21,28-29,36,38"
+    },
+    "refrac7ions-01-02": {
+      "sources": {
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "팬 파트표": "https://ameblo.jp/bingo69p/entry-12987598465.html"
+      },
+      "parts": {
+        "1": {"voices":["fuyuko","chiyoko"],"cuts":[["A.","나나이로","일곱"]]},
+        "2": {"voices":["fuyuko","hana"],"cuts":[["A.","요소쿠","예측"]]},
+        "3": {"voices":["fuyuko","nichika"],"cuts":[["A.","후카신나","침범"]]},
+        "4": {"voices":["fuyuko","tenka"],"cuts":[["A.","쇼오가","어쩔"]]},
+        "9": {"voices":["chiyoko","all"],"cuts":[["(","(","("]]},
+        "44": {"voices":["all","chiyoko"],"cuts":[["くれた","쿠레타","해 준"]]},
+        "60": {"voices":["fuyuko","nichika+chiyoko+hana+tenka"],"cuts":[["A.","무겐다이","무한한"]]},
+        "5,8,11,23-29,42-43,47-57,64": "all",
+        "6,32-33": {"voices":["fuyuko","all"],"cuts":[["(","(","("]]},
+        "7,30-31,45-46,58,61,63": "fuyuko",
+        "10,38-39": "chiyoko",
+        "12,14": {"voices":["tenka","all"],"cuts":[["(","(","("]]},
+        "13,40": "tenka",
+        "15-16,18": {"voices":["hana","all"],"cuts":[["(","(","("]]},
+        "17,34-37": "hana",
+        "19-20,22": {"voices":["nichika","all"],"cuts":[["(","(","("]]},
+        "21,41": "nichika",
+        "59,62": "nichika+chiyoko+hana+tenka"
+      }
+    },
+    "refrac7ions-02-01": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=9pdeUQVm6xQ",
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "팬 파트표": "https://ameblo.jp/bingo69p/entry-12987600100.html"
+      },
+      "parts": {
+        "1-3,7,9,11,13,15,20-22,24,26,28,30,32,34,36,38,40,42,44,46,48": "toru",
+        "4-6,8,10,12,14,16-19,23,25,27,29,31,33,35,37,39,41,43,45,47,49": "kiriko"
+      }
+    },
+    "refrac7ions-02-02": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=QPpFDpiu9ws",
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "팬 파트표": "https://ameblo.jp/bingo69p/entry-12987600113.html"
+      },
+      "parts": {
+        "9": {"voices":["all","kiriko"],"cuts":[["ただ","타다","그저"]]},
+        "10": {"voices":["toru","kiriko"],"cuts":[["虚無","쿄무","허무"]]},
+        "11": {"voices":["toru","kiriko"],"cuts":[["さあ","사아","자,"]]},
+        "24": {"voices":["all","toru"],"cuts":[["ただ","타다","그저"]]},
+        "25": {"voices":["kiriko","toru"],"cuts":[["虚無","쿄무","허무"]]},
+        "1-2,6,14-15,17,19,21,23": "kiriko",
+        "3-5,8,12-13,16,18,20": "toru",
+        "7,22,26": "all"
+      }
+    },
+    "refrac7ions-03-01": {
+      "sources": {
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "팬 파트표": "https://ameblo.jp/bingo69p/entry-12984071189.html"
+      },
+      "parts": {
+        "2": "kaho",
+        "8": "hinana",
+        "9": "kogane",
+        "10": {"voices":["kogane","all"],"cuts":[["いっせ","잇세","하나"]]},
+        "16": {"voices":["all","meguru+kaho"],"cuts":[["ロック","롯쿤","로큰"]]},
+        "21": {"voices":["kogane","hinana","meguru","kaho"],"cuts":[["(","(","("],["飛べ (","토베 (","날아 ("],["(","(","("]]},
+        "33": "hinana",
+        "1,7,24-25": "meguru",
+        "13,28,34": "meguru+kaho",
+        "14,29": "hinana+kogane",
+        "17,35": {"voices":["meguru","kaho","kogane","hinana"],"cuts":[["(","(","("],["飛べ (","토베 (","날아 ("],["(","(","("]]},
+        "19,32": "kogane",
+        "3-6,11-12,15,18,20,22-23,26-27,30-31,36-39": "all"
+      },
+      "disputed": "8,19"
+    },
+    "refrac7ions-03-02": {
+      "sources": {
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "팬 파트표": "https://ameblo.jp/bingo69p/entry-12984072150.html"
+      },
+      "parts": {
+        "8": "hinana+kaho",
+        "23": {"voices":["kaho","all"],"cuts":[["Yeah！！| Yeah","예| 예","예!!| 예!!"]]},
+        "27": {"voices":["meguru","kogane"],"cuts":[["日常","니치조오","일상의"]]},
+        "28": "meguru+kogane",
+        "30": "hinana",
+        "33": {"voices":["hinana","all"],"cuts":[["(","(","("]]},
+        "52": {"voices":["meguru","all"],"cuts":[["Oh Yeah","오 예","오 예"]]},
+        "1,11,13-16,19-22,31,36,38,42-45,48-51": "all",
+        "2-3,9,37,46-47": "kogane",
+        "4-5,10,32,39": "meguru",
+        "6,12,17-18,34-35,40": "hinana",
+        "7,24-26,29,41": "kaho"
+      }
+    },
+    "refrac7ions-04-01": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=oa5-UdKmi9c",
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "팬 파트표": "https://ameblo.jp/bingo69p/entry-12987601991.html"
+      },
+      "parts": {
+        "9": "juri",
+        "10": {"voices":["juri","mamimi"],"cuts":[["Welcome","웰컴","환영"]]},
+        "11": {"voices":["mikoto","juri+mikoto"],"cuts":[["Eat up","이트 업 이트","다 먹어"]]},
+        "12": {"voices":["mikoto","mamimi+mikoto"],"cuts":[["Fang out","팽 아웃 팽","송곳니"]]},
+        "14": {"voices":["luca","mikoto+luca"],"cuts":[["Howling","하울링 나우 하울링","지금"]]},
+        "66": "mikoto+luca",
+        "1,3-6,44-45,64": "mikoto",
+        "2,7-8,13,33-37,65": "luca",
+        "15-16,46-47": "madoka",
+        "17-19,30,48-50,61,67,78": "asahi",
+        "20,22,24,26,51,53,55,57,68,70,72,74": "madoka+mikoto+asahi+luca",
+        "21,23,25,27,52,54,56,58,69,71,73,75": "mamimi+juri",
+        "28-29": {"voices":["asahi","mamimi+juri+mikoto+luca"],"cuts":[["(","(","("]]},
+        "31-32,62-63,79-80": "all",
+        "38-41": "mamimi",
+        "42-43": "madoka+juri+asahi",
+        "59-60,76-77": {"voices":["asahi","madoka+mamimi+juri+mikoto+luca"],"cuts":[["(","(","("]]}
+      },
+      "disputed": "1,14,28-29,59-60,68,70,72,74,76-77"
+    },
+    "refrac7ions-04-02": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=vanJXNU4g1Q"
+      },
+      "parts": {
+        "15": {"voices":["juri","mamimi"],"cuts":[["今夜","콘야","오늘 밤"]]},
+        "16": {"voices":["juri","mamimi"],"cuts":[["「Bon","본 아페티","맛있게"]]},
+        "29": "mamimi+mikoto+luca",
+        "57": {"voices":["asahi","madoka"],"cuts":[["(Oh","(오","(오"]]},
+        "1-4,20,33-34,63-64": "asahi",
+        "5-6,17,26-27,41-42,54,70-71": "madoka",
+        "7,11": "mamimi+juri",
+        "8,13-14,28,32,44,50-51,68,78": "luca",
+        "9-10,12,21,31,35,47,49,53,65,69,72-73": "mikoto",
+        "18,30,39-40,55,74": "mamimi",
+        "19,36-38,43,56,77": "juri",
+        "22-23": "juri+mikoto+luca",
+        "24-25": "madoka+mamimi+asahi",
+        "45-46,48,52,59-62,66-67": "all",
+        "75-76,79-80": "madoka+asahi"
+      }
+    },
+    "refrac7ions-05-01": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=qX7AQMHuEoA",
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110"
+      },
+      "parts": {
+        "28": {"voices":["all","mano"],"cuts":[["許せ","유루세","용서"]]},
+        "33": {"voices":["all","haruki"],"cuts":[["Ring Ring","링 링 링노","따르릉"]]},
+        "1-2,12-13,16-18,25,27,31,37,40": "all",
+        "3-5,11,19,23,26,30,32,34,38": "haruki",
+        "6-10,14-15,20-22,24,29,35-36,39": "mano"
+      }
+    },
+    "refrac7ions-05-02": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=wDn0VpZ5-BI"
+      },
+      "parts": {
+        "5": {"voices":["mano","haruki"],"cuts":[["(あの","(아노","(그"]]},
+        "1-2,6-7,13": "mano",
+        "3-4,10,14": "haruki",
+        "8-9,11-12": "all"
+      }
+    },
+    "refrac7ions-06-01": {
+      "sources": {
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110",
+        "게임 MV": "https://www.youtube.com/watch?v=8WjMWPK-N7E"
+      },
+      "parts": {
+        "3,27": "sakuya",
+        "5-6": "hiori",
+        "12,24,42": "chiyuki",
+        "22-23": "mei",
+        "33-34,46": "natsuha"
+      },
+      "estimates": {
+        "1-2": "chiyuki",
+        "4,41": "hiori",
+        "7": {"voices":["mei","natsuha"],"cuts":[["駆けゆく","카케유쿠","달려가네"]]},
+        "8-9,15,40": "natsuha",
+        "17,32": "sakuya",
+        "31,37": "mei",
+        "10-11,13-14,25-26,28-29,35-36,38-39": "all"
+      }
+    },
+    "refrac7ions-06-02": {
+      "sources": {
+        "게임 MV": "https://www.youtube.com/watch?v=qw2SzzvSvGY"
+      },
+      "estimates": {
+        "1": "sakuya",
+        "3": "natsuha",
+        "4-5": "hiori",
+        "6,9": "chiyuki",
+        "7": "mei",
+        "8,11": "all"
+      }
+    },
+    "refrac7ions-07-01": {
+      "sources": {
+        "팬 파트 영상": "https://www.youtube.com/watch?v=3YXeKffMlVE",
+        "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110"
+      },
+      "parts": {
+        "1": "amana"
+      }
+    },
+    "refrac7ions-07-02": {
+      "sources": {
+        "게임 MV": "https://www.youtube.com/watch?v=qhugiBf68XY&t=21s"
+      },
+      "estimates": {
+        "1": "yuika"
+      }
+    }
+  }
+}

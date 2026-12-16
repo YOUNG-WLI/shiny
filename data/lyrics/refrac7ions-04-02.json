@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-04-02",
+  "albumId": "refrac7ions-04",
+  "trackNumber": 2,
+  "title": "BEAST MODE",
+  "vocal": "∑ Desire",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-04-02.txt",
+    "sha256": "43aa186346d9f91782b20668013171608a03be72942e464d6fa58f4a16bec94c",
+    "originalFile": "refrac7ions-04-02.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "沸る는 たぎる로 읽었습니다. 他人은 위키 로마자와 보유 음원 약 1분 43초의 가창을 대조해 たにん으로 수정했습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "迫るたび　感じるFear",
+          "pronunciation": "세마루 타비 칸지루 피어",
+          "translation": "다가갈 때마다 느끼는 공포"
+        },
+        {
+          "number": 2,
+          "original": "それでも満たされたい",
+          "pronunciation": "소레데모 미타사레타이",
+          "translation": "그래도 채워지고 싶어"
+        },
+        {
+          "number": 3,
+          "original": "0から10　全てをChoose",
+          "pronunciation": "제로카라 주우 스베테오 추즈",
+          "translation": "0부터 10까지 전부 선택해"
+        },
+        {
+          "number": 4,
+          "original": "連鎖していく欲のMove",
+          "pronunciation": "렌사시테이쿠 요쿠노 무브",
+          "translation": "꼬리에 꼬리를 무는 욕망의 움직임"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 5,
+          "original": "「欲張りだ」とかOh, gee",
+          "pronunciation": "요쿠바리다토카 오 지",
+          "translation": "‘욕심도 많다’고? 이런"
+        },
+        {
+          "number": 6,
+          "original": "周りの声はPicky",
+          "pronunciation": "마와리노 코에와 피키",
+          "translation": "주위에선 이래라저래라"
+        },
+        {
+          "number": 7,
+          "original": "自分に嘘つけるほど",
+          "pronunciation": "지분니 우소 츠케루 호도",
+          "translation": "나 자신에게 거짓말할 수 있을 만큼"
+        },
+        {
+          "number": 8,
+          "original": "器用に生きてきてないの",
+          "pronunciation": "키요오니 이키테키테나이노",
+          "translation": "요령 좋게 살아오지 않았어"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 9,
+          "original": "Welcome to my jungle, baby",
+          "pronunciation": "웰컴 투 마이 정글 베이비",
+          "translation": "내 정글에 온 걸 환영해, 베이비"
+        },
+        {
+          "number": 10,
+          "original": "Mental　辛い覚悟はReady？",
+          "pronunciation": "멘타루 츠라이 카쿠고와 레디",
+          "translation": "마음고생할 각오는 됐어?"
+        },
+        {
+          "number": 11,
+          "original": "I don't wait, I don't ask, I don't bow",
+          "pronunciation": "아이 돈트 웨이트 아이 돈트 애스크 아이 돈트 바우",
+          "translation": "기다리지도, 묻지도, 고개 숙이지도 않아"
+        },
+        {
+          "number": 12,
+          "original": "That's how I live, scream out, and fly kick",
+          "pronunciation": "댓츠 하우 아이 리브 스크림 아웃 앤 플라이 킥",
+          "translation": "그게 내 방식, 소리 지르고 날아 차"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 13,
+          "original": "野望が増えるほど燃える炎",
+          "pronunciation": "야보오가 후에루 호도 모에루 호노오",
+          "translation": "야망이 커질수록 타오르는 불꽃"
+        },
+        {
+          "number": 14,
+          "original": "狂おしいほど沸るPassionで研いだClaws",
+          "pronunciation": "쿠루오시이 호도 타기루 패션데 토이다 클로즈",
+          "translation": "미칠 듯 끓어오르는 열정으로 벼린 발톱"
+        },
+        {
+          "number": 15,
+          "original": "My hunger burns　今夜のDish",
+          "pronunciation": "마이 헝거 번즈 콘야노 디시",
+          "translation": "허기가 타올라, 오늘 밤 요리는"
+        },
+        {
+          "number": 16,
+          "original": "SのRank 「Bon appetit」",
+          "pronunciation": "에스노 랭크 본 아페티",
+          "translation": "S급이야, 맛있게 드시길"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 17,
+          "original": "The endless feel　本能に従って",
+          "pronunciation": "디 엔들리스 필 혼노오니 시타갓테",
+          "translation": "끝없는 감각, 본능을 따라"
+        },
+        {
+          "number": 18,
+          "original": "I set it free　毒味なんてNonsense",
+          "pronunciation": "아이 셋 잇 프리 도쿠미난테 논센스",
+          "translation": "풀어 버려, 독이 들었나 맛보다니 말도 안 돼"
+        },
+        {
+          "number": 19,
+          "original": "甘そうで眩い程Dangerous",
+          "pronunciation": "아마소오데 마바유이 호도 데인저러스",
+          "translation": "달콤해 보여, 눈부실 만큼 위험해"
+        },
+        {
+          "number": 20,
+          "original": "それでもTake it all, yeah",
+          "pronunciation": "소레데모 테이크 잇 올 예",
+          "translation": "그래도 전부 차지해, 예"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 21,
+          "original": "(Attention！)",
+          "pronunciation": "(어텐션)",
+          "translation": "(주목!)"
+        },
+        {
+          "number": 22,
+          "original": "Claw, claw, claws out",
+          "pronunciation": "클로 클로 클로즈 아웃",
+          "translation": "발톱, 발톱, 발톱을 꺼내"
+        },
+        {
+          "number": 23,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 24,
+          "original": "Claw, claw, claws out",
+          "pronunciation": "클로 클로 클로즈 아웃",
+          "translation": "발톱, 발톱, 발톱을 꺼내"
+        },
+        {
+          "number": 25,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 26,
+          "original": "Yeah I'm in the BEAST MODE",
+          "pronunciation": "예 아임 인 더 비스트 모드",
+          "translation": "그래, 난 지금 야수 모드"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 27,
+          "original": "最上級の BEAST MODE",
+          "pronunciation": "사이조오큐우노 비스트 모드",
+          "translation": "최상급 야수 모드"
+        },
+        {
+          "number": 28,
+          "original": "(Gotta get, woah！)",
+          "pronunciation": "(가러 겟 워)",
+          "translation": "(손에 넣어야지, 워!)"
+        },
+        {
+          "number": 29,
+          "original": "Claw, claw, claws out",
+          "pronunciation": "클로 클로 클로즈 아웃",
+          "translation": "발톱, 발톱, 발톱을 꺼내"
+        },
+        {
+          "number": 30,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 31,
+          "original": "Don't stop, do the hunt",
+          "pronunciation": "돈트 스톱 두 더 헌트",
+          "translation": "멈추지 마, 사냥에 나서"
+        },
+        {
+          "number": 32,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 33,
+          "original": "Yeah I'm in the BEAST MODE",
+          "pronunciation": "예 아임 인 더 비스트 모드",
+          "translation": "그래, 난 지금 야수 모드"
+        },
+        {
+          "number": 34,
+          "original": "魅せるわ BEAST MODE",
+          "pronunciation": "미세루와 비스트 모드",
+          "translation": "매혹시켜 줄게, 야수 모드"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 35,
+          "original": "(邪魔させない I never get down)",
+          "pronunciation": "(자마사세나이 아이 네버 겟 다운)",
+          "translation": "(방해하게 두지 않아, 절대 쓰러지지 않아)"
+        },
+        {
+          "number": 36,
+          "original": "Yeah, yeah",
+          "pronunciation": "예 예",
+          "translation": "예, 예"
+        },
+        {
+          "number": 37,
+          "original": "前に倣えじゃ届かぬGoal",
+          "pronunciation": "마에니 나라에자 토도카누 골",
+          "translation": "앞사람만 따라가선 닿을 수 없는 목표"
+        },
+        {
+          "number": 38,
+          "original": "自分の価値観のままに踊る",
+          "pronunciation": "지분노 카치칸노 마마니 오도루",
+          "translation": "내가 믿는 대로 춤을 춰"
+        },
+        {
+          "number": 39,
+          "original": "「常識」の文字は　過去にとっくに",
+          "pronunciation": "조오시키노 모지와 카코니 톳쿠니",
+          "translation": "‘상식’이라는 글자는 옛날 옛적에"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 40,
+          "original": "そう辞書から破り捨てたからThat's it！",
+          "pronunciation": "소오 지쇼카라 야부리스테타카라 댓츠 잇",
+          "translation": "그래, 사전에서 찢어 버렸거든, 그거야!"
+        },
+        {
+          "number": 41,
+          "original": "他人と違うRoadも　生き抜くと",
+          "pronunciation": "타닌토 치가우 로오도모 이키누쿠토",
+          "translation": "남과 다른 길도 끝까지 살아 내면"
+        },
+        {
+          "number": 42,
+          "original": "景色は　きっとBeautiful",
+          "pronunciation": "케시키와 킷토 뷰티풀",
+          "translation": "그 풍경은 분명 아름다울 거야"
+        },
+        {
+          "number": 43,
+          "original": "ご覧よ Supernormal show",
+          "pronunciation": "고란요 슈퍼노멀 쇼",
+          "translation": "자, 봐, 상식을 뛰어넘는 쇼를"
+        },
+        {
+          "number": 44,
+          "original": "(Oh-oh-oh-oh, oh-oh-oh-oh)",
+          "pronunciation": "(오 오 오 오 오 오 오 오)",
+          "translation": "(오 오 오 오, 오 오 오 오)"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 45,
+          "original": "Ey, ey, ey, ey",
+          "pronunciation": "에이 에이 에이 에이",
+          "translation": "에이 에이 에이 에이"
+        },
+        {
+          "number": 46,
+          "original": "Hear！　鳴り響くHowl",
+          "pronunciation": "히어 나리히비쿠 하울",
+          "translation": "들어 봐! 울려 퍼지는 포효"
+        },
+        {
+          "number": 47,
+          "original": "(La la la la la la la)",
+          "pronunciation": "(라 라 라 라 라 라 라)",
+          "translation": "(라 라 라 라 라 라 라)"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 48,
+          "original": "Hear！　空を切り裂く",
+          "pronunciation": "히어 소라오 키리사쿠",
+          "translation": "들어 봐! 하늘을 가르는"
+        },
+        {
+          "number": 49,
+          "original": "(La la la la la la la)",
+          "pronunciation": "(라 라 라 라 라 라 라)",
+          "translation": "(라 라 라 라 라 라 라)"
+        },
+        {
+          "number": 50,
+          "original": "孤高のRefrain　世界の果て",
+          "pronunciation": "코코오노 리프레인 세카이노 하테",
+          "translation": "고고한 후렴이 세상 끝까지"
+        },
+        {
+          "number": 51,
+          "original": "聞こえるまで Oh, I don't lie myself",
+          "pronunciation": "키코에루마데 오 아이 돈트 라이 마이셀프",
+          "translation": "들릴 때까지, 오, 나 자신을 속이지 않아"
+        },
+        {
+          "number": 52,
+          "original": "Hear！　鳴り響くHowl",
+          "pronunciation": "히어 나리히비쿠 하울",
+          "translation": "들어 봐! 울려 퍼지는 포효"
+        },
+        {
+          "number": 53,
+          "original": "(La la la la, howling never ends)",
+          "pronunciation": "(라 라 라 라 하울링 네버 엔즈)",
+          "translation": "(라 라 라 라, 포효는 끝나지 않아)"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 54,
+          "original": "The endless feel　本能に従って",
+          "pronunciation": "디 엔들리스 필 혼노오니 시타갓테",
+          "translation": "끝없는 감각, 본능을 따라"
+        },
+        {
+          "number": 55,
+          "original": "I set it free　毒味なんてNonsense",
+          "pronunciation": "아이 셋 잇 프리 도쿠미난테 논센스",
+          "translation": "풀어 버려, 독이 들었나 맛보다니 말도 안 돼"
+        },
+        {
+          "number": 56,
+          "original": "甘そうで眩い程Dangerous",
+          "pronunciation": "아마소오데 마바유이 호도 데인저러스",
+          "translation": "달콤해 보여, 눈부실 만큼 위험해"
+        },
+        {
+          "number": 57,
+          "original": "それでもTake it all, yeah (Oh！)",
+          "pronunciation": "소레데모 테이크 잇 올 예 (오)",
+          "translation": "그래도 전부 차지해, 예 (오!)"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 58,
+          "original": "(Attention！)",
+          "pronunciation": "(어텐션)",
+          "translation": "(주목!)"
+        },
+        {
+          "number": 59,
+          "original": "Claw, claw, claws out",
+          "pronunciation": "클로 클로 클로즈 아웃",
+          "translation": "발톱, 발톱, 발톱을 꺼내"
+        },
+        {
+          "number": 60,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 61,
+          "original": "Claw, claw, claws out",
+          "pronunciation": "클로 클로 클로즈 아웃",
+          "translation": "발톱, 발톱, 발톱을 꺼내"
+        },
+        {
+          "number": 62,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 63,
+          "original": "Yeah I'm in the BEAST MODE",
+          "pronunciation": "예 아임 인 더 비스트 모드",
+          "translation": "그래, 난 지금 야수 모드"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "lines": [
+        {
+          "number": 64,
+          "original": "最上級の BEAST MODE",
+          "pronunciation": "사이조오큐우노 비스트 모드",
+          "translation": "최상급 야수 모드"
+        },
+        {
+          "number": 65,
+          "original": "(Gotta get, woah！)",
+          "pronunciation": "(가러 겟 워)",
+          "translation": "(손에 넣어야지, 워!)"
+        },
+        {
+          "number": 66,
+          "original": "Claw, claw, claws out",
+          "pronunciation": "클로 클로 클로즈 아웃",
+          "translation": "발톱, 발톱, 발톱을 꺼내"
+        },
+        {
+          "number": 67,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 68,
+          "original": "Don't stop, do the hunt",
+          "pronunciation": "돈트 스톱 두 더 헌트",
+          "translation": "멈추지 마, 사냥에 나서"
+        },
+        {
+          "number": 69,
+          "original": "Dadidadida",
+          "pronunciation": "다디다디다",
+          "translation": "다디다디다"
+        },
+        {
+          "number": 70,
+          "original": "Yeah I'm in the BEAST MODE",
+          "pronunciation": "예 아임 인 더 비스트 모드",
+          "translation": "그래, 난 지금 야수 모드"
+        },
+        {
+          "number": 71,
+          "original": "魅せるわ BEAST MODE",
+          "pronunciation": "미세루와 비스트 모드",
+          "translation": "매혹시켜 줄게, 야수 모드"
+        },
+        {
+          "number": 72,
+          "original": "(邪魔させない I never get down)",
+          "pronunciation": "(자마사세나이 아이 네버 겟 다운)",
+          "translation": "(방해하게 두지 않아, 절대 쓰러지지 않아)"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "lines": [
+        {
+          "number": 73,
+          "original": "I'm a beast, 止められないDesire",
+          "pronunciation": "아임 어 비스트 토메라레나이 디자이어",
+          "translation": "난 야수야, 멈출 수 없는 욕망"
+        },
+        {
+          "number": 74,
+          "original": "I'm a beast, 飼いならされない",
+          "pronunciation": "아임 어 비스트 카이나라사레나이",
+          "translation": "난 야수야, 길들일 수 없어"
+        },
+        {
+          "number": 75,
+          "original": "Turn it on, turn it on, turn the BEAST MODE",
+          "pronunciation": "턴 잇 온 턴 잇 온 턴 더 비스트 모드",
+          "translation": "켜 봐, 켜 봐, 야수 모드를 켜"
+        },
+        {
+          "number": 76,
+          "original": "Turn it on, turn it on, turn the BEAST MODE",
+          "pronunciation": "턴 잇 온 턴 잇 온 턴 더 비스트 모드",
+          "translation": "켜 봐, 켜 봐, 야수 모드를 켜"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "lines": [
+        {
+          "number": 77,
+          "original": "I'm a beast, 止められないDesire",
+          "pronunciation": "아임 어 비스트 토메라레나이 디자이어",
+          "translation": "난 야수야, 멈출 수 없는 욕망"
+        },
+        {
+          "number": 78,
+          "original": "I'm a beast, 飼いならされない",
+          "pronunciation": "아임 어 비스트 카이나라사레나이",
+          "translation": "난 야수야, 길들일 수 없어"
+        },
+        {
+          "number": 79,
+          "original": "Turn it on, turn it on, turn the BEAST MODE",
+          "pronunciation": "턴 잇 온 턴 잇 온 턴 더 비스트 모드",
+          "translation": "켜 봐, 켜 봐, 야수 모드를 켜"
+        },
+        {
+          "number": 80,
+          "original": "Turn it on, turn it on, turn the BEAST MODE",
+          "pronunciation": "턴 잇 온 턴 잇 온 턴 더 비스트 모드",
+          "translation": "켜 봐, 켜 봐, 야수 모드를 켜"
+        }
+      ]
+    }
+  ]
+}

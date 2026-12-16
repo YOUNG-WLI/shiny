@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-01-01",
+  "albumId": "refrac7ions-01",
+  "trackNumber": 1,
+  "title": "カウントダウンラブ",
+  "vocal": "I’m a Cutie Finder",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-01-01.txt",
+    "sha256": "568ac080be05ed2a45b197b18c966b5aa2a61dc802c94aab38ca1a5fbd8f4617",
+    "originalFile": "refrac7ions-01-01.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "원문의 HarryUp은 Hurry up으로 해석했습니다. 말이 끊기는 m은 생략 부호로 표현했습니다. ×2와 ×3은 원문처럼 반복 기호로 나타냈습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "んん、なんだろなぁ～もうほんとにこの私がいるってのに",
+          "pronunciation": "응응 난다로나아 모오 혼토니 코노 와타시가 이룻테노니",
+          "translation": "으음, 대체 뭘까~ 정말이지, 이 내가 있는데도"
+        },
+        {
+          "number": 2,
+          "original": "誰よりも君の事想ってる人がこんなにも近くにいるんだけどなぁ",
+          "pronunciation": "다레요리모 키미노 코토 오못테루 히토가 콘나니모 치카쿠니 이룬다케도나아",
+          "translation": "누구보다 너를 생각하는 사람이 이렇게나 가까이 있는데 말이야"
+        },
+        {
+          "number": 3,
+          "original": "よーし、こうとなったら！",
+          "pronunciation": "요오시 코오 낫타라",
+          "translation": "좋아, 이렇게 된 이상!"
+        },
+        {
+          "number": 4,
+          "original": "そろりそろりと参ります！",
+          "pronunciation": "소로리 소로리토 마이리마스",
+          "translation": "살금살금 다가가겠습니다!"
+        },
+        {
+          "number": 5,
+          "original": "シュビデュビAre you ready Go！！",
+          "pronunciation": "슈비듀비 아 유 레디 고",
+          "translation": "슈비듀비 준비됐어? 출발!!"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 6,
+          "original": "ねぇこの後予定とかあるの？",
+          "pronunciation": "네에 코노 아토 요테이토카 아루노",
+          "translation": "있잖아, 이따가 약속 같은 거 있어?"
+        },
+        {
+          "number": 7,
+          "original": "帰り道も一緒だしどお？",
+          "pronunciation": "카에리미치모 잇쇼다시 도오",
+          "translation": "집에 가는 길도 같은데 어때?"
+        },
+        {
+          "number": 8,
+          "original": "そいえば今日髪の分け目変えたんだよ",
+          "pronunciation": "소이에바 쿄오 카미노 와케메 카에탄다요",
+          "translation": "참, 나 오늘 머리 가르마 바꿨는데"
+        },
+        {
+          "number": 9,
+          "original": "気づいてる？",
+          "pronunciation": "키즈이테루",
+          "translation": "눈치챘어?"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 10,
+          "original": "んん、ある手ない手どの手使ってもあんまり実感ないな",
+          "pronunciation": "응응 아루 테 나이 테 도노 테 츠캇테모 안마리 짓칸 나이나",
+          "translation": "으음, 있는 수 없는 수 다 써 봐도 별로 와닿질 않네"
+        },
+        {
+          "number": 11,
+          "original": "どうなんだろこれそうだな脈ないのかな？だなんて",
+          "pronunciation": "도오난다로 코레 소오다나 먀쿠 나이노카나 다난테",
+          "translation": "이거 어떡하지, 역시 가망이 없나? 막 이러고"
+        },
+        {
+          "number": 12,
+          "original": "なんなら鈍感なのは私の方なんじゃないのかな？",
+          "pronunciation": "난나라 돈칸나노와 와타시노 호오난자 나이노카나",
+          "translation": "어쩌면 눈치 없는 건 내 쪽 아닐까?"
+        },
+        {
+          "number": 13,
+          "original": "えーーーい！知らーーーん！",
+          "pronunciation": "에에이 시라안",
+          "translation": "에라, 몰라아!"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 14,
+          "original": "(I am a venusだ×3)",
+          "pronunciation": "(아이 앰 어 비너스다 ×3)",
+          "translation": "(난 여신이야 ×3)"
+        },
+        {
+          "number": 15,
+          "original": "(You のそう女神)",
+          "pronunciation": "(유우노 소오 메가미)",
+          "translation": "(너의, 그래, 여신)"
+        },
+        {
+          "number": 16,
+          "original": "(I am a venusだ×2(ハイ！ハイ！))",
+          "pronunciation": "(아이 앰 어 비너스다 ×2 (하이 하이))",
+          "translation": "(난 여신이야 ×2 (하이! 하이!))"
+        },
+        {
+          "number": 17,
+          "original": "(I am a venusだよ)",
+          "pronunciation": "(아이 앰 어 비너스다요)",
+          "translation": "(내가 바로 여신이야)"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 18,
+          "original": "周りに目移りしないでよ私だって",
+          "pronunciation": "마와리니 메우츠리 시나이데요 와타시닷테",
+          "translation": "다른 데 한눈팔지 마, 나도 말이야"
+        },
+        {
+          "number": 19,
+          "original": "(I want you)",
+          "pronunciation": "(아이 원트 유)",
+          "translation": "(널 원해)"
+        },
+        {
+          "number": 20,
+          "original": "なんだか少しでも一緒にいたいんだけど",
+          "pronunciation": "난다카 스코시데모 잇쇼니 이타인다케도",
+          "translation": "왠지 조금이라도 같이 있고 싶은데"
+        },
+        {
+          "number": 21,
+          "original": "(I need you)",
+          "pronunciation": "(아이 니드 유)",
+          "translation": "(네가 필요해)"
+        },
+        {
+          "number": 22,
+          "original": "ねぇねぇそろそろ気づいちゃってるんじゃない？って",
+          "pronunciation": "네에 네에 소로소로 키즈이챳테룬자 나잇테",
+          "translation": "있지, 있지, 이제 슬슬 눈치챈 거 아니냐구"
+        },
+        {
+          "number": 23,
+          "original": "さぁキュンとしてね？",
+          "pronunciation": "사아 큥토 시테네",
+          "translation": "자, 두근거려 줘, 응?"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 24,
+          "original": "「もぉ…こっち向いて？」",
+          "pronunciation": "모오 콧치 무이테",
+          "translation": "“참… 이쪽 좀 봐 줄래?”"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 25,
+          "original": "ちょっちょっちょこっと照れたピース",
+          "pronunciation": "춋 춋 초콧토 테레타 피이스",
+          "translation": "살짝, 살짝 수줍게 브이"
+        },
+        {
+          "number": 26,
+          "original": "だんだん噛み合っていくペース",
+          "pronunciation": "단단 카미앗테이쿠 페에스",
+          "translation": "점점 맞아 가는 우리 속도"
+        },
+        {
+          "number": 27,
+          "original": "バンバン撃ち抜かれるエールを",
+          "pronunciation": "반반 우치누카레루 에에루오",
+          "translation": "가슴을 빵빵 꿰뚫는 응원을"
+        },
+        {
+          "number": 28,
+          "original": "ドキドキハートが伝播してる",
+          "pronunciation": "도키도키 하아토가 덴파시테루",
+          "translation": "두근거리는 마음이 전해지고 있어"
+        },
+        {
+          "number": 29,
+          "original": "もういっその事キミと永遠に",
+          "pronunciation": "모오 잇소노 코토 키미토 에이엔니",
+          "translation": "이젠 차라리 너와 영원히"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 30,
+          "original": "エンドレスラブ＆キッス",
+          "pronunciation": "엔도레스 라부 앤 킷스",
+          "translation": "끝없는 사랑과 키스"
+        },
+        {
+          "number": 31,
+          "original": "感情ドバって乱す合図",
+          "pronunciation": "칸조오 도밧테 미다스 아이즈",
+          "translation": "감정이 왈칵 쏟아져 뒤엉키는 신호"
+        },
+        {
+          "number": 32,
+          "original": "どぎまぎスタートほら目を合わせてよ",
+          "pronunciation": "도기마기 스타아토 호라 메오 아와세테요",
+          "translation": "허둥지둥 시작해, 자, 눈을 맞춰 줘"
+        },
+        {
+          "number": 33,
+          "original": "指先なぞって教えてあげる",
+          "pronunciation": "유비사키 나좃테 오시에테 아게루",
+          "translation": "손끝을 따라 그리며 알려 줄게"
+        },
+        {
+          "number": 34,
+          "original": "恋と気づくまでのカウントダウンラブ(BANG！)",
+          "pronunciation": "코이토 키즈쿠마데노 카운토다운 라부 (뱅)",
+          "translation": "사랑인 걸 알아챌 때까지 카운트다운 러브 (빵!)"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 35,
+          "original": "目と目あわせクラクラりん",
+          "pronunciation": "메토 메 아와세 쿠라쿠라링",
+          "translation": "눈과 눈이 마주치면 어질어질"
+        },
+        {
+          "number": 36,
+          "original": "いつでも準備は出来てる",
+          "pronunciation": "이츠데모 준비와 데키테루",
+          "translation": "언제든 준비됐어"
+        },
+        {
+          "number": 37,
+          "original": "触れ合えばもうクラクラりん",
+          "pronunciation": "후레아에바 모오 쿠라쿠라링",
+          "translation": "서로 스치면 벌써 어질어질"
+        },
+        {
+          "number": 38,
+          "original": "私だけ見ててね？絶対！",
+          "pronunciation": "와타시다케 미테테네 젯타이",
+          "translation": "나만 바라봐 줘, 응? 꼭이야!"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 39,
+          "original": "朝のご挨拶から決まるモチベーション",
+          "pronunciation": "아사노 고아이사츠카라 키마루 모치베에숀",
+          "translation": "아침 인사부터 결정되는 의욕"
+        },
+        {
+          "number": 40,
+          "original": "(視覚、聴覚、言語の3つで人の印象は決定します)",
+          "pronunciation": "(시카쿠 초오카쿠 겐고노 밋츠데 히토노 인쇼오와 켓테이시마스)",
+          "translation": "(시각, 청각, 언어, 이 세 가지로 사람의 인상이 결정됩니다)"
+        },
+        {
+          "number": 41,
+          "original": "余すことなくチェック今日も可愛いでしょ？",
+          "pronunciation": "아마스 코토 나쿠 쳇쿠 쿄오모 카와이이데쇼",
+          "translation": "빠짐없이 체크, 오늘도 귀엽지?"
+        },
+        {
+          "number": 42,
+          "original": "(HeyHey！HarryUp！ショータイム",
+          "pronunciation": "(헤이 헤이 허리 업 쇼오타이무",
+          "translation": "(헤이 헤이! 서둘러! 쇼타임"
+        },
+        {
+          "number": 43,
+          "original": "さぁキミだけのワンタイム！)",
+          "pronunciation": "사아 키미다케노 완타이무)",
+          "translation": "자, 너만을 위한 단 한 번의 시간!)"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 44,
+          "original": "一進一退一期一会に感謝と成長感じる",
+          "pronunciation": "잇신잇타이 이치고이치에니 칸샤토 세이초오 칸지루",
+          "translation": "일진일퇴, 단 한 번뿐인 만남에 감사와 성장을 느끼는"
+        },
+        {
+          "number": 45,
+          "original": "エナジー！",
+          "pronunciation": "에나지이",
+          "translation": "에너지!"
+        },
+        {
+          "number": 46,
+          "original": "神よ、いやはや私が可愛いから試練とご褒美を…！？",
+          "pronunciation": "카미요 이야하야 와타시가 카와이이카라 시렌토 고호오비오",
+          "translation": "신이시여, 세상에, 제가 귀여워서 시련과 상을 함께…!?"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 47,
+          "original": "ただ一向あんまり実感ないなぁ",
+          "pronunciation": "타다 잇코오 안마리 짓칸 나이나아",
+          "translation": "근데 여전히 실감이 잘 안 나네"
+        },
+        {
+          "number": 48,
+          "original": "どうなんだろこれけど実際問題振り向いてくれたら",
+          "pronunciation": "도오난다로 코레 케도 짓사이 몬다이 후리무이테 쿠레타라",
+          "translation": "이거 어쩌지, 근데 사실 네가 날 돌아봐 주면"
+        },
+        {
+          "number": 49,
+          "original": "一切さほど問題なし！",
+          "pronunciation": "잇사이 사호도 몬다이 나시",
+          "translation": "뭐든 별문제 없어!"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 50,
+          "original": "(i am a venusだ×3)",
+          "pronunciation": "(아이 앰 어 비너스다 ×3)",
+          "translation": "(난 여신이야 ×3)"
+        },
+        {
+          "number": 51,
+          "original": "(You のそう女神)",
+          "pronunciation": "(유우노 소오 메가미)",
+          "translation": "(너의, 그래, 여신)"
+        },
+        {
+          "number": 52,
+          "original": "(I am a venusだ×3(ハイ！ハイ！))",
+          "pronunciation": "(아이 앰 어 비너스다 ×3 (하이 하이))",
+          "translation": "(난 여신이야 ×3 (하이! 하이!))"
+        },
+        {
+          "number": 53,
+          "original": "「フフ、まったく不器用なんだから少しは素直になってm」",
+          "pronunciation": "후후 맛타쿠 부키요오난다카라 스코시와 스나오니 낫테…",
+          "translation": "“후후, 정말 서투르다니까. 조금은 솔직해져 봐…”"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "lines": [
+        {
+          "number": 54,
+          "original": "だぁー！！これじゃない気がするぅ！",
+          "pronunciation": "다아 코레자 나이 키가 스루우",
+          "translation": "으아!! 이건 아닌 것 같아!"
+        },
+        {
+          "number": 55,
+          "original": "(I want you)",
+          "pronunciation": "(아이 원트 유)",
+          "translation": "(널 원해)"
+        },
+        {
+          "number": 56,
+          "original": "特等席最前から観ててほしいな？",
+          "pronunciation": "토쿠토오세키 사이젠카라 미테테 호시이나",
+          "translation": "맨 앞 특등석에서 지켜봐 주면 좋겠는데?"
+        },
+        {
+          "number": 57,
+          "original": "(I need you)",
+          "pronunciation": "(아이 니드 유)",
+          "translation": "(네가 필요해)"
+        },
+        {
+          "number": 58,
+          "original": "ねぇねぇぼちぼち分かっちゃってるんじゃない？って",
+          "pronunciation": "네에 네에 보치보치 와캇챳테룬자 나잇테",
+          "translation": "있지, 있지, 슬슬 알아챈 거 아니냐구"
+        },
+        {
+          "number": 59,
+          "original": "さぁキュンとしてね？",
+          "pronunciation": "사아 큥토 시테네",
+          "translation": "자, 두근거려 줘, 응?"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "lines": [
+        {
+          "number": 60,
+          "original": "「もう…こっち来てよ！」",
+          "pronunciation": "모오 콧치 키테요",
+          "translation": "“정말… 이리 와!”"
+        },
+        {
+          "number": 61,
+          "original": "ちょっちょっちょこっとキミにピース",
+          "pronunciation": "춋 춋 초콧토 키미니 피이스",
+          "translation": "살짝, 살짝 너에게 브이"
+        },
+        {
+          "number": 62,
+          "original": "ガンガン駆け引きでのレース",
+          "pronunciation": "간간 카케히키데노 레에스",
+          "translation": "치열한 밀고 당기기 레이스"
+        },
+        {
+          "number": 63,
+          "original": "だんだん気付けば距離近づいて",
+          "pronunciation": "단단 키즈케바 쿄리 치카즈이테",
+          "translation": "어느새 조금씩 가까워진 거리"
+        },
+        {
+          "number": 64,
+          "original": "ドキドキハートが伝播してる",
+          "pronunciation": "도키도키 하아토가 덴파시테루",
+          "translation": "두근거리는 마음이 전해지고 있어"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "lines": [
+        {
+          "number": 65,
+          "original": "もういっその事私永遠に",
+          "pronunciation": "모오 잇소노 코토 와타시 에이엔니",
+          "translation": "이젠 차라리 나 영원히"
+        },
+        {
+          "number": 66,
+          "original": "ハピネスラブ＆キッス",
+          "pronunciation": "하피네스 라부 앤 킷스",
+          "translation": "행복과 사랑과 키스"
+        },
+        {
+          "number": 67,
+          "original": "愛をドバって示す合図",
+          "pronunciation": "아이오 도밧테 시메스 아이즈",
+          "translation": "사랑을 왈칵 쏟아 보여 주는 신호"
+        },
+        {
+          "number": 68,
+          "original": "あたふたスタートほらまた寝れないよ",
+          "pronunciation": "아타후타 스타아토 호라 마타 네레나이요",
+          "translation": "허둥지둥 시작해, 봐, 또 잠을 못 자잖아"
+        },
+        {
+          "number": 69,
+          "original": "指折り数えて教えてあげる",
+          "pronunciation": "유비오리 카조에테 오시에테 아게루",
+          "translation": "손가락 접어 가며 세어 알려 줄게"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "lines": [
+        {
+          "number": 70,
+          "original": "恋に気づくまでのカウントダウンラブ",
+          "pronunciation": "코이니 키즈쿠마데노 카운토다운 라부",
+          "translation": "사랑을 알아챌 때까지 카운트다운 러브"
+        },
+        {
+          "number": 71,
+          "original": "んん、そうだなぁ灯台下暗しって言葉が合うのかなぁ？",
+          "pronunciation": "응응 소오다나아 토오다이 모토 쿠라싯테 코토바가 아우노카나아",
+          "translation": "으음, 그렇지, 등잔 밑이 어둡단 말이 딱 맞으려나?"
+        },
+        {
+          "number": 72,
+          "original": "漫画の無神経主人公かぁ！って思いますよね？",
+          "pronunciation": "망가노 무신케이 슈진코오카앗테 오모이마스요네",
+          "translation": "만화에 나오는 무신경한 주인공이냐고! 싶죠?"
+        },
+        {
+          "number": 73,
+          "original": "もう我慢ならない！",
+          "pronunciation": "모오 가만 나라나이",
+          "translation": "더는 못 참아!"
+        },
+        {
+          "number": 74,
+          "original": "分かりやすく参ります",
+          "pronunciation": "와카리야스쿠 마이리마스",
+          "translation": "알기 쉽게 가겠습니다"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "lines": [
+        {
+          "number": 75,
+          "original": "シュビデュビAre you ready Go！",
+          "pronunciation": "슈비듀비 아 유 레디 고",
+          "translation": "슈비듀비 준비됐어? 출발!"
+        },
+        {
+          "number": 76,
+          "original": "ちょっと強がりで照れくさくて",
+          "pronunciation": "촛토 츠요가리데 테레쿠사쿠테",
+          "translation": "조금은 센 척하고 쑥스럽기도 해"
+        },
+        {
+          "number": 77,
+          "original": "でも止まれないの",
+          "pronunciation": "데모 토마레나이노",
+          "translation": "그런데 멈출 수 없어"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "lines": [
+        {
+          "number": 78,
+          "original": "いつかを待ち続けたいよ私を見ててね",
+          "pronunciation": "이츠카오 마치츠즈케타이요 와타시오 미테테네",
+          "translation": "언젠가 올 그날을 계속 기다리고 싶어, 나를 지켜봐 줘"
+        },
+        {
+          "number": 79,
+          "original": "「すき」",
+          "pronunciation": "스키",
+          "translation": "“좋아해”"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "lines": [
+        {
+          "number": 80,
+          "original": "エンドレスラブ＆キッス",
+          "pronunciation": "엔도레스 라부 앤 킷스",
+          "translation": "끝없는 사랑과 키스"
+        },
+        {
+          "number": 81,
+          "original": "感情ドバって乱す合図",
+          "pronunciation": "칸조오 도밧테 미다스 아이즈",
+          "translation": "감정이 왈칵 쏟아져 뒤엉키는 신호"
+        },
+        {
+          "number": 82,
+          "original": "1.2.Ready？スタートほら目を合わせてよ",
+          "pronunciation": "원 투 레디 스타아토 호라 메오 아와세테요",
+          "translation": "하나, 둘, 준비됐어? 시작! 자, 눈을 맞춰 줘"
+        },
+        {
+          "number": 83,
+          "original": "指先なぞって教えてあげる",
+          "pronunciation": "유비사키 나좃테 오시에테 아게루",
+          "translation": "손끝을 따라 그리며 알려 줄게"
+        },
+        {
+          "number": 84,
+          "original": "恋と気づくまでをカウントダウンラブ(BANG！)",
+          "pronunciation": "코이토 키즈쿠마데오 카운토다운 라부 (뱅)",
+          "translation": "사랑인 걸 알아챌 순간까지 카운트다운 러브 (빵!)"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "lines": [
+        {
+          "number": 85,
+          "original": "目と目あわせクラクラりん",
+          "pronunciation": "메토 메 아와세 쿠라쿠라링",
+          "translation": "눈과 눈이 마주치면 어질어질"
+        },
+        {
+          "number": 86,
+          "original": "いつでも準備は出来てる",
+          "pronunciation": "이츠데모 준비와 데키테루",
+          "translation": "언제든 준비됐어"
+        },
+        {
+          "number": 87,
+          "original": "触れ合えばもうクラクラりん",
+          "pronunciation": "후레아에바 모오 쿠라쿠라링",
+          "translation": "서로 스치면 벌써 어질어질"
+        },
+        {
+          "number": 88,
+          "original": "今すぐ抱きしめて",
+          "pronunciation": "이마 스구 다키시메테",
+          "translation": "지금 당장 안아 줘"
+        },
+        {
+          "number": 89,
+          "original": "私だけ見ててね？絶対！",
+          "pronunciation": "와타시다케 미테테네 젯타이",
+          "translation": "나만 바라봐 줘, 응? 꼭이야!"
+        }
+      ]
+    }
+  ]
+}

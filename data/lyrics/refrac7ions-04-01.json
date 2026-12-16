@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "id": "refrac7ions-04-01",
+  "albumId": "refrac7ions-04",
+  "trackNumber": 1,
+  "title": "SUPER DUPER DREAMER",
+  "vocal": "∑ Desire",
+  "source": {
+    "type": "local-tag",
+    "receivedAt": "2026-12-16",
+    "inputFile": "manual_input/refrac7ions/refrac7ions-04-01.txt",
+    "sha256": "ec7a33740385255665061cff5b68b32616fcb09137975a6157c38c5d627c6a51",
+    "originalFile": "refrac7ions-04-01.original.txt",
+    "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "보유 MP3의 USLT에서 빈 줄을 정리하고 연 구분을 편집했습니다. 비어 있지 않은 가사 줄은 태그와 같습니다.",
+    "過ったら는 보유 음원에서 よぎったら로 들립니다. 제목은 크게 꿈꾸는 사람이라는 뜻으로 풀었습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "Ey Ey Ey",
+          "pronunciation": "에이 에이 에이",
+          "translation": "에이 에이 에이"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 2,
+          "original": "Hello",
+          "pronunciation": "헬로",
+          "translation": "안녕"
+        },
+        {
+          "number": 3,
+          "original": "噂が呼ぶSix girl's",
+          "pronunciation": "우와사가 요부 식스 걸즈",
+          "translation": "소문이 자자한 여섯 소녀"
+        },
+        {
+          "number": 4,
+          "original": "お待たせHere I am",
+          "pronunciation": "오마타세 히어 아이 앰",
+          "translation": "기다렸지, 내가 왔어"
+        },
+        {
+          "number": 5,
+          "original": "目指すはそうQueen's throne",
+          "pronunciation": "메자스와 소오 퀸즈 스론",
+          "translation": "노리는 건 그래, 여왕의 옥좌"
+        },
+        {
+          "number": 6,
+          "original": "狙った獲物をKilling shot",
+          "pronunciation": "네랏타 에모노오 킬링 샷",
+          "translation": "점찍은 사냥감에 결정적인 한 방"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 7,
+          "original": "どんな状況でも毎日",
+          "pronunciation": "돈나 조오쿄오데모 마이니치",
+          "translation": "어떤 상황에서든 매일"
+        },
+        {
+          "number": 8,
+          "original": "Alright　弛まずにHunting",
+          "pronunciation": "올라잇 타유마즈니 헌팅",
+          "translation": "좋아, 쉬지 않고 사냥해"
+        },
+        {
+          "number": 9,
+          "original": "Gimme, gimme more, gimme, gimme more, more",
+          "pronunciation": "기미 기미 모어 기미 기미 모어 모어",
+          "translation": "더 줘, 더 줘, 더 많이"
+        },
+        {
+          "number": 10,
+          "original": "ギリギリの刺激もWelcome",
+          "pronunciation": "기리기리노 시게키모 웰컴",
+          "translation": "아슬아슬한 자극도 환영이야"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 11,
+          "original": "茨の道のスリルもご馳走Eat up, eat up",
+          "pronunciation": "이바라노 미치노 스리루모 고치소오 이트 업 이트 업",
+          "translation": "가시밭길의 스릴도 진수성찬이야, 다 먹어 치워"
+        },
+        {
+          "number": 12,
+          "original": "欲望のままになりふり構わずFang out, fang out",
+          "pronunciation": "요쿠보오노 마마니 나리후리 카마와즈 팽 아웃 팽 아웃",
+          "translation": "욕망이 이끄는 대로 체면 따윈 버리고 송곳니를 드러내"
+        },
+        {
+          "number": 13,
+          "original": "Choose to do or die　遊び気分なら問題外",
+          "pronunciation": "추즈 투 두 오어 다이 아소비키분나라 몬다이가이",
+          "translation": "죽기 살기로 덤벼, 장난삼아 할 거면 논외야"
+        },
+        {
+          "number": 14,
+          "original": "最高の未来　求めてHowling now, howling now",
+          "pronunciation": "사이코오노 미라이 모토메테 하울링 나우 하울링 나우",
+          "translation": "최고의 미래를 찾아 지금 울부짖어"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 15,
+          "original": "過去の鮮やかなEchoes",
+          "pronunciation": "카코노 아자야카나 에코즈",
+          "translation": "과거의 선명한 메아리"
+        },
+        {
+          "number": 16,
+          "original": "キミと塗り替える覚悟",
+          "pronunciation": "키미토 누리카에루 카쿠고",
+          "translation": "너와 함께 새로 칠할 각오"
+        },
+        {
+          "number": 17,
+          "original": "抑えきれないFeelin' (Feelin')",
+          "pronunciation": "오사에키레나이 필링 (필링)",
+          "translation": "억누를 수 없는 감정 (감정)"
+        },
+        {
+          "number": 18,
+          "original": "広げた翼に (Shiny)",
+          "pronunciation": "히로게타 츠바사니 (샤이니)",
+          "translation": "활짝 편 날개에 (눈부시게)"
+        },
+        {
+          "number": 19,
+          "original": "願いを込めEverybody go",
+          "pronunciation": "네가이오 코메 에브리바디 고",
+          "translation": "소원을 담아, 다 같이 가자"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 20,
+          "original": "Hey！ Let's shout out loud",
+          "pronunciation": "헤이 렛츠 샤우트 아웃 라우드",
+          "translation": "자, 목청껏 외치자"
+        },
+        {
+          "number": 21,
+          "original": "We are！",
+          "pronunciation": "위 아",
+          "translation": "우리는!"
+        },
+        {
+          "number": 22,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 23,
+          "original": "Never gonna give up",
+          "pronunciation": "네버 거너 기브 업",
+          "translation": "절대 포기하지 않아"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 24,
+          "original": "Hey！ Let's shout out loud",
+          "pronunciation": "헤이 렛츠 샤우트 아웃 라우드",
+          "translation": "자, 목청껏 외치자"
+        },
+        {
+          "number": 25,
+          "original": "We are！",
+          "pronunciation": "위 아",
+          "translation": "우리는!"
+        },
+        {
+          "number": 26,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 27,
+          "original": "せーのでHot damn",
+          "pronunciation": "세에노데 핫 댐",
+          "translation": "하나 둘에, 끝내주네"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 28,
+          "original": "響かせるGrowl (Awww)",
+          "pronunciation": "히비카세루 그라울 (아우)",
+          "translation": "으르렁대며 울려 퍼뜨려 (아우)"
+        },
+        {
+          "number": 29,
+          "original": "本能にGive it all (Wow)",
+          "pronunciation": "혼노오니 기브 잇 올 (와우)",
+          "translation": "본능에 전부 맡겨 (와우)"
+        },
+        {
+          "number": 30,
+          "original": "ブレずにずっと",
+          "pronunciation": "부레즈니 즛토",
+          "translation": "흔들림 없이 계속"
+        },
+        {
+          "number": 31,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 32,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 33,
+          "original": "群れる気ないわLike a lonely beast",
+          "pronunciation": "무레루 키나이와 라이크 어 론리 비스트",
+          "translation": "무리 지을 맘 없어, 외로운 짐승처럼"
+        },
+        {
+          "number": 34,
+          "original": "But I'm rum-pum-pum-pum　昂るSoul",
+          "pronunciation": "벗 아임 럼 펌 펌 펌 타카부루 소울",
+          "translation": "하지만 난 럼 펌 펌 펌, 달아오르는 영혼"
+        },
+        {
+          "number": 35,
+          "original": "犠牲？　自制？　過ったらLoser",
+          "pronunciation": "기세이 지세이 요깃타라 루저",
+          "translation": "희생? 자제? 머릿속을 스치면 패배자"
+        },
+        {
+          "number": 36,
+          "original": "時代？　期待？　そんなん知らない",
+          "pronunciation": "지다이 키타이 손난 시라나이",
+          "translation": "시대? 기대? 그런 건 몰라"
+        },
+        {
+          "number": 37,
+          "original": "Brrrrrr！",
+          "pronunciation": "브르르르",
+          "translation": "브르르르!"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 38,
+          "original": "HaterはShutoutして",
+          "pronunciation": "헤이터와 셧아웃시테",
+          "translation": "악플러들은 차단하고"
+        },
+        {
+          "number": 39,
+          "original": "It's timeさぁDress upして",
+          "pronunciation": "잇츠 타임 사아 드레스 업시테",
+          "translation": "때가 왔어, 자, 멋지게 차려입고"
+        },
+        {
+          "number": 40,
+          "original": "煌めきのStageへと",
+          "pronunciation": "키라메키노 스테에지에토",
+          "translation": "반짝이는 무대를 향해"
+        },
+        {
+          "number": 41,
+          "original": "戸惑いは捨てていこう",
+          "pronunciation": "토마도이와 스테테 이코오",
+          "translation": "망설임은 버리고 가자"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 42,
+          "original": "好奇心は栄養",
+          "pronunciation": "코오키신와 에이요오",
+          "translation": "호기심은 영양분"
+        },
+        {
+          "number": 43,
+          "original": "飛び乗れGet it on",
+          "pronunciation": "토비노레 겟 잇 온",
+          "translation": "올라타, 시작하자"
+        },
+        {
+          "number": 44,
+          "original": "時を超え混ざり合う",
+          "pronunciation": "토키오 코에 마자리아우",
+          "translation": "시간을 넘어 한데 어우러지는"
+        },
+        {
+          "number": 45,
+          "original": "奇跡みたいなこのStoryline",
+          "pronunciation": "키세키 미타이나 코노 스토리라인",
+          "translation": "기적 같은 이 이야기"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 46,
+          "original": "「弱さ」の中に潜む",
+          "pronunciation": "요와사노 나카니 히소무",
+          "translation": "‘약함’ 속에 숨어 있는"
+        },
+        {
+          "number": 47,
+          "original": "「強さ」信じ抜く覚悟",
+          "pronunciation": "츠요사 신지누쿠 카쿠고",
+          "translation": "‘강함’을 끝까지 믿을 각오"
+        },
+        {
+          "number": 48,
+          "original": "胸に秘めたBelieve (Believe)",
+          "pronunciation": "무네니 히메타 빌리브 (빌리브)",
+          "translation": "가슴에 간직한 믿음 (믿음)"
+        },
+        {
+          "number": 49,
+          "original": "解き放て空に (Runnin')",
+          "pronunciation": "토키하나테 소라니 (러닝)",
+          "translation": "하늘로 풀어 줘 (달려)"
+        },
+        {
+          "number": 50,
+          "original": "願いを込めEverybody go",
+          "pronunciation": "네가이오 코메 에브리바디 고",
+          "translation": "소원을 담아, 다 같이 가자"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 51,
+          "original": "Hey！ Let's shout out loud",
+          "pronunciation": "헤이 렛츠 샤우트 아웃 라우드",
+          "translation": "자, 목청껏 외치자"
+        },
+        {
+          "number": 52,
+          "original": "We are！",
+          "pronunciation": "위 아",
+          "translation": "우리는!"
+        },
+        {
+          "number": 53,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 54,
+          "original": "Never gonna give up",
+          "pronunciation": "네버 거너 기브 업",
+          "translation": "절대 포기하지 않아"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "lines": [
+        {
+          "number": 55,
+          "original": "Hey！ Let's shout out loud",
+          "pronunciation": "헤이 렛츠 샤우트 아웃 라우드",
+          "translation": "자, 목청껏 외치자"
+        },
+        {
+          "number": 56,
+          "original": "We are！",
+          "pronunciation": "위 아",
+          "translation": "우리는!"
+        },
+        {
+          "number": 57,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 58,
+          "original": "せーのでHot damn",
+          "pronunciation": "세에노데 핫 댐",
+          "translation": "하나 둘에, 끝내주네"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "lines": [
+        {
+          "number": 59,
+          "original": "夢を描こう (Awww)",
+          "pronunciation": "유메오 에가코오 (아우)",
+          "translation": "꿈을 그리자 (아우)"
+        },
+        {
+          "number": 60,
+          "original": "共にShine it on (Wow)",
+          "pronunciation": "토모니 샤인 잇 온 (와우)",
+          "translation": "함께 빛을 비춰 (와우)"
+        },
+        {
+          "number": 61,
+          "original": "振り向かずGo",
+          "pronunciation": "후리무카즈 고",
+          "translation": "뒤돌아보지 말고 가"
+        },
+        {
+          "number": 62,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 63,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "lines": [
+        {
+          "number": 64,
+          "original": "Lock！ Lock on your dreams",
+          "pronunciation": "록 록 온 유어 드림즈",
+          "translation": "조준해, 네 꿈을 겨눠"
+        },
+        {
+          "number": 65,
+          "original": "Lock！ Lock on your dreams",
+          "pronunciation": "록 록 온 유어 드림즈",
+          "translation": "조준해, 네 꿈을 겨눠"
+        },
+        {
+          "number": 66,
+          "original": "Lock！ Lock on your dreams",
+          "pronunciation": "록 록 온 유어 드림즈",
+          "translation": "조준해, 네 꿈을 겨눠"
+        },
+        {
+          "number": 67,
+          "original": "Woh oh oh～ Yeah",
+          "pronunciation": "워 오 오 예",
+          "translation": "워 오 오~ 예"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "lines": [
+        {
+          "number": 68,
+          "original": "Hey！ Let's shout out loud",
+          "pronunciation": "헤이 렛츠 샤우트 아웃 라우드",
+          "translation": "자, 목청껏 외치자"
+        },
+        {
+          "number": 69,
+          "original": "We are！",
+          "pronunciation": "위 아",
+          "translation": "우리는!"
+        },
+        {
+          "number": 70,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 71,
+          "original": "Never gonna give up",
+          "pronunciation": "네버 거너 기브 업",
+          "translation": "절대 포기하지 않아"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "lines": [
+        {
+          "number": 72,
+          "original": "Hey！ Let's shout out loud",
+          "pronunciation": "헤이 렛츠 샤우트 아웃 라우드",
+          "translation": "자, 목청껏 외치자"
+        },
+        {
+          "number": 73,
+          "original": "We are！",
+          "pronunciation": "위 아",
+          "translation": "우리는!"
+        },
+        {
+          "number": 74,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 75,
+          "original": "せーのでHot damn",
+          "pronunciation": "세에노데 핫 댐",
+          "translation": "하나 둘에, 끝내주네"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "lines": [
+        {
+          "number": 76,
+          "original": "響かせるGrowl (Awww)",
+          "pronunciation": "히비카세루 그라울 (아우)",
+          "translation": "으르렁대며 울려 퍼뜨려 (아우)"
+        },
+        {
+          "number": 77,
+          "original": "本能にGive it all (Wow)",
+          "pronunciation": "혼노오니 기브 잇 올 (와우)",
+          "translation": "본능에 전부 맡겨 (와우)"
+        },
+        {
+          "number": 78,
+          "original": "ブレずにずっと",
+          "pronunciation": "부레즈니 즛토",
+          "translation": "흔들림 없이 계속"
+        },
+        {
+          "number": 79,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        },
+        {
+          "number": 80,
+          "original": "SUPER DUPER DREAMER",
+          "pronunciation": "슈퍼 듀퍼 드리머",
+          "translation": "엄청난 꿈을 꾸는 사람"
+        }
+      ]
+    }
+  ]
+}
