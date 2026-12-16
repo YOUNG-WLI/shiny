@@ -54,12 +54,17 @@ def run():
                 ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
                 port_file = Path(profile) / 'DevToolsActivePort'
                 for _ in range(100):
-                    if port_file.exists():
-                        break
+                    try:
+                        port = port_file.read_text().splitlines()[0]
+                        if port.isdigit():
+                            break
+                    except (FileNotFoundError, PermissionError, IndexError):
+                        pass
                     if process.poll() is not None:
                         raise RuntimeError('Chrome exited before starting DevTools')
                     time.sleep(.1)
-                port = port_file.read_text().splitlines()[0]
+                else:
+                    raise RuntimeError('Timed out waiting for Chrome')
                 tabs = json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json'))
                 tab = next(tab for tab in tabs if tab['type'] == 'page' and tab['url'] == 'about:blank')
                 socket = websocket.create_connection(tab['webSocketDebuggerUrl'], origin='http://localhost', timeout=20)
@@ -105,6 +110,54 @@ def run():
                       const check = (ok, name) => { if (!ok) throw Error(name); };
                       const $ = s => document.querySelector(s);
                       const tick = () => new Promise(resolve => setTimeout(resolve, 25));
+                      const plain = node => {
+                        if (!node.querySelector('.call-run')) return node.textContent;
+                        const copy = node.cloneNode(true);
+                        copy.querySelectorAll('.call-run').forEach(n => n.remove());
+                        return copy.textContent;
+                      };
+                      const verifyCues = (row, items, layer, id) => {
+                        const rank = c => Array.isArray(c.at) ? c.at[layer][0] :
+                          ({'전주':-2, '직전':-1, '직후':10000, '간주':10001, '후주':10002})[c.at];
+                        const sorted = [...items].sort((a,b) => rank(a)-rank(b));
+                        const actual = [...row.querySelectorAll('.call-cue')];
+                        check(actual.length === sorted.length, 'cue count '+id);
+                        const target = row.querySelectorAll('.lyric-text')[layer];
+                        for (const [j, cue] of actual.entries()) {
+                          const {at, kind, text} = sorted[j];
+                          const where = id+' '+layer+' '+text;
+                          check(cue.offsetHeight && cue.dataset.kind === kind && cue.textContent === text, 'cue '+where);
+                          const rect = cue.getBoundingClientRect();
+                          check(rect.left >= 0 && rect.right <= innerWidth, 'cue in viewport '+where);
+                          const section = cue.closest('.call-section');
+                          if (section) {
+                            check(section.querySelector('.section-name').textContent === at, 'section label '+where);
+                            check(at === '전주' ? rect.bottom <= target.getBoundingClientRect().top :
+                              rect.top >= target.getBoundingClientRect().bottom, 'section position '+where);
+                            continue;
+                          }
+                          const spot = cue.closest('.call-spot');
+                          const word = spot.querySelector('.call-word');
+                          const base = word.getBoundingClientRect();
+                          const run = spot.querySelector('.call-run').getBoundingClientRect();
+                          check(base.height <= parseFloat(getComputedStyle(word).lineHeight) + 1, 'wrapped onset '+where);
+                          check(target.contains(spot) && rect.top >= base.bottom - 1, 'calls below lyric '+where);
+                          const range = document.createRange();
+                          range.selectNodeContents(target);
+                          range.setEndBefore(word);
+                          const offset = Array.from(plain(range.cloneContents())).length;
+                          const end = offset + Array.from(word.textContent).length;
+                          if (at === '직전') {
+                            check(!offset && run.right <= base.left, 'before first word '+where);
+                          } else if (at === '직후' || (at[layer][0] === at[layer][1] && at[layer][0] > 0)) {
+                            const stop = at === '직후' ? Array.from(plain(target)).length : at[layer][0];
+                            check(end === stop && run.left >= base.right, 'after marked word '+where);
+                          } else {
+                            check(offset === at[layer][0] && Math.abs(rect.left - base.left) < 1, 'aligned onset '+where);
+                          }
+                        }
+                        return actual.length;
+                      };
                       const rgb = hex => 'rgb(' + hex.slice(1).match(/../g).map(v => parseInt(v, 16)).join(', ') + ')';
                       const contrast = hex => {
                         const linear = hex.slice(1).match(/../g).map(v => parseInt(v, 16)/255)
@@ -116,7 +169,7 @@ def run():
                       const ids = Object.values(expected).flatMap(group => group.ids);
                       check(SONGBOOK_DATA.map(song => song.id).join() === ids.join(), 'catalog order');
                       check(!$('#call-toggle').checked && $('#call-details').hidden &&
-                            !$('.call-cue').offsetHeight, 'calls off by default');
+                            !$('.call-cue'), 'calls off by default');
                       $('#call-toggle').click();
                       check($('#call-toggle').checked && $('.call-cue').offsetHeight, 'enable calls');
                       series[1].click(); await tick();
@@ -185,27 +238,14 @@ def run():
                         } else check(!$('.part-label'), 'no unverified labels');
                         for (let i = 0; i < source.length; i++) {
                           const expectedCues = guide?.lines[i+1] || [];
-                          const actual = [...rows[i].querySelectorAll('.call-cue')];
-                          check(actual.length === expectedCues.length, 'cue count');
-                          if (actual.length) annotated++;
-                          for (const [j, cue] of actual.entries()) {
-                            cues++;
-                            const {when, kind, text} = expectedCues[j];
-                            check(cue.offsetHeight > 0 && cue.querySelector('.call-kind').innerText === kind &&
-                                  cue.querySelector('.call-when').innerText === when &&
-                                  cue.querySelector('.call-text').textContent === text, 'cue contents');
-                            const rect = cue.getBoundingClientRect();
-                            const before = when === '전주' || when === '직전';
-                            check(before ? rect.bottom <= rows[i].querySelector('.original').getBoundingClientRect().top :
-                                  rect.top >= rows[i].querySelector('.translation').getBoundingClientRect().bottom,
-                                  'cue position '+song.id+' '+(i+1));
-                          }
+                          cues += verifyCues(rows[i], expectedCues, 0, song.id+' '+(i+1));
+                          if (expectedCues.length) annotated++;
                           const part = parts?.lines[i+1];
                           if (part) assigned++;
                           if (part?.cuts) split++;
                           for (const [k, layer] of ['original', 'pronunciation', 'translation'].entries()) {
                             const node = rows[i].querySelector('.'+layer);
-                            check(node.textContent === source[i][layer], 'exact text');
+                            check(plain(node) === source[i][layer], 'exact text');
                             const phrases = part?.cuts ? [...node.querySelectorAll('.phrase')] : [node];
                             check(phrases.length === (part?.voices.length || 1), 'phrase count');
                             let start = 0;
@@ -213,7 +253,7 @@ def run():
                               const idol = parts?.members[part?.voices[j]];
                               check(getComputedStyle(phrase).color === rgb(idol?.ink || '#000000'), 'lyric color');
                               const end = part?.cuts?.[j]?.[k];
-                              check(phrase.textContent === Array.from(source[i][layer]).slice(start,end).join(''), 'phrase boundary');
+                              check(plain(phrase) === Array.from(source[i][layer]).slice(start,end).join(''), 'phrase boundary');
                               start = end;
                             }
                           }
@@ -227,11 +267,11 @@ def run():
                           $('#part-toggle').click();
                           check(first.offsetHeight && !$('.part-label').offsetHeight, 'calls without parts');
                           $('[data-layer=translation]').click();
-                          check(first.offsetHeight && !$('.translation').offsetHeight, 'calls without translation');
+                          check($('.call-cue').offsetHeight && !$('.translation').offsetHeight, 'calls without translation');
                           $('[data-layer=translation]').click();
                           $('#part-toggle').click();
                           $('#call-toggle').click();
-                          check(!first.offsetHeight && $('#call-details').hidden && $('.part-label').offsetHeight,
+                          check(!$('.call-cue') && $('#call-details').hidden && $('.part-label').offsetHeight,
                                 'parts without calls');
                           $('#call-toggle').click();
                         }
@@ -262,6 +302,22 @@ def run():
                         }
                         check(!$('#lyrics').querySelector('button,[role=button],.selected'), 'plain lyrics');
                         check(document.documentElement.scrollWidth <= innerWidth, 'no overflow');
+                        if (innerWidth === 320 && guide) {
+                          for (let i=0; i<12; i++) $('#larger').click();
+                          for (const [k, layer] of ['original','pronunciation','translation'].entries()) {
+                            const currentRows = document.querySelectorAll('.lyric-line');
+                            for (const [number, items] of Object.entries(guide.lines)) {
+                              verifyCues(currentRows[number-1], items, k, song.id+' '+number);
+                              check(plain(currentRows[number-1].querySelector('.'+layer)) === source[number-1][layer],
+                                    'fallback lyric text');
+                            }
+                            check(document.documentElement.scrollWidth <= innerWidth, '28px overflow '+song.id+' '+layer);
+                            if (k < 2) $('[data-layer='+layer+']').click();
+                          }
+                          $('[data-layer=original]').click();
+                          $('[data-layer=pronunciation]').click();
+                          for (let i=0; i<12; i++) $('#smaller').click();
+                        }
                         total += rows.length;
                       }
                       check(total === Object.values(expected).reduce((n, group) => n+group.lines, 0), 'all lyric lines');
@@ -310,6 +366,7 @@ def run():
                         })()''')
                     if width in [1280, 390]:
                         for name, song in [('calls', 'refrac7ions-01-02'), ('snap', 'refrac7ions-02-01'),
+                                           ('timing', 'refrac7ions-01-01'),
                                            ('ui', 'laca-25301-01'), ('pj', 'refrac7ions-02-01'),
                                            ('duet', 'refrac7ions-02-02'), ('parts', 'refrac7ions-01-02'),
                                            ('preview', 'refrac7ions-02-03')]:
@@ -318,6 +375,8 @@ def run():
                                 evaluate("document.querySelector('#call-toggle').click()")
                             if name == 'duet':
                                 evaluate("document.querySelectorAll('.lyric-line')[6].scrollIntoView()")
+                            if name == 'timing':
+                                evaluate("document.querySelectorAll('.lyric-line')[24].scrollIntoView()")
                             image = cdp('Page.captureScreenshot', {'format': 'png', 'captureBeyondViewport': False})
                             (artifacts / f'{name}-{width}.png').write_bytes(base64.b64decode(image['data']))
                     else:

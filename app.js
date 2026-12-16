@@ -27,7 +27,6 @@
     $('#part-toggle').checked = showParts;
     $('#lyrics').classList.toggle('show-parts', showParts);
     $('#call-toggle').checked = showCalls;
-    $('#lyrics').classList.toggle('show-calls', showCalls);
     $('#call-details').hidden = !showCalls || $('#call-view').hidden;
     for (const layer of layers) {
       $(`[data-layer="${layer}"]`).checked = visible[layer];
@@ -139,31 +138,108 @@
     $('#call-view').hidden = !calls;
     $('#call-note').textContent = calls?.note || '';
     $('#call-jump').hidden = !calls || !Object.keys(calls.lines).length;
+    const kinds = new Set(Object.values(calls?.lines || {}).flat().map(cue => cue.kind));
+    $('#call-key').replaceChildren(...Array.from(kinds, kind => {
+      const label = span('call-key-item', kind);
+      label.dataset.kind = kind;
+      return label;
+    }));
     if (calls) $('#call-source').href = calls.url;
     else $('#call-source').removeAttribute('href');
   }
 
-  function callCue({kind, when, text}) {
-    const cue = document.createElement('div');
-    cue.className = 'call-cue';
-    cue.dataset.kind = kind;
-    cue.append(span('call-when', when), span('call-kind', kind), span('call-text', text));
-    return cue;
+  function callRun(cues, sequence = false) {
+    const run = span('call-run', '');
+    run.lang = 'ko';
+    for (const {kind, text, stack} of cues) {
+      const cue = span('call-cue', text);
+      cue.dataset.kind = kind;
+      cue.title = kind;
+      cue.setAttribute('aria-label', `${kind} ${text}`);
+      if (!run.lastChild || (sequence && !stack)) run.append(span('call-stack', ''));
+      run.lastChild.append(cue);
+    }
+    return run;
   }
 
-  function renderText(text, layer, part, members) {
+  function callSection(name, cues) {
+    const section = document.createElement('div');
+    section.className = 'call-section';
+    section.append(span('section-name', name), callRun(cues, true));
+    return section;
+  }
+
+  // Keep the response in the same inline grid as the word, even across a line wrap.
+  function fillPhrase(parent, chars, from, to, points) {
+    let cursor = from;
+    for (const [index, {start, end, side, cues}] of points.entries()) {
+      if (start < from || start >= to) continue;
+      let left = start;
+      let right = Math.min(end, to);
+      if (side === 'after') {
+        // A trailing response stays with the preceding word, including punctuation.
+        const prior = chars.slice(cursor, right).join('');
+        const suffix = prior.match(/(?:[A-Za-z0-9']+|[가-힣]+|[^\s]{1,3})[^\p{L}\p{N}]*$/u);
+        if (suffix) left = right - Array.from(suffix[0]).length;
+      } else {
+        // Include neighbouring syllables so a wide call does not separate a word.
+        let limit = Math.min(to, points[index+1]?.start ?? to);
+        if (chars[limit-1] === '(') limit--;
+        const width = Math.max(...cues.map(cue => Array.from(cue.text.trim()).length));
+        right = Math.min(limit, Math.max(right, start + Math.min(side ? 3 : width, 8)));
+        while (right < limit && /[a-z]/i.test(chars[right-1]) && /[a-z]/i.test(chars[right])) right++;
+        if (right < limit && chars[right] === ')') right++;
+      }
+      const open = !side && left > cursor && chars[left-1] === '(';
+      parent.append(chars.slice(cursor, open ? left-1 : left).join(''));
+      const spot = span('call-spot', '');
+      if (open) spot.append(span('call-open', '('));
+      if (side) spot.dataset.side = side;
+      spot.append(span('call-word', chars.slice(left, right).join('')), callRun(cues, !!side));
+      parent.append(spot);
+      cursor = right;
+    }
+    parent.append(chars.slice(cursor, to).join(''));
+  }
+
+  function callPoints(cues, layerIndex, length) {
+    const points = new Map();
+    for (const cue of cues) {
+      let [start, end] = Array.isArray(cue.at) ? cue.at[layerIndex] : [0, 0];
+      let side = '';
+      if (cue.at === '직전') side = 'before';
+      if (cue.at === '직후' || (start === end && start > 0)) {
+        side = 'after';
+        end = cue.at === '직후' ? length : start;
+        start = end - 1;
+      }
+      const key = side + start;
+      if (!points.has(key)) points.set(key, {start, end, side, cues: []});
+      points.get(key).cues.push(cue);
+    }
+    return [...points.values()].sort((a, b) => a.start - b.start);
+  }
+
+  function renderText(text, layer, part, members, cues) {
     const node = document.createElement('p');
     node.className = `lyric-text ${layer}`;
     node.lang = layer === 'original' ? 'ja' : 'ko';
-    if (!part?.cuts) {
+    if (!part?.cuts && !cues.length) {
       node.textContent = text;
       return node;
     }
     const chars = Array.from(text);
+    const layerIndex = layers.indexOf(layer);
+    const points = callPoints(cues, layerIndex, chars.length);
+    if (!part?.cuts) {
+      fillPhrase(node, chars, 0, chars.length, points);
+      return node;
+    }
     let start = 0;
     part.voices.forEach((voice, index) => {
-      const end = part.cuts[index]?.[layers.indexOf(layer)] ?? chars.length;
-      const phrase = span('phrase', chars.slice(start, end).join(''));
+      const end = part.cuts[index]?.[layerIndex] ?? chars.length;
+      const phrase = span('phrase', '');
+      fillPhrase(phrase, chars, start, end, points);
       if (members[voice]) phrase.style.setProperty('--part-ink', members[voice].ink);
       node.append(phrase);
       start = end;
@@ -204,6 +280,20 @@
     renderPartInfo(song);
     renderCallInfo(song.calls);
     updateView();
+    renderLyrics(song);
+    for (const [selector, target] of [['#previous-song', tracks[index - 1]], ['#next-song', tracks[index + 1]]]) {
+      const link = $(selector);
+      link.hidden = !target;
+      if (target) { link.href = `#${target.id}`; link.title = target.title; }
+      else { link.removeAttribute('href'); link.removeAttribute('title'); }
+    }
+    $('#status').textContent = `${song.title}, ${song.vocal}`;
+    savePreferences();
+    if (moveToTop) window.scrollTo({top: 0, behavior: 'instant'});
+  }
+
+  function renderLyrics(song) {
+    const callLayer = layers.find(layer => visible[layer]);
     const parts = song.parts;
     const hasParts = parts && Object.keys(parts.lines).length > 0;
     const fragment = document.createDocumentFragment();
@@ -223,28 +313,20 @@
           const solo = !current.cuts && parts.members[current.voices[0]];
           if (solo) group.style.setProperty('--part-ink', solo.ink);
         }
+        const cues = showCalls ? song.calls?.lines[line.number] ?? [] : [];
+        const inline = cues.filter(c => Array.isArray(c.at) || c.at === '직전' || c.at === '직후');
         for (const layer of layers) {
-          group.append(renderText(line[layer], layer, part, parts?.members));
+          group.append(renderText(line[layer], layer, part, parts?.members, layer === callLayer ? inline : []));
         }
-        const first = group.firstChild;
-        for (const cue of song.calls?.lines[line.number] || []) {
-          const before = cue.when === '전주' || cue.when === '직전';
-          group.insertBefore(callCue(cue), before ? first : null);
+        for (const name of ['전주', '간주', '후주']) {
+          const section = cues.filter(cue => cue.at === name);
+          if (section.length) group.insertBefore(callSection(name, section), name === '전주' ? group.firstChild : null);
         }
         block.append(group);
       }
       fragment.append(block);
     }
     $('#lyrics').replaceChildren(fragment);
-    for (const [selector, target] of [['#previous-song', tracks[index - 1]], ['#next-song', tracks[index + 1]]]) {
-      const link = $(selector);
-      link.hidden = !target;
-      if (target) { link.href = `#${target.id}`; link.title = target.title; }
-      else { link.removeAttribute('href'); link.removeAttribute('title'); }
-    }
-    $('#status').textContent = `${song.title}, ${song.vocal}`;
-    savePreferences();
-    if (moveToTop) window.scrollTo({top: 0, behavior: 'instant'});
   }
 
   if (!songs.length) { $('#load-error').hidden = false; return; }
@@ -268,10 +350,11 @@
   $('#call-toggle').addEventListener('change', event => {
     showCalls = event.target.checked;
     updateView();
+    renderLyrics(songs.find(song => song.id === currentId));
     savePreferences();
   });
   $('#call-jump').addEventListener('click', () => {
-    const line = $('#lyrics .call-cue')?.parentElement;
+    const line = $('#lyrics .call-cue')?.closest('.lyric-line');
     if (!line) return;
     line.tabIndex = -1;
     line.focus({preventScroll: true});
@@ -290,6 +373,7 @@
         return;
       }
       visible[layer] = event.target.checked;
+      if (showCalls) renderLyrics(songs.find(song => song.id === currentId));
       updateView(); savePreferences();
     });
   }
