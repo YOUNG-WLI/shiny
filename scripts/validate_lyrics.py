@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from calls import compile_calls
 from catalog import ROOT, SOURCE_LABELS, albums, reference, source_for, track_id as song_id
 from parts import compile_parts
 
@@ -182,6 +183,8 @@ def validate(write_review=False):
     require({p.with_suffix('.original.txt') for p in seen_outputs} == set((ROOT / 'data/lyrics').glob('*.original.txt')),
             'Unexpected or missing original snapshot')
     parts = compile_parts(songs)
+    calls = compile_calls(songs)
+    print(f"PASS call guides: {len(calls)} songs, {sum(len(g['lines']) for g in calls.values())} annotated lines")
     summary += ['', f'총 **{song_count}곡 · {line_count}줄 · {stanza_count}연**.', '',
                 '[PJ: REFRAC7IONS 가창 파트 검토](parts.md)', '',
                 '[곡별 검토 메모](notes.md)', '',
@@ -194,7 +197,7 @@ def validate(write_review=False):
         (review_dir / 'notes.md').write_text('\n'.join(notes), encoding='utf-8')
         (review_dir / 'parts.md').write_text(part_review(songs, parts), encoding='utf-8')
     print(f'PASS total: {song_count} songs, {line_count} lines, {stanza_count} stanzas')
-    return parts
+    return parts, calls
 
 
 if __name__ == '__main__':

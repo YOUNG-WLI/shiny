@@ -40,24 +40,31 @@ main { width: min(100% - 24px, 1100px); margin: 0 auto; }
 .song-heading p { font-size: 14px; margin: 8px 0; line-height: 1.6; }
 #song-source { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; margin-top: 14px; font-size: 13px; }
 #song-source a { color: #175f8a; }
-#part-view { margin-top: 10px; font-size: 13px; }
-.part-tools, .part-tools label, #part-members, #part-links, .part-label {
+.reader-tools, #part-view, .reader-tools label, #part-members, #part-links, .part-label, .call-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 4px 12px;
 }
-.part-tools { gap: 0 18px; }
-.part-tools label { cursor: pointer; gap: 5px; min-height: 36px; }
-.part-tools input { margin: 0; }
+.reader-tools, #part-details, #call-details { font-size: 13px; }
+.reader-tools { gap: 0 22px; }
+.reader-tools:has(> :not([hidden])) { margin-top: 10px; }
+.reader-tools label { cursor: pointer; gap: 5px; min-height: 36px; }
+.reader-tools input { margin: 0; }
 #part-info { border: 0; padding: 8px 0; color: #46545f; }
 #part-info::after { content: ' ▾'; }
 #part-info[aria-expanded="true"]::after { content: ' ▴'; }
 #part-info:hover { text-decoration: underline; text-underline-offset: 4px; }
 #part-details { max-width: 560px; margin: 6px auto 0; border-block: 1px solid #dde5eb; padding: 14px 8px; }
-#part-details p, .song-heading #part-unavailable { font-size: 13px; font-weight: 400; color: #495562; word-break: keep-all; }
+#part-details p, #call-details p, .song-heading #part-unavailable { font-size: 13px; font-weight: 400; color: #495562; word-break: keep-all; }
 #part-links { color: #175f8a; line-height: 1.8; }
+#call-details { max-width: 520px; margin: 0 auto; }
+#call-details p { margin: 4px 0; }
+.call-links { gap: 0 18px; color: #175f8a; }
+.call-links a, #call-jump { padding: 7px 0; }
+#call-jump { color: inherit; border: 0; }
+#call-jump:hover { text-decoration: underline; text-underline-offset: 4px; }
 h1 { font-size: 23px; font-weight: 700; line-height: 1.5; margin: 10px 0; overflow-wrap: anywhere; }
 #lyrics { text-align: center; font-size: var(--lyric-size); line-height: 1.5; font-weight: 700; }
 .stanza + .stanza { margin-top: 26px; }
@@ -88,6 +95,31 @@ h1 { font-size: 23px; font-weight: 700; line-height: 1.5; margin: 10px 0; overfl
 .handoff { color: #56626e; }
 .unassigned { color: #5b6873; }
 .part-status { font-weight: 400; color: #76521d; background: #fff5de; padding: 1px 6px; border-radius: 4px; }
+.call-cue { display: none; }
+.show-calls .call-cue {
+  display: flex;
+  align-items: baseline;
+  gap: .5em;
+  width: fit-content;
+  max-width: 100%;
+  margin: .3em auto .75em;
+  border-radius: .45em;
+  padding: .25em .7em;
+  background: #fff0f2;
+  color: #a22143;
+  font-size: max(14px, .92em);
+  line-height: 1.5;
+  print-color-adjust: exact;
+}
+.call-cue[data-kind="박수"], .call-cue[data-kind="스냅"] { color: #08614c; background: #e8f8ef; }
+.call-cue[data-kind="PPPH"] { color: #204e99; background: #edf4ff; }
+.call-cue[data-kind="와이퍼"] { color: #653ba0; background: #f4edff; }
+.call-kind, .call-when { flex: none; font-size: max(12px, .85em); }
+.call-when { color: #4e5963; font-weight: 400; border-right: 1px solid #0003; padding-right: .58em; }
+.call-text { text-align: left; word-break: keep-all; overflow-wrap: anywhere; }
+.show-calls .call-cue + .call-cue { margin-top: -.45em; }
+.show-calls .call-cue:first-child { margin: .75em auto .3em; }
+.show-calls.show-parts .lyric-line .call-cue + .part-label { padding-top: 0; }
 #lyrics.hide-original .original, #lyrics.hide-pronunciation .pronunciation, #lyrics.hide-translation .translation { display: none; }
 .song-navigation { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 28px; margin: 48px 0 32px; font-size: 14px; }
 .song-navigation a { padding: 10px 0; }
@@ -108,7 +140,7 @@ footer p { margin-top: 20px; }
 }
 @media print {
   :root { background: white; }
-  .site-header, .song-navigation, footer, .skip-link, #part-view { display: none; }
+  .site-header, .song-navigation, footer, .skip-link, .reader-tools, #part-details, .call-links { display: none; }
   main { width: 100%; }
   .lyric-line { break-inside: avoid; }
 }

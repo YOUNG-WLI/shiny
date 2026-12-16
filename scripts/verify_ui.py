@@ -27,6 +27,7 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
 
 def run():
     expected = {}
+    guides = json.loads((ROOT / 'data/calls.json').read_text(encoding='utf-8'))
     for series, album in albums():
         group = expected.setdefault(series, {'ids': [], 'pending': 0, 'lines': 0, 'wiki': {}})
         group['pending'] += len(album.get('unreleased', []))
@@ -99,6 +100,7 @@ def run():
                     cdp('Emulation.setDeviceMetricsOverride', {'width': width, 'height': height, 'deviceScaleFactor': 1, 'mobile': width < 600})
                     load(url + '#laca-25301-01')
                     evaluate('window.expected = ' + json.dumps(expected))
+                    evaluate('window.guides = ' + json.dumps({k: v['article'] for k, v in guides.items()}))
                     result = evaluate('''(async () => {
                       const check = (ok, name) => { if (!ok) throw Error(name); };
                       const $ = s => document.querySelector(s);
@@ -113,6 +115,10 @@ def run():
                       check(series.map(a => a.textContent).join() === Object.keys(expected).join(), 'series links');
                       const ids = Object.values(expected).flatMap(group => group.ids);
                       check(SONGBOOK_DATA.map(song => song.id).join() === ids.join(), 'catalog order');
+                      check(!$('#call-toggle').checked && $('#call-details').hidden &&
+                            !$('.call-cue').offsetHeight, 'calls off by default');
+                      $('#call-toggle').click();
+                      check($('#call-toggle').checked && $('.call-cue').offsetHeight, 'enable calls');
                       series[1].click(); await tick();
                       check($('#song-select').value === series[1].hash.slice(1) && $('#series-picker [aria-current]') === series[1], 'open second collection');
                       $('#song-select').selectedIndex = $('#song-select').selectedIndex === 2 ? 1 : 2;
@@ -120,7 +126,7 @@ def run():
                       const selected = location.hash;
                       series[0].click(); await tick(); series[1].click(); await tick();
                       check(location.hash === selected && $('#song-select').value === selected.slice(1), 'return to song');
-                      let total = 0, assigned = 0, split = 0;
+                      let total = 0, assigned = 0, split = 0, annotated = 0, cues = 0;
                       for (const song of SONGBOOK_DATA) {
                         location.hash = song.id; await tick();
                         check($('#song-title').textContent === song.title, 'song navigation');
@@ -147,6 +153,17 @@ def run():
                         const rows = [...document.querySelectorAll('.lyric-line')];
                         check(rows.length === source.length, 'line counts');
                         check(document.querySelectorAll('.stanza').length === song.stanzas.length, 'stanzas');
+                        const guide = song.calls;
+                        const article = guides[song.id];
+                        check(!!guide === !!article && $('#call-view').hidden === !article &&
+                              $('#call-details').hidden === !article, 'per-song call controls '+song.id);
+                        check($('#call-toggle').checked, 'keep calls on across navigation');
+                        if (guide) {
+                          check($('#call-source').href === 'https://shiny-callguide.doorblog.jp/archives/'+article+'.html',
+                                'call source');
+                          check($('#call-note').innerText === guide.note, 'call note');
+                          check($('#call-jump').hidden === !Object.keys(guide.lines).length, 'first call link');
+                        } else check(!$('#call-source').hasAttribute('href') && !$('.call-cue'), 'clear previous guide');
                         const parts = song.parts;
                         const count = Object.keys(parts?.lines || {}).length;
                         check($('#part-view').hidden === !count && $('#part-details').hidden, 'part controls');
@@ -167,6 +184,22 @@ def run():
                           $('#part-info').click();
                         } else check(!$('.part-label'), 'no unverified labels');
                         for (let i = 0; i < source.length; i++) {
+                          const expectedCues = guide?.lines[i+1] || [];
+                          const actual = [...rows[i].querySelectorAll('.call-cue')];
+                          check(actual.length === expectedCues.length, 'cue count');
+                          if (actual.length) annotated++;
+                          for (const [j, cue] of actual.entries()) {
+                            cues++;
+                            const {when, kind, text} = expectedCues[j];
+                            check(cue.offsetHeight > 0 && cue.querySelector('.call-kind').innerText === kind &&
+                                  cue.querySelector('.call-when').innerText === when &&
+                                  cue.querySelector('.call-text').textContent === text, 'cue contents');
+                            const rect = cue.getBoundingClientRect();
+                            const before = when === '전주' || when === '직전';
+                            check(before ? rect.bottom <= rows[i].querySelector('.original').getBoundingClientRect().top :
+                                  rect.top >= rows[i].querySelector('.translation').getBoundingClientRect().bottom,
+                                  'cue position '+song.id+' '+(i+1));
+                          }
                           const part = parts?.lines[i+1];
                           if (part) assigned++;
                           if (part?.cuts) split++;
@@ -184,6 +217,23 @@ def run():
                               start = end;
                             }
                           }
+                        }
+                        if (song.id === 'refrac7ions-02-01') {
+                          const first = rows[2].querySelector('.call-cue');
+                          check(first.dataset.kind === '스냅', 'Karma first snap');
+                          $('#call-jump').click();
+                          check(document.activeElement === rows[2] && first.getBoundingClientRect().bottom < innerHeight,
+                                'first call jump');
+                          $('#part-toggle').click();
+                          check(first.offsetHeight && !$('.part-label').offsetHeight, 'calls without parts');
+                          $('[data-layer=translation]').click();
+                          check(first.offsetHeight && !$('.translation').offsetHeight, 'calls without translation');
+                          $('[data-layer=translation]').click();
+                          $('#part-toggle').click();
+                          $('#call-toggle').click();
+                          check(!first.offsetHeight && $('#call-details').hidden && $('.part-label').offsetHeight,
+                                'parts without calls');
+                          $('#call-toggle').click();
                         }
                         if (song.id === 'refrac7ions-02-02') {
                           check(rows[8].querySelector('.ensemble') && rows[8].querySelector('.singer').textContent === '키리코', 'chorus into solo');
@@ -234,15 +284,18 @@ def run():
                       $('[data-layer=pronunciation]').click();
                       $('.settings').open = false;
                       const saved = JSON.parse(localStorage.getItem('han-sojeol-reader-v2'));
-                      check(saved.size === before && saved.currentId === SONGBOOK_DATA[0].id, 'save preferences');
+                      check(saved.size === before && saved.currentId === SONGBOOK_DATA[0].id && saved.showCalls, 'save preferences');
                       check(document.documentElement.scrollWidth <= innerWidth, 'settings no overflow');
-                      return {songs:ids.length, lines:total, assigned, split, fontSize:getComputedStyle($('.original')).fontSize, width:innerWidth};
+                      return {songs:ids.length, lines:total, assigned, split, guides:Object.keys(guides).length,
+                              annotated, cues, fontSize:getComputedStyle($('.original')).fontSize, width:innerWidth};
                     })()''')
                     print('PASS browser:', json.dumps(result))
                     load(url + '#refrac7ions-04-01')
                     evaluate("document.querySelector('#part-toggle').click()")
+                    cdp('Page.navigate', {'url': 'about:blank'})
                     load(url + '#refrac7ions-02-01')
                     assert evaluate("!document.querySelector('#part-toggle').checked && !document.querySelector('.part-label').offsetHeight")
+                    assert evaluate("document.querySelector('#call-toggle').checked && !!document.querySelector('.call-cue').offsetHeight")
                     evaluate("document.querySelector('#part-toggle').click()")
                     if width == 320:
                         load(url + '#refrac7ions-01-02')
@@ -256,14 +309,19 @@ def run():
                           return fits;
                         })()''')
                     if width in [1280, 390]:
-                        for name, song in [('ui', 'laca-25301-01'), ('pj', 'refrac7ions-02-01'),
+                        for name, song in [('calls', 'refrac7ions-01-02'), ('snap', 'refrac7ions-02-01'),
+                                           ('ui', 'laca-25301-01'), ('pj', 'refrac7ions-02-01'),
                                            ('duet', 'refrac7ions-02-02'), ('parts', 'refrac7ions-01-02'),
                                            ('preview', 'refrac7ions-02-03')]:
                             load(url + '#' + song)
+                            if name == 'ui':
+                                evaluate("document.querySelector('#call-toggle').click()")
                             if name == 'duet':
                                 evaluate("document.querySelectorAll('.lyric-line')[6].scrollIntoView()")
                             image = cdp('Page.captureScreenshot', {'format': 'png', 'captureBeyondViewport': False})
                             (artifacts / f'{name}-{width}.png').write_bytes(base64.b64decode(image['data']))
+                    else:
+                        evaluate("document.querySelector('#call-toggle').click()")
                 load((ROOT / 'index.html').as_uri() + '#laca-25303-11')
                 assert evaluate('document.querySelector("#song-select").value') == 'laca-25303-11'
                 load((ROOT / 'index.html').as_uri() + '#refrac7ions-07-02')

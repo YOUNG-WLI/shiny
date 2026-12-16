@@ -1,5 +1,6 @@
 """Reader order and stable IDs for both song collections."""
 import json
+import re
 from pathlib import Path
 
 
@@ -11,6 +12,30 @@ SOURCE_LABELS = {
     'lyrics-excerpt': '가사 한 소절',
     'preview-excerpt': '미리듣기 한 소절',
 }
+
+
+def read_mapping(filename):
+    """Avoid silently replacing a song or line rule when editing annotations."""
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f'Duplicate key in {filename}: {key}')
+            result[key] = value
+        return result
+
+    return json.loads((ROOT / 'data' / filename).read_text(encoding='utf-8'),
+                      object_pairs_hook=unique_keys)
+
+
+def numbers(spec, count):
+    """Expand one-based lyric line numbers, including ranges like 1-3,7."""
+    for item in spec.split(','):
+        start, _, end = item.partition('-')
+        first, last = int(start), int(end or start)
+        if not re.fullmatch(r'[1-9]\d*(?:-[1-9]\d*)?', item) or not 1 <= first <= last <= count:
+            raise ValueError(f'Invalid line range {item} for {count} lines')
+        yield from range(first, last + 1)
 
 
 def reference(track):

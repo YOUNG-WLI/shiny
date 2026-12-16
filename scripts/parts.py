@@ -1,21 +1,11 @@
 """Compile PJ vocal assignments separately from the preserved lyric text."""
 import colorsys
-import json
 import re
 
-from catalog import ROOT
+from catalog import numbers, read_mapping
 
 
 LAYERS = ('original', 'pronunciation', 'translation')
-
-
-def unique_keys(pairs):
-    result = {}
-    for key, value in pairs:
-        if key in result:
-            raise ValueError(f'Duplicate key in parts.json: {key}')
-        result[key] = value
-    return result
 
 
 def ink_for(color):
@@ -30,15 +20,6 @@ def ink_for(color):
             return '#' + bytes(rgb).hex()
         lightness = max(0, lightness - .01)
         rgb = [round(255 * v) for v in colorsys.hls_to_rgb(hue, lightness, saturation)]
-
-
-def numbers(spec, count):
-    for item in spec.split(','):
-        start, _, end = item.partition('-')
-        first, last = int(start), int(end or start)
-        if not re.fullmatch(r'[1-9]\d*(?:-[1-9]\d*)?', item) or not 1 <= first <= last <= count:
-            raise ValueError(f'Invalid line range {item} for {count} lines')
-        yield from range(first, last + 1)
 
 
 def compile_line(rule, line, members):
@@ -80,8 +61,7 @@ def compile_line(rule, line, members):
 
 
 def compile_parts(songs):
-    book = json.loads((ROOT / 'data/parts.json').read_text(encoding='utf-8'),
-                      object_pairs_hook=unique_keys)
+    book = read_mapping('parts.json')
     idols, units, tracks = book['idols'], book['units'], book['tracks']
     if tracks.keys() - songs.keys() or units.keys() - {s['albumId'] for s in songs.values()}:
         raise ValueError('Unknown track or unit in parts.json')

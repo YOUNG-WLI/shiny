@@ -7,7 +7,7 @@ from validate_lyrics import validate
 
 
 def build():
-    parts = validate()
+    parts, calls = validate()
     songs = []
     for series, album in albums():
         for track in album['tracks']:
@@ -20,6 +20,8 @@ def build():
             }
             if data['id'] in parts:
                 song['parts'] = parts[data['id']]
+            if data['id'] in calls:
+                song['calls'] = calls[data['id']]
             if 'sourceType' in track:
                 label, url = reference(track)
                 song['source'] = {'description': SOURCE_LABELS[track['sourceType']], 'label': label, 'url': url}

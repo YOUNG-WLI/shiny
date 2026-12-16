@@ -10,12 +10,13 @@
   try { preferences = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch { /* Reading also works without storage. */ }
   let size = Number.isFinite(preferences.size) ? Math.max(12, Math.min(28, preferences.size)) : 16;
   let showParts = preferences.showParts !== false;
+  let showCalls = preferences.showCalls === true;
   const visible = Object.fromEntries(layers.map(layer => [layer, preferences.visible?.[layer] !== false]));
   if (!Object.values(visible).some(Boolean)) layers.forEach(layer => { visible[layer] = true; });
   let currentId;
 
   function savePreferences() {
-    try { localStorage.setItem(storageKey, JSON.stringify({size, visible, showParts, currentId})); } catch { /* Optional device preferences. */ }
+    try { localStorage.setItem(storageKey, JSON.stringify({size, visible, showParts, showCalls, currentId})); } catch { /* Optional device preferences. */ }
   }
 
   function updateView() {
@@ -25,6 +26,9 @@
     $('#larger').disabled = size >= 28;
     $('#part-toggle').checked = showParts;
     $('#lyrics').classList.toggle('show-parts', showParts);
+    $('#call-toggle').checked = showCalls;
+    $('#lyrics').classList.toggle('show-calls', showCalls);
+    $('#call-details').hidden = !showCalls || $('#call-view').hidden;
     for (const layer of layers) {
       $(`[data-layer="${layer}"]`).checked = visible[layer];
       $('#lyrics').classList.toggle(`hide-${layer}`, !visible[layer]);
@@ -131,6 +135,22 @@
     }
   }
 
+  function renderCallInfo(calls) {
+    $('#call-view').hidden = !calls;
+    $('#call-note').textContent = calls?.note || '';
+    $('#call-jump').hidden = !calls || !Object.keys(calls.lines).length;
+    if (calls) $('#call-source').href = calls.url;
+    else $('#call-source').removeAttribute('href');
+  }
+
+  function callCue({kind, when, text}) {
+    const cue = document.createElement('div');
+    cue.className = 'call-cue';
+    cue.dataset.kind = kind;
+    cue.append(span('call-when', when), span('call-kind', kind), span('call-text', text));
+    return cue;
+  }
+
   function renderText(text, layer, part, members) {
     const node = document.createElement('p');
     node.className = `lyric-text ${layer}`;
@@ -182,6 +202,8 @@
     else wiki.href = song.source.wikiUrl;
     document.title = `${song.title} · 한 소절`;
     renderPartInfo(song);
+    renderCallInfo(song.calls);
+    updateView();
     const parts = song.parts;
     const hasParts = parts && Object.keys(parts.lines).length > 0;
     const fragment = document.createDocumentFragment();
@@ -203,6 +225,11 @@
         }
         for (const layer of layers) {
           group.append(renderText(line[layer], layer, part, parts?.members));
+        }
+        const first = group.firstChild;
+        for (const cue of song.calls?.lines[line.number] || []) {
+          const before = cue.when === '전주' || cue.when === '직전';
+          group.insertBefore(callCue(cue), before ? first : null);
         }
         block.append(group);
       }
@@ -238,6 +265,18 @@
     savePreferences();
   });
   $('#part-info').addEventListener('click', () => partDetails($('#part-details').hidden));
+  $('#call-toggle').addEventListener('change', event => {
+    showCalls = event.target.checked;
+    updateView();
+    savePreferences();
+  });
+  $('#call-jump').addEventListener('click', () => {
+    const line = $('#lyrics .call-cue')?.parentElement;
+    if (!line) return;
+    line.tabIndex = -1;
+    line.focus({preventScroll: true});
+    line.scrollIntoView({block: 'center'});
+  });
   $('#song-select').addEventListener('change', event => { location.hash = event.target.value; });
   window.addEventListener('hashchange', () => {
     const song = hashSong();
@@ -258,7 +297,6 @@
   $('#larger').addEventListener('click', () => { size = Math.min(28, size + 1); updateView(); savePreferences(); });
   $('#back-to-top').addEventListener('click', event => { event.preventDefault(); window.scrollTo({top: 0, behavior: 'instant'}); });
   const initial = hashSong() || songs.find(song => song.id === preferences.currentId) || songs[0];
-  updateView();
   renderSong(initial.id);
   try { history.replaceState(null, '', `#${initial.id}`); } catch { /* File viewers may restrict history changes. */ }
 })();
