@@ -45,7 +45,16 @@ def resolve_cues(line, position, kind, label):
         text = line['pronunciation'][start:end] if label == '@' else label
         if not text.strip():
             raise ValueError('Empty response')
-        yield {'at': anchor, 'kind': kind, 'text': text}
+        cue = {'at': anchor, 'kind': kind, 'text': text}
+        if kind in ('콜', '합창'):
+            # Keep the original onset for the other layouts, including zero-width markers.
+            reading = line['pronunciation'][start:end]
+            prefix = text.rstrip('!！')
+            if reading and re.sub(r'[\W_]', '', reading) == re.sub(r'[\W_]', '', text):
+                cue['vocalLength'] = len(reading)
+            elif start == end == 0 and prefix and line['pronunciation'].startswith(prefix):
+                cue['vocalLength'] = len(prefix)
+        yield cue
 
 
 def compile_calls(songs):
@@ -64,7 +73,7 @@ def compile_calls(songs):
             raise ValueError(f'{song_id}: missing call guide note or cues')
         lines = {}
         for spec, position, kind, text, *options in guide['cues']:
-            if kind not in KINDS or not text.strip() or options not in ([], ['동시']):
+            if kind not in KINDS or not text.strip() or set(options) - {'동시', '발음', '선택'}:
                 raise ValueError(f'{song_id} {spec}: invalid call cue')
             for number in numbers(spec, count):
                 if (position == '전주' and number != 1) or (position == '후주' and number != count):
@@ -72,7 +81,17 @@ def compile_calls(songs):
                 row = lines.setdefault(number, [])
                 try:
                     for cue in resolve_cues(lyrics[number - 1], position, kind, text):
-                        if options:
+                        if '발음' in options:
+                            if (kind not in ('콜', '합창') or isinstance(cue['at'], str)
+                                    or cue['at'][1][0] == cue['at'][1][1]):
+                                raise ValueError('Expected a sung phrase to highlight')
+                            start, end = cue['at'][1]
+                            cue['vocalLength'] = end - start
+                        if '선택' in options:
+                            if kind not in ('콜', '합창'):
+                                raise ValueError('Expected a vocal response for an optional call')
+                            cue['optional'] = True
+                        if '동시' in options:
                             if not row or row[-1]['at'] != cue['at']:
                                 raise ValueError('Simultaneous cue needs a matching previous cue')
                             cue['stack'] = True
@@ -84,6 +103,9 @@ def compile_calls(songs):
         # Multiple cues may share a word, but two different anchors cannot
         # consume overlapping text in the same layer.
         for number, row in lines.items():
+            vocals = [cue['at'][1][0] for cue in row if 'vocalLength' in cue]
+            if len(set(vocals)) < len(vocals):
+                raise ValueError(f'{song_id} line {number}: two calls highlight the same syllable')
             for index, layer in enumerate(LAYERS):
                 spans = sorted({cue['at'][index] for cue in row if isinstance(cue['at'], tuple)})
                 for (start, end), (following, _) in zip(spans, spans[1:]):
@@ -93,4 +115,9 @@ def compile_calls(songs):
             'url': f'https://shiny-callguide.doorblog.jp/archives/{article}.html',
             'note': guide['note'], 'lines': lines
         }
+        if 'koreanGuide' in guide:
+            post = guide['koreanGuide']
+            if type(post) is not int or post <= 0:
+                raise ValueError(f'{song_id}: invalid Korean guide post number')
+            result[song_id]['koreanUrl'] = f'https://idolmaster.tistory.com/{post}'
     return result

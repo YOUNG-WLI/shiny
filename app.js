@@ -11,12 +11,13 @@
   let size = Number.isFinite(preferences.size) ? Math.max(12, Math.min(28, preferences.size)) : 16;
   let showParts = preferences.showParts !== false;
   let showCalls = preferences.showCalls === true;
+  let callLayout = preferences.callLayout === 'below' ? 'below' : 'reading';
   const visible = Object.fromEntries(layers.map(layer => [layer, preferences.visible?.[layer] !== false]));
   if (!Object.values(visible).some(Boolean)) layers.forEach(layer => { visible[layer] = true; });
   let currentId;
 
   function savePreferences() {
-    try { localStorage.setItem(storageKey, JSON.stringify({size, visible, showParts, showCalls, currentId})); } catch { /* Optional device preferences. */ }
+    try { localStorage.setItem(storageKey, JSON.stringify({size, visible, showParts, showCalls, callLayout, currentId})); } catch { /* Optional device preferences. */ }
   }
 
   function updateView() {
@@ -27,6 +28,8 @@
     $('#part-toggle').checked = showParts;
     $('#lyrics').classList.toggle('show-parts', showParts);
     $('#call-toggle').checked = showCalls;
+    $('#call-layout').hidden = !visible.pronunciation || $('#call-jump').hidden;
+    $(`[name="call-layout"][value="${callLayout}"]`).checked = true;
     $('#call-details').hidden = !showCalls || $('#call-view').hidden;
     for (const layer of layers) {
       $(`[data-layer="${layer}"]`).checked = visible[layer];
@@ -138,26 +141,34 @@
     $('#call-view').hidden = !calls;
     $('#call-note').textContent = calls?.note || '';
     $('#call-jump').hidden = !calls || !Object.keys(calls.lines).length;
-    const kinds = new Set(Object.values(calls?.lines || {}).flat().map(cue => cue.kind));
+    const kinds = new Set(Object.values(calls?.lines || {}).flat().map(cue => cue.optional ? '선택 콜' : cue.kind));
     $('#call-key').replaceChildren(...Array.from(kinds, kind => {
-      const label = span('call-key-item', kind);
+      const label = span('call-key-item', {박수: '짝 박수', 스냅: '딱 스냅'}[kind] || kind);
       label.dataset.kind = kind;
       return label;
     }));
+    $('#call-korean').hidden = !calls?.koreanUrl;
+    if (calls?.koreanUrl) $('#call-korean').href = calls.koreanUrl;
+    else $('#call-korean').removeAttribute('href');
     if (calls) $('#call-source').href = calls.url;
     else $('#call-source').removeAttribute('href');
+  }
+
+  function callLabel(cue, reading) {
+    const label = span('call-cue', reading ?? cue.text);
+    label.dataset.kind = cue.optional ? '선택 콜' : cue.kind;
+    label.title = `${label.dataset.kind} · ${cue.text}`;
+    label.setAttribute('aria-label', label.title);
+    if (reading !== undefined) label.classList.add('call-vocal');
+    return label;
   }
 
   function callRun(cues, sequence = false) {
     const run = span('call-run', '');
     run.lang = 'ko';
-    for (const {kind, text, stack} of cues) {
-      const cue = span('call-cue', text);
-      cue.dataset.kind = kind;
-      cue.title = kind;
-      cue.setAttribute('aria-label', `${kind} ${text}`);
-      if (!run.lastChild || (sequence && !stack)) run.append(span('call-stack', ''));
-      run.lastChild.append(cue);
+    for (const cue of cues) {
+      if (!run.lastChild || (sequence && !cue.stack)) run.append(span('call-stack', ''));
+      run.lastChild.append(callLabel(cue));
     }
     return run;
   }
@@ -172,7 +183,7 @@
   // Keep the response in the same inline grid as the word, even across a line wrap.
   function fillPhrase(parent, chars, from, to, points) {
     let cursor = from;
-    for (const [index, {start, end, side, cues}] of points.entries()) {
+    for (const [index, {start, end, side, cues, vocal}] of points.entries()) {
       if (start < from || start >= to) continue;
       let left = start;
       let right = Math.min(end, to);
@@ -181,13 +192,15 @@
         const prior = chars.slice(cursor, right).join('');
         const suffix = prior.match(/(?:[A-Za-z0-9']+|[가-힣]+|[^\s]{1,3})[^\p{L}\p{N}]*$/u);
         if (suffix) left = right - Array.from(suffix[0]).length;
-      } else {
+      } else if (!vocal) {
         // Include neighbouring syllables so a wide call does not separate a word.
         let limit = Math.min(to, points[index+1]?.start ?? to);
         if (chars[limit-1] === '(') limit--;
         const width = Math.max(...cues.map(cue => Array.from(cue.text.trim()).length));
-        right = Math.min(limit, Math.max(right, start + Math.min(side ? 3 : width, 8)));
+        const extent = side ? 3 : Math.min(width, /[가-힣]/.test(chars[start]) ? 10 : 8);
+        right = Math.min(limit, Math.max(right, start + extent));
         while (right < limit && /[a-z]/i.test(chars[right-1]) && /[a-z]/i.test(chars[right])) right++;
+        while (right < limit && right - start < 10 && /[가-힣]/.test(chars[right-1]) && /[가-힣]/.test(chars[right])) right++;
         if (right < limit && chars[right] === ')') right++;
       }
       const open = !side && left > cursor && chars[left-1] === '(';
@@ -195,14 +208,33 @@
       const spot = span('call-spot', '');
       if (open) spot.append(span('call-open', '('));
       if (side) spot.dataset.side = side;
-      spot.append(span('call-word', chars.slice(left, right).join('')), callRun(cues, !!side));
+      const word = span('call-word', '');
+      const reading = chars.slice(left, right).join('');
+      if (vocal) {
+        const label = callLabel(vocal, reading);
+        const previous = points[index-1], next = points[index+1];
+        const connected = (a, b) => a?.vocal && b?.vocal && a.vocal.optional === b.vocal.optional &&
+          !chars.slice(a.end, b.start).join('').trim();
+        if (!open && !connected(previous, points[index])) label.classList.add('call-start');
+        if (right < to && chars[right] === ')') {
+          word.append(label, ')');
+          right++;
+        } else {
+          if (!connected(points[index], next)) label.classList.add('call-end');
+          word.append(label);
+        }
+        spot.classList.add('with-vocal');
+        spot.dataset.kind = label.dataset.kind;
+      } else word.textContent = reading;
+      spot.append(word);
+      if (cues.length) spot.append(callRun(cues, !!side));
       parent.append(spot);
       cursor = right;
     }
     parent.append(chars.slice(cursor, to).join(''));
   }
 
-  function callPoints(cues, layerIndex, length) {
+  function callPoints(cues, layerIndex, length, highlight) {
     const points = new Map();
     for (const cue of cues) {
       let [start, end] = Array.isArray(cue.at) ? cue.at[layerIndex] : [0, 0];
@@ -215,7 +247,11 @@
       }
       const key = side + start;
       if (!points.has(key)) points.set(key, {start, end, side, cues: []});
-      points.get(key).cues.push(cue);
+      const point = points.get(key);
+      if (highlight && cue.vocalLength) {
+        point.vocal = cue;
+        point.end = start + cue.vocalLength;
+      } else point.cues.push(cue);
     }
     return [...points.values()].sort((a, b) => a.start - b.start);
   }
@@ -230,7 +266,7 @@
     }
     const chars = Array.from(text);
     const layerIndex = layers.indexOf(layer);
-    const points = callPoints(cues, layerIndex, chars.length);
+    const points = callPoints(cues, layerIndex, chars.length, layer === 'pronunciation' && callLayout === 'reading');
     if (!part?.cuts) {
       fillPhrase(node, chars, 0, chars.length, points);
       return node;
@@ -293,7 +329,10 @@
   }
 
   function renderLyrics(song) {
-    const callLayer = layers.find(layer => visible[layer]);
+    const reading = showCalls && !$('#call-layout').hidden && callLayout === 'reading';
+    const callLayer = reading ? 'pronunciation' : layers.find(layer => visible[layer]);
+    const order = reading ? ['original', 'translation', 'pronunciation'] : layers;
+    $('#lyrics').classList.toggle('reading-guide', reading);
     const parts = song.parts;
     const hasParts = parts && Object.keys(parts.lines).length > 0;
     const fragment = document.createDocumentFragment();
@@ -315,7 +354,7 @@
         }
         const cues = showCalls ? song.calls?.lines[line.number] ?? [] : [];
         const inline = cues.filter(c => Array.isArray(c.at) || c.at === '직전' || c.at === '직후');
-        for (const layer of layers) {
+        for (const layer of order) {
           group.append(renderText(line[layer], layer, part, parts?.members, layer === callLayer ? inline : []));
         }
         for (const name of ['전주', '간주', '후주']) {
@@ -347,6 +386,11 @@
     savePreferences();
   });
   $('#part-info').addEventListener('click', () => partDetails($('#part-details').hidden));
+  $('#call-layout').addEventListener('change', event => {
+    callLayout = event.target.value;
+    renderLyrics(songs.find(song => song.id === currentId));
+    savePreferences();
+  });
   $('#call-toggle').addEventListener('change', event => {
     showCalls = event.target.checked;
     updateView();
@@ -373,8 +417,9 @@
         return;
       }
       visible[layer] = event.target.checked;
+      updateView();
       if (showCalls) renderLyrics(songs.find(song => song.id === currentId));
-      updateView(); savePreferences();
+      savePreferences();
     });
   }
   $('#smaller').addEventListener('click', () => { size = Math.max(12, size - 1); updateView(); savePreferences(); });

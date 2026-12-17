@@ -106,6 +106,7 @@ def run():
                     load(url + '#laca-25301-01')
                     evaluate('window.expected = ' + json.dumps(expected))
                     evaluate('window.guides = ' + json.dumps({k: v['article'] for k, v in guides.items()}))
+                    evaluate('window.koreanGuides = ' + json.dumps({k: v['koreanGuide'] for k, v in guides.items() if 'koreanGuide' in v}))
                     result = evaluate('''(async () => {
                       const check = (ok, name) => { if (!ok) throw Error(name); };
                       const $ = s => document.querySelector(s);
@@ -116,17 +117,24 @@ def run():
                         copy.querySelectorAll('.call-run').forEach(n => n.remove());
                         return copy.textContent;
                       };
-                      const verifyCues = (row, items, layer, id) => {
+                      const verifyCues = (row, items, layer, id, reading = false) => {
                         const rank = c => Array.isArray(c.at) ? c.at[layer][0] :
                           ({'전주':-2, '직전':-1, '직후':10000, '간주':10001, '후주':10002})[c.at];
-                        const sorted = [...items].sort((a,b) => rank(a)-rank(b));
+                        const vocalRank = c => reading && c.vocalLength ? 0 : 1;
+                        const sorted = [...items].sort((a,b) => rank(a)-rank(b) || vocalRank(a)-vocalRank(b));
                         const actual = [...row.querySelectorAll('.call-cue')];
                         check(actual.length === sorted.length, 'cue count '+id);
-                        const target = row.querySelectorAll('.lyric-text')[layer];
+                        const target = row.querySelector('.'+['original','pronunciation','translation'][layer]);
                         for (const [j, cue] of actual.entries()) {
-                          const {at, kind, text} = sorted[j];
+                          const {at, kind, text, optional, vocalLength} = sorted[j];
+                          const vocal = reading && !!vocalLength;
                           const where = id+' '+layer+' '+text;
-                          check(cue.offsetHeight && cue.dataset.kind === kind && cue.textContent === text, 'cue '+where);
+                          check(cue.offsetHeight && cue.dataset.kind === (optional ? '선택 콜' : kind) &&
+                                cue.classList.contains('call-vocal') === vocal, 'cue '+where);
+                          check(cue.textContent === (vocal ? Array.from(plain(target)).slice(at[1][0], at[1][0]+vocalLength).join('') : text),
+                                'cue text '+where);
+                          if (optional || vocal) check(getComputedStyle(cue).color === rgb(optional ? '#43710b' : '#c21632'),
+                                                       'highlight color '+where);
                           const rect = cue.getBoundingClientRect();
                           check(rect.left >= 0 && rect.right <= innerWidth, 'cue in viewport '+where);
                           const section = cue.closest('.call-section');
@@ -139,11 +147,17 @@ def run():
                           const spot = cue.closest('.call-spot');
                           const word = spot.querySelector('.call-word');
                           const base = word.getBoundingClientRect();
+                          const range = document.createRange();
+                          range.selectNodeContents(target);
+                          if (vocal) {
+                            range.setEndBefore(cue);
+                            check(word.contains(cue) && Array.from(plain(range.cloneContents())).length === at[1][0],
+                                  'inline position '+where);
+                            continue;
+                          }
                           const run = spot.querySelector('.call-run').getBoundingClientRect();
                           check(base.height <= parseFloat(getComputedStyle(word).lineHeight) + 1, 'wrapped onset '+where);
                           check(target.contains(spot) && rect.top >= base.bottom - 1, 'calls below lyric '+where);
-                          const range = document.createRange();
-                          range.selectNodeContents(target);
                           range.setEndBefore(word);
                           const offset = Array.from(plain(range.cloneContents())).length;
                           const end = offset + Array.from(word.textContent).length;
@@ -172,6 +186,10 @@ def run():
                             !$('.call-cue'), 'calls off by default');
                       $('#call-toggle').click();
                       check($('#call-toggle').checked && $('.call-cue').offsetHeight, 'enable calls');
+                      const reading = $('[name=call-layout][value=reading]');
+                      const below = $('[name=call-layout][value=below]');
+                      check(reading.checked && $('#lyrics.reading-guide'), 'default reading layout');
+                      below.click();
                       series[1].click(); await tick();
                       check($('#song-select').value === series[1].hash.slice(1) && $('#series-picker [aria-current]') === series[1], 'open second collection');
                       $('#song-select').selectedIndex = $('#song-select').selectedIndex === 2 ? 1 : 2;
@@ -208,6 +226,12 @@ def run():
                         check(document.querySelectorAll('.stanza').length === song.stanzas.length, 'stanzas');
                         const guide = song.calls;
                         const article = guides[song.id];
+                        const post = koreanGuides[song.id];
+                        const korean = $('#call-korean');
+                        check(post ? !korean.hidden && korean.href === 'https://idolmaster.tistory.com/'+post :
+                              korean.hidden && !korean.hasAttribute('href'), 'Korean guide '+song.id);
+                        const timed = !!guide && !!Object.keys(guide.lines).length;
+                        check($('#call-layout').hidden === !timed && below.checked, 'layout controls '+song.id);
                         check(!!guide === !!article && $('#call-view').hidden === !article &&
                               $('#call-details').hidden === !article, 'per-song call controls '+song.id);
                         check($('#call-toggle').checked, 'keep calls on across navigation');
@@ -318,6 +342,45 @@ def run():
                           $('[data-layer=pronunciation]').click();
                           for (let i=0; i<12; i++) $('#smaller').click();
                         }
+                        if (timed) {
+                          reading.click();
+                          check($('#lyrics.reading-guide') && getComputedStyle($('.pronunciation')).textAlign === 'left' &&
+                                getComputedStyle($('.pronunciation')).fontWeight === '700' &&
+                                getComputedStyle($('.original')).fontWeight === '400', 'reading layout '+song.id);
+                          const current = document.querySelectorAll('.lyric-line');
+                          const order = ['original', 'translation', 'pronunciation'];
+                          for (const [i, row] of current.entries()) {
+                            const texts = row.querySelectorAll('.lyric-text');
+                            check(order.every((layer, k) => texts[k].classList.contains(layer) &&
+                                  plain(texts[k]) === source[i][layer]), 'reading text '+song.id+' '+(i+1));
+                            check(row.querySelectorAll('.call-start').length === row.querySelectorAll('.call-end').length,
+                                  'paired parentheses '+song.id+' '+(i+1));
+                          }
+                          const verifyReading = () => {
+                            for (const [number, items] of Object.entries(guide.lines)) {
+                              verifyCues(current[number-1], items, 1, song.id+' '+number, true);
+                            }
+                            check(document.documentElement.scrollWidth <= innerWidth, 'reading overflow '+song.id);
+                          };
+                          verifyReading();
+                          if (innerWidth === 320) {
+                            for (let i=0; i<12; i++) $('#larger').click();
+                            verifyReading();
+                            for (let i=0; i<12; i++) $('#smaller').click();
+                          }
+                          if (song.id === 'refrac7ions-01-02') {
+                            $('[data-layer=pronunciation]').click();
+                            check($('#call-layout').hidden && !$('.reading-guide') && $('.original .call-cue'),
+                                  'hide pronunciation');
+                            $('[data-layer=pronunciation]').click();
+                            check($('.pronunciation .call-vocal') && !$('#call-layout').hidden, 'restore pronunciation');
+                            $('#call-toggle').click();
+                            check(!$('.call-cue') && !$('.reading-guide') && $('.original + .pronunciation + .translation'),
+                                  'restore plain order');
+                            $('#call-toggle').click();
+                          }
+                          below.click();
+                        }
                         total += rows.length;
                       }
                       check(total === Object.values(expected).reduce((n, group) => n+group.lines, 0), 'all lyric lines');
@@ -342,6 +405,8 @@ def run():
                       const saved = JSON.parse(localStorage.getItem('han-sojeol-reader-v2'));
                       check(saved.size === before && saved.currentId === SONGBOOK_DATA[0].id && saved.showCalls, 'save preferences');
                       check(document.documentElement.scrollWidth <= innerWidth, 'settings no overflow');
+                      check(saved.callLayout === 'below', 'save layout');
+                      reading.click();
                       return {songs:ids.length, lines:total, assigned, split, guides:Object.keys(guides).length,
                               annotated, cues, fontSize:getComputedStyle($('.original')).fontSize, width:innerWidth};
                     })()''')
@@ -352,6 +417,7 @@ def run():
                     load(url + '#refrac7ions-02-01')
                     assert evaluate("!document.querySelector('#part-toggle').checked && !document.querySelector('.part-label').offsetHeight")
                     assert evaluate("document.querySelector('#call-toggle').checked && !!document.querySelector('.call-cue').offsetHeight")
+                    assert evaluate("!!document.querySelector('#lyrics.reading-guide')")
                     evaluate("document.querySelector('#part-toggle').click()")
                     if width == 320:
                         load(url + '#refrac7ions-01-02')
@@ -360,13 +426,13 @@ def run():
                           $('.settings').open = true;
                           for (let n=0; n<12; n++) $('#larger').click();
                           const fits = document.documentElement.scrollWidth <= innerWidth &&
-                            getComputedStyle($('.phrase')).fontSize === '28px';
+                            getComputedStyle($('.pronunciation .phrase')).fontSize === '28px';
                           for (let n=0; n<12; n++) $('#smaller').click();
                           return fits;
                         })()''')
                     if width in [1280, 390]:
                         for name, song in [('calls', 'refrac7ions-01-02'), ('snap', 'refrac7ions-02-01'),
-                                           ('timing', 'refrac7ions-01-01'),
+                                           ('timing', 'refrac7ions-01-01'), ('reading', 'refrac7ions-01-02'),
                                            ('ui', 'laca-25301-01'), ('pj', 'refrac7ions-02-01'),
                                            ('duet', 'refrac7ions-02-02'), ('parts', 'refrac7ions-01-02'),
                                            ('preview', 'refrac7ions-02-03')]:
@@ -377,6 +443,8 @@ def run():
                                 evaluate("document.querySelectorAll('.lyric-line')[6].scrollIntoView()")
                             if name == 'timing':
                                 evaluate("document.querySelectorAll('.lyric-line')[24].scrollIntoView()")
+                            if name == 'reading':
+                                evaluate("document.querySelectorAll('.lyric-line')[22].scrollIntoView()")
                             image = cdp('Page.captureScreenshot', {'format': 'png', 'captureBeyondViewport': False})
                             (artifacts / f'{name}-{width}.png').write_bytes(base64.b64decode(image['data']))
                     else:

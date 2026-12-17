@@ -59,11 +59,17 @@
       </div>
       <p id="part-unavailable" hidden>이 곡의 파트는 아직 확인하지 못했습니다.</p>
       <div id="call-details" hidden>
+        <fieldset id="call-layout" hidden>
+          <legend>콜가이드 표시 방식</legend>
+          <label><input type="radio" name="call-layout" value="reading">발음 중심</label>
+          <label><input type="radio" name="call-layout" value="below">구절 아래</label>
+        </fieldset>
         <div id="call-key" aria-label="콜 색상 안내"></div>
         <p id="call-note"></p>
         <div class="call-links">
           <button id="call-jump" type="button" hidden>첫 안내로 이동 ↓</button>
-          <a id="call-source" target="_blank" rel="noopener noreferrer">비공식 콜가이드 원문 ↗</a>
+          <a id="call-source" target="_blank" rel="noopener noreferrer">일본어 가이드 ↗</a>
+          <a id="call-korean" target="_blank" rel="noopener noreferrer" hidden>한국어 가이드 ↗</a>
         </div>
       </div>
     </header>

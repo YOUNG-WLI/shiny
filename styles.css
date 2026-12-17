@@ -60,6 +60,17 @@ main { width: min(100% - 24px, 1100px); margin: 0 auto; }
 #part-details p, #call-details p, .song-heading #part-unavailable { font-size: 13px; font-weight: 400; color: #495562; word-break: keep-all; }
 #part-links { color: #175f8a; line-height: 1.8; }
 #call-details { max-width: 520px; margin: 0 auto; }
+#call-layout {
+  display: inline-flex;
+  gap: 0;
+  margin: 5px auto 1px;
+  border: 1px solid #b9cbd6;
+  border-radius: 6px;
+}
+#call-layout label { cursor: pointer; gap: 0; padding: 8px 15px; color: #495562; border-radius: 4px; }
+#call-layout label:has(:checked) { background: #185f84; color: white; }
+#call-layout label:has(:focus-visible) { outline: 2px solid #185f84; outline-offset: 3px; }
+#call-layout input { position: absolute; clip-path: inset(50%); margin: 0; }
 #call-details p { margin: 4px 0; }
 .call-links { gap: 0 18px; color: #175f8a; }
 .call-links a, #call-jump { padding: 7px 0; }
@@ -67,6 +78,15 @@ main { width: min(100% - 24px, 1100px); margin: 0 auto; }
 #call-jump:hover { text-decoration: underline; text-underline-offset: 4px; }
 h1 { font-size: 23px; font-weight: 700; line-height: 1.5; margin: 10px 0; overflow-wrap: anywhere; }
 #lyrics { text-align: center; font-size: var(--lyric-size); line-height: 1.5; font-weight: 700; }
+#lyrics.reading-guide { max-width: 36em; margin: 0 auto; text-align: left; }
+.reading-guide .part-label, .reading-guide .call-section { justify-content: flex-start; }
+.reading-guide .original, .reading-guide .translation { font-weight: 400; font-size: max(12px, .92em); }
+.reading-guide .pronunciation, .reading-guide .translation { word-break: keep-all; }
+.reading-guide .lyric-line + .lyric-line { margin-top: .92em; }
+#lyrics.reading-guide .part-label { padding-top: 0; }
+.reading-guide .stanza + .stanza { margin-top: 1.5em; }
+.reading-guide .call-section { border-top: 2px solid #f3ce63; padding-top: .55em; }
+.reading-guide .call-section .call-run { justify-content: flex-start; }
 .stanza + .stanza { margin-top: 26px; }
 .lyric-line { margin: 0; padding: 0; }
 .lyric-text { margin: 0; padding: 0; color: var(--ink); font-size: inherit; font-weight: inherit; font-family: inherit; line-height: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -105,7 +125,8 @@ h1 { font-size: 23px; font-weight: 700; line-height: 1.5; margin: 10px 0; overfl
 #call-key { margin: 6px auto; }
 #call-key:empty { display: none; }
 .call-key-item::before { content: '●'; margin-right: .32em; font-size: .8em; }
-.call-key-item, .call-cue { color: #c12242; print-color-adjust: exact; }
+.call-key-item, .call-cue, .with-vocal { color: #c21632; print-color-adjust: exact; }
+[data-kind="선택 콜"] { color: #43710b; }
 [data-kind="박수"], [data-kind="스냅"] { color: #087346; }
 [data-kind="PPPH"] { color: #2056b5; }
 [data-kind="와이퍼"] { color: #7136a8; }
@@ -118,8 +139,8 @@ h1 { font-size: 23px; font-weight: 700; line-height: 1.5; margin: 10px 0; overfl
 }
 .call-word { grid-area: 1 / 1; }
 .call-spot .call-run { grid-area: 2 / 1; justify-content: flex-start; }
-.call-spot[data-side] { grid-template-columns: auto minmax(0, auto); column-gap: .35em; }
-.call-spot[data-side="before"] { grid-template-columns: minmax(0, auto) auto; }
+.call-spot[data-side] { grid-template-columns: max-content minmax(0, auto); column-gap: .35em; }
+.call-spot[data-side="before"] { grid-template-columns: minmax(0, auto) max-content; }
 .call-spot[data-side="before"] .call-word,
 .call-spot[data-side="after"] .call-run { grid-column: 2; }
 .call-spot:has(.call-open) { grid-template-columns: auto minmax(0, auto); }
@@ -132,6 +153,12 @@ h1 { font-size: 23px; font-weight: 700; line-height: 1.5; margin: 10px 0; overfl
 }
 .call-stack { min-width: 0; }
 .call-cue { display: block; padding-right: .2em; overflow-wrap: anywhere; word-break: keep-all; white-space: pre-wrap; }
+.call-vocal { display: inline; padding: 0; }
+.call-start::before, .reading-guide .call-run .call-cue::before { content: '('; }
+.call-end::after, .reading-guide .call-run .call-cue::after { content: ')'; }
+.reading-guide .call-vocal { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.reading-guide .call-run { font-size: max(12px, .94em); }
+.reading-guide [data-side] .call-run { font-size: max(12px, min(.94em, 7vw)); }
 .call-section { align-items: baseline; margin: .8em auto; }
 .section-name { color: #586674; font-size: max(12px, .8em); }
 .section-name::before { content: '['; }
@@ -158,5 +185,7 @@ footer p { margin-top: 20px; }
   :root { background: white; }
   .site-header, .song-navigation, footer, .skip-link, .reader-tools, #part-details, .call-links { display: none; }
   main { width: 100%; }
+  #call-layout { display: none; }
+  #lyrics.reading-guide { max-width: none; columns: 2; column-gap: 2em; }
   .lyric-line { break-inside: avoid; }
 }
