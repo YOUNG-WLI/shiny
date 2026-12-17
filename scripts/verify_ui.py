@@ -256,7 +256,9 @@ def run():
                             check(getComputedStyle(members[i], '::before').backgroundColor === rgb(idol.color), 'member color');
                           });
                           const urls = [...document.querySelectorAll('#part-links a')].map(a => a.href);
-                          check(urls.join() === [...Object.values(parts.sources), parts.colorSource].join(), 'part sources');
+                          const references = Object.values(parts.sources);
+                          if (!parts.unitParts) references.push(parts.colorSource);
+                          check(urls.join() === references.join(), 'part sources');
                           check(document.documentElement.scrollWidth <= innerWidth, 'part guide no overflow');
                           $('#part-info').click();
                         } else check(!$('.part-label'), 'no unverified labels');
@@ -314,8 +316,15 @@ def run():
                                 rows[58].querySelector('.ensemble'), 'different chorus assignments');
                         }
                         if (song.id === 'refrac7ions-03-01') {
-                          check(rows[16].querySelectorAll('.original .phrase').length === 4, 'four voices in sequence');
-                          check(rows[7].querySelector('.part-status')?.textContent === '자료 간 차이', 'disagreement flag');
+                          check(rows[36].querySelectorAll('.original .phrase').length === 4, 'four voices in sequence');
+                          check(rows[15].querySelector('.part-status')?.textContent === '자료 간 차이', 'disagreement flag');
+                        }
+                        if (song.id === 'special-01-01') {
+                          check(rows.length === 22 && rows[15].querySelectorAll('.original .phrase').length === 4,
+                                'OVERLAY unit handoffs');
+                        }
+                        if (song.id === 'special-01-02') {
+                          check(rows.length === 34 && !parts, 'Utakata lyrics');
                         }
                         if (song.id === 'refrac7ions-07-02') {
                           check($('.part-status')?.textContent === '청취 추정', 'estimate flag');

@@ -123,11 +123,13 @@
     $('#part-count').textContent = `${rows.length}/${total}줄`;
     $('#part-members').append(...Object.values(parts.members).map(singerName));
     const note = ['수록된 가사에서 한 구절 이상 배정한 줄을 셌습니다.'];
+    if (parts.unitParts) note.push('유닛별 색상입니다. 참고 글에서 구분하지 않은 구절은 미확인으로 표시합니다.');
     if (rows.some(row => row.status !== 'estimate')) note.push('팬 자료를 참고한 비공식 구분입니다.');
     if (rows.some(row => row.status === 'estimate')) note.push('‘청취 추정’은 음원과 뮤직비디오를 참고해 추정한 파트입니다.');
     if (rows.some(row => row.status === 'disputed')) note.push('‘자료 간 차이’는 참고 자료의 배정이 서로 다른 부분입니다.');
     $('#part-note').textContent = note.join(' ');
-    for (const [title, href] of Object.entries({...parts.sources, '아이돌 색상표': parts.colorSource})) {
+    const links = parts.unitParts ? parts.sources : {...parts.sources, '아이돌 색상표': parts.colorSource};
+    for (const [title, href] of Object.entries(links)) {
       const link = document.createElement('a');
       link.href = href;
       link.textContent = title;
@@ -297,9 +299,14 @@
     currentId = id;
     $('#song-select').value = id;
     $('#song-title').textContent = song.title;
-    $('#song-vocal').textContent = song.vocal;
+    const vocal = $('#song-vocal');
+    vocal.replaceChildren();
+    song.vocal.split('・').forEach((name, index) => {
+      if (index) vocal.append('・', document.createElement('wbr'));
+      vocal.append(name);
+    });
     $('#series-name').textContent = song.series;
-    const group = song.albumName === song.vocal ? '' : ` · ${song.albumName}`;
+    const group = [song.vocal, song.series].includes(song.albumName) ? '' : ` · ${song.albumName}`;
     $('#song-album').textContent = `${song.series}${group} · ${String(song.trackNumber).padStart(2, '0')}`;
     $('#song-position').textContent = `${index + 1} / ${tracks.length}`;
     $('#song-source').hidden = !song.source;

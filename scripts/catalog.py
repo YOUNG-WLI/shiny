@@ -5,10 +5,10 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CATALOGS = ('hopeful-feathers', 'refrac7ions')
+CATALOGS = ('hopeful-feathers', 'refrac7ions', 'special')
 SOURCE_LABELS = {
     'local-tag': '음원에 수록된 가사',
-    'local-transcription': '듣고 적은 가사 일부',
+    'local-transcription': '음원 청취본 · 랩과 추임새 일부 추정',
     'lyrics-excerpt': '가사 한 소절',
     'preview-excerpt': '미리듣기 한 소절',
 }
@@ -65,4 +65,7 @@ def source_for(track):
             raise ValueError(f'Unexpected lyric source: {path}')
         return path
     title = track['title'].replace(' -9 colors-', '').replace(' -10 colors-', '')
-    return ROOT / 'manual_input' / (title + '.txt')
+    source = ROOT / 'manual_input' / (title + '.txt')
+    if not source.exists() and track['lyricsFile'].startswith('lyrics/laca-'):
+        return source.parent / 'solo2' / source.name
+    return source

@@ -1,0 +1,26 @@
+{
+  "series": "기타 악곡",
+  "albums": [
+    {
+      "id": "special-01",
+      "title": "기타 악곡",
+      "artist": "기타 악곡",
+      "tracks": [
+        {
+          "number": 1,
+          "title": "OVERLAY OF HOPES",
+          "vocal": "シャイニーカラーズ",
+          "lyricsFile": "lyrics/special-01-01.json",
+          "headerLines": 8
+        },
+        {
+          "number": 2,
+          "title": "泡沫に染まる",
+          "vocal": "風野灯織・月岡恋鐘・園田智代子・大崎甘奈・芹沢あさひ・浅倉透・七草にちか・斑鳩ルカ",
+          "lyricsFile": "lyrics/special-01-02.json",
+          "headerLines": 8
+        }
+      ]
+    }
+  ]
+}

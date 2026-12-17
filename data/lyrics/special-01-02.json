@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "special-01-02",
+  "albumId": "special-01",
+  "trackNumber": 2,
+  "title": "泡沫に染まる",
+  "vocal": "風野灯織・月岡恋鐘・園田智代子・大崎甘奈・芹沢あさひ・浅倉透・七草にちか・斑鳩ルカ",
+  "source": {
+    "type": "user-provided",
+    "receivedAt": "2026-12-18",
+    "inputFile": "manual_input/泡沫に染まる.txt",
+    "sha256": "5e78b23fc5374749345b6b03d58d50a6aa5576cf6e32c1ba429ad766e6ce4f3f",
+    "originalFile": "special-01-02.original.txt",
+    "normalization": "입력 파일 전체를 보존하고 제목과 제작 정보가 있는 첫 8줄을 제외한 가사를 연과 줄 단위로 표시합니다.",
+    "headerLines": 8
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "泡沫는 うたかた로 읽었습니다. 입력 파일의 가창자 목록은 곡 전체 기준입니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "滲む夕暮れ　凪いだ潮風",
+          "pronunciation": "니지무 유우구레 나이다 시오카제",
+          "translation": "번지는 저녁놀, 잦아든 바닷바람"
+        },
+        {
+          "number": 2,
+          "original": "心の奥は切なく",
+          "pronunciation": "코코로노 오쿠와 세츠나쿠",
+          "translation": "마음 깊은 곳은 애달파"
+        },
+        {
+          "number": 3,
+          "original": "愛に惑った　闇を照らして",
+          "pronunciation": "아이니 마돗타 야미오 테라시테",
+          "translation": "사랑에 헤맨 어둠을 비춰 줘"
+        },
+        {
+          "number": 4,
+          "original": "この歌声で",
+          "pronunciation": "코노 우타고에데",
+          "translation": "이 노랫소리로"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 5,
+          "original": "波に飛び込んだ染まる横顔",
+          "pronunciation": "나미니 토비콘다 소마루 요코가오",
+          "translation": "파도에 뛰어들어 물드는 옆얼굴"
+        },
+        {
+          "number": 6,
+          "original": "小さな明かりがほら灯るのなら",
+          "pronunciation": "치이사나 아카리가 호라 토모루노나라",
+          "translation": "작은 불빛이, 봐, 저렇게 켜진다면"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 7,
+          "original": "光の夜に抱きしめた",
+          "pronunciation": "히카리노 요루니 다키시메타",
+          "translation": "빛의 밤에 끌어안았던"
+        },
+        {
+          "number": 8,
+          "original": "痛みさえ引き裂く泡沫",
+          "pronunciation": "이타미사에 히키사쿠 우타카타",
+          "translation": "아픔마저 찢어 놓는 물거품"
+        },
+        {
+          "number": 9,
+          "original": "刹那の海に濡れた頬",
+          "pronunciation": "세츠나노 우미니 누레타 호오",
+          "translation": "찰나의 바다에 젖은 두 뺨"
+        },
+        {
+          "number": 10,
+          "original": "泡になって浮かぶあなたの面影",
+          "pronunciation": "아와니 낫테 우카부 아나타노 오모카게",
+          "translation": "거품이 되어 떠오르는 당신의 모습"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 11,
+          "original": "波打ち際に残る足跡",
+          "pronunciation": "나미우치기와니 노코루 아시아토",
+          "translation": "물가에 남은 발자국"
+        },
+        {
+          "number": 12,
+          "original": "あなたの声を探して",
+          "pronunciation": "아나타노 코에오 사가시테",
+          "translation": "당신의 목소리를 찾아"
+        },
+        {
+          "number": 13,
+          "original": "風の匂いも砂に埋もれて",
+          "pronunciation": "카제노 니오이모 스나니 우모레테",
+          "translation": "바람 내음마저 모래에 묻히고"
+        },
+        {
+          "number": 14,
+          "original": "また目を閉じた",
+          "pronunciation": "마타 메오 토지타",
+          "translation": "다시 눈을 감았어"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 15,
+          "original": "残された音が狂わせるなら",
+          "pronunciation": "노코사레타 오토가 쿠루와세루나라",
+          "translation": "남겨진 소리가 나를 미치게 한다면"
+        },
+        {
+          "number": 16,
+          "original": "歪な想いがほら溢れてしまう",
+          "pronunciation": "이비츠나 오모이가 호라 아후레테 시마우",
+          "translation": "일그러진 마음이, 봐, 넘쳐 버려"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 17,
+          "original": "声は遠くに滲んでく",
+          "pronunciation": "코에와 토오쿠니 니진데쿠",
+          "translation": "목소리는 저 멀리 번져 가"
+        },
+        {
+          "number": 18,
+          "original": "彼方へと駆ける悲しさよ",
+          "pronunciation": "카나타에토 카케루 카나시사요",
+          "translation": "저편으로 내달리는 슬픔이여"
+        },
+        {
+          "number": 19,
+          "original": "痛む足さえ愛しくて",
+          "pronunciation": "이타무 아시사에 이토시쿠테",
+          "translation": "아픈 발마저 사랑스러워서"
+        },
+        {
+          "number": 20,
+          "original": "泡になってあなたに会いたくなった",
+          "pronunciation": "아와니 낫테 아나타니 아이타쿠 낫타",
+          "translation": "거품이 되어 당신을 만나고 싶어졌어"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 21,
+          "original": "切なさが迫る夜",
+          "pronunciation": "세츠나사가 세마루 요루",
+          "translation": "애달픔이 밀려오는 밤"
+        },
+        {
+          "number": 22,
+          "original": "ありふれた孤独だけが",
+          "pronunciation": "아리후레타 코도쿠다케가",
+          "translation": "흔하디흔한 고독만이"
+        },
+        {
+          "number": 23,
+          "original": "闇を裂く　振り絞る",
+          "pronunciation": "야미오 사쿠 후리시보루",
+          "translation": "어둠을 갈라, 온 힘을 짜내"
+        },
+        {
+          "number": 24,
+          "original": "もうこの声を枯らす",
+          "pronunciation": "모오 코노 코에오 카라스",
+          "translation": "이제 이 목소리가 다 쉬도록"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 25,
+          "original": "心に灯った命の火は",
+          "pronunciation": "코코로니 토못타 이노치노 히와",
+          "translation": "마음에 켜진 생명의 불꽃은"
+        },
+        {
+          "number": 26,
+          "original": "あなたの歩む先を照らしていた",
+          "pronunciation": "아나타노 아유무 사키오 테라시테이타",
+          "translation": "당신이 걸어갈 앞길을 비추고 있었어"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 27,
+          "original": "「だいすき」",
+          "pronunciation": "「다이스키」",
+          "translation": "“정말 좋아해”"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 28,
+          "original": "光の夜に抱きしめた",
+          "pronunciation": "히카리노 요루니 다키시메타",
+          "translation": "빛의 밤에 끌어안았던"
+        },
+        {
+          "number": 29,
+          "original": "痛みさえ引き裂く泡沫",
+          "pronunciation": "이타미사에 히키사쿠 우타카타",
+          "translation": "아픔마저 찢어 놓는 물거품"
+        },
+        {
+          "number": 30,
+          "original": "刹那の海に濡れた頬",
+          "pronunciation": "세츠나노 우미니 누레타 호오",
+          "translation": "찰나의 바다에 젖은 두 뺨"
+        },
+        {
+          "number": 31,
+          "original": "泡になって浮かぶあなたの面影",
+          "pronunciation": "아와니 낫테 우카부 아나타노 오모카게",
+          "translation": "거품이 되어 떠오르는 당신의 모습"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 32,
+          "original": "海に溶けていった",
+          "pronunciation": "우미니 토케테잇타",
+          "translation": "바다에 녹아들었어"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 33,
+          "original": "泡になって",
+          "pronunciation": "아와니 낫테",
+          "translation": "거품이 되어"
+        },
+        {
+          "number": 34,
+          "original": "あなたのそばにいさせて",
+          "pronunciation": "아나타노 소바니 이사세테",
+          "translation": "당신 곁에 있게 해 줘"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # 가사 데이터 검토
 
-HOPEFUL FE@THERS는 기존 입력 원문을 유지했습니다. PJ: REFRAC7IONS는 음원 태그, 청취한 일부 구절과 짧은 발췌를 구분해 곡별로 출처를 표시했습니다. 미공개곡은 제외했습니다.
+HOPEFUL FE@THERS는 기존 입력 원문을 유지했습니다. PJ: REFRAC7IONS는 음원 태그, 청취본과 미리듣기를 구분했습니다. 기타 악곡은 직접 입력한 파일에서 제작 정보를 제외했습니다.
 
 줄 수는 사이트에 표시하는 분량입니다. 한글 발음은 근사 표기이며 한국어 번역은 비공식입니다.
 
@@ -11,15 +11,16 @@ HOPEFUL FE@THERS는 기존 입력 원문을 유지했습니다. PJ: REFRAC7IONS�
 | HOPEFUL FE@THERS | Team.Sol | 11 | 493 | [가사 검토](laca-25303.md) |
 | PJ: REFRAC7IONS | I’m a Cutie Finder | 3 | 154 | [가사 검토](refrac7ions-01.md) |
 | PJ: REFRAC7IONS | Fumage | 3 | 76 | [가사 검토](refrac7ions-02.md) |
-| PJ: REFRAC7IONS | Sonic Heart (and Signal) | 3 | 92 | [가사 검토](refrac7ions-03.md) |
+| PJ: REFRAC7IONS | Sonic Heart (and Signal) | 3 | 146 | [가사 검토](refrac7ions-03.md) |
 | PJ: REFRAC7IONS | ∑ Desire | 3 | 161 | [가사 검토](refrac7ions-04.md) |
-| PJ: REFRAC7IONS | ザ・ふたりトラベラー | 3 | 55 | [가사 검토](refrac7ions-05.md) |
-| PJ: REFRAC7IONS | 彼岸流 | 3 | 59 | [가사 검토](refrac7ions-06.md) |
-| PJ: REFRAC7IONS | No 1 feel alone | 2 | 2 | [가사 검토](refrac7ions-07.md) |
+| PJ: REFRAC7IONS | ザ・ふたりトラベラー | 3 | 81 | [가사 검토](refrac7ions-05.md) |
+| PJ: REFRAC7IONS | 彼岸流 | 3 | 99 | [가사 검토](refrac7ions-06.md) |
+| PJ: REFRAC7IONS | No 1 feel alone | 2 | 110 | [가사 검토](refrac7ions-07.md) |
+| 기타 악곡 | 기타 악곡 | 2 | 56 | [가사 검토](special-01.md) |
 
-총 **51곡 · 1918줄 · 486연**.
+총 **53곡 · 2202줄 · 543연**.
 
-[PJ: REFRAC7IONS 가창 파트 검토](parts.md)
+[가창 파트 검토](parts.md)
 
 [곡별 검토 메모](notes.md)
 

@@ -6,10 +6,10 @@
   "title": "Ring Ring Ringの魔法",
   "vocal": "ザ・ふたりトラベラー",
   "source": {
-    "type": "local-transcription",
-    "receivedAt": "2026-12-16",
+    "type": "local-tag",
+    "receivedAt": "2026-12-18",
     "inputFile": "manual_input/refrac7ions/refrac7ions-05-01.txt",
-    "sha256": "30d9980ce62b612437dfaa1e1563af1e7ea2d701ed6a70858eb84963f284e963",
+    "sha256": "9335cdf97fe7a54f563a6923c1c3efb4c7849f8aa2150140c6d11cecfedbebdf",
     "originalFile": "refrac7ions-05-01.original.txt",
     "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
   },
@@ -24,8 +24,7 @@
     "official": false
   },
   "notes": [
-    "보유 음원의 일부를 듣고 적었습니다. 빠른 합창과 일부 연결 구절, 의성어는 생략했습니다.",
-    "위키와 歌ネット를 참고해 보유 음원 약 1분 6초와 2분 30초를 다시 들었습니다. 후렴은 수화기를 드는 시점에 대한 표현입니다. 時代는 とき, 番号는 ダイヤル로 부릅니다."
+    "時代와 番号는 괄호의 지정 발음으로 읽었습니다. 첫 줄은 태그에 없는 도입 카운트로 음원에서 직접 확인했습니다."
   ],
   "stanzas": [
     {
@@ -35,7 +34,7 @@
           "number": 1,
           "original": "One, two, one, two, three！",
           "pronunciation": "원 투 원 투 스리",
-          "translation": "하나 둘, 하나 둘 셋!"
+          "translation": "하나, 둘, 하나, 둘, 셋!"
         }
       ]
     },
@@ -44,9 +43,21 @@
       "lines": [
         {
           "number": 2,
-          "original": "色づきだしたこの時代(とき)",
-          "pronunciation": "이로즈키다시타 코노 토키",
-          "translation": "빛깔을 띠기 시작한 이 순간"
+          "original": "トラベリン　リ　リ　リ　リン！",
+          "pronunciation": "토라베린 리 리 리 린",
+          "translation": "여행을 떠나, 리 리 리 링!"
+        },
+        {
+          "number": 3,
+          "original": "鳴らせ Ring Ring Ring Ring Ring！？",
+          "pronunciation": "나라세 링 링 링 링 링",
+          "translation": "울려라, 따르릉 따르릉 따르릉 따르릉 따르릉!?"
+        },
+        {
+          "number": 4,
+          "original": "色づきだしたこの時代(とき)へ　Jump！",
+          "pronunciation": "이로즈키다시타 코노 토키에 점프",
+          "translation": "색이 물들기 시작한 이 시대로 점프!"
         }
       ]
     },
@@ -54,22 +65,28 @@
       "number": 3,
       "lines": [
         {
-          "number": 3,
-          "original": "カラーテレビ 映るポップスター",
-          "pronunciation": "카라아 테레비 우츠루 폿푸스타아",
+          "number": 5,
+          "original": "カラーテレビ　映るポップスター",
+          "pronunciation": "카라아 테레비 우츠루 폿푸 스타아",
           "translation": "컬러 TV에 비치는 팝스타"
         },
         {
-          "number": 4,
+          "number": 6,
           "original": "チャンネル回して",
-          "pronunciation": "챤네루 마와시테",
+          "pronunciation": "찬네루 마와시테",
           "translation": "채널을 돌려"
         },
         {
-          "number": 5,
-          "original": "モノクロからビビッドに 私 生まれ変わる",
-          "pronunciation": "모노쿠로카라 비빗도니 와타시 우마레카와루",
-          "translation": "흑백에서 선명한 빛깔로, 난 다시 태어나"
+          "number": 7,
+          "original": "モノクロからビビッドに",
+          "pronunciation": "모노쿠로카라 비빗도니",
+          "translation": "흑백에서 선명한 빛깔로"
+        },
+        {
+          "number": 8,
+          "original": "私　生まれ変わる",
+          "pronunciation": "와타시 우마레카와루",
+          "translation": "나, 다시 태어날 거야"
         }
       ]
     },
@@ -77,28 +94,22 @@
       "number": 4,
       "lines": [
         {
-          "number": 6,
-          "original": "今夜は電話するからって",
-          "pronunciation": "콘야와 덴와 스루카랏테",
-          "translation": "오늘 밤엔 전화하겠다던"
+          "number": 9,
+          "original": "「今夜は電話するから」って",
+          "pronunciation": "콘야와 덴와스루카라앗테",
+          "translation": "“오늘 밤엔 전화할게”라던"
         },
         {
-          "number": 7,
-          "original": "君との約束",
+          "number": 10,
+          "original": "キミとの約束",
           "pronunciation": "키미토노 야쿠소쿠",
           "translation": "너와의 약속"
         },
         {
-          "number": 8,
-          "original": "わざわざ部屋までコード引っ張って",
-          "pronunciation": "와자와자 헤야마데 코오도 힛팟테",
-          "translation": "일부러 방까지 전화선을 끌어다 놓고"
-        },
-        {
-          "number": 9,
-          "original": "待ってるわ",
-          "pronunciation": "맛테루와",
-          "translation": "기다리고 있어"
+          "number": 11,
+          "original": "わざわざ部屋までコード　引っ張って待ってるわ",
+          "pronunciation": "와자와자 헤야마데 코오도 힛팟테 맛테루와",
+          "translation": "일부러 방까지 전화선을 끌어다 놓고 기다리고 있어"
         }
       ]
     },
@@ -106,16 +117,16 @@
       "number": 5,
       "lines": [
         {
-          "number": 10,
-          "original": "ああ どこにいても",
+          "number": 12,
+          "original": "ああ　どこにいても",
           "pronunciation": "아아 도코니 이테모",
           "translation": "아아, 어디에 있든"
         },
         {
-          "number": 11,
-          "original": "ああ 電話出来たら なんてね",
+          "number": 13,
+          "original": "ああ　電話出来たら…なんてね",
           "pronunciation": "아아 덴와 데키타라 난테네",
-          "translation": "아아, 전화할 수 있다면 좋겠어, 그냥 해 본 말이야"
+          "translation": "아아, 전화할 수 있다면… 그냥 해 본 말이야"
         }
       ]
     },
@@ -123,52 +134,22 @@
       "number": 6,
       "lines": [
         {
-          "number": 12,
-          "original": "恋の受話器は Ring Ring Ringのスリーコール",
-          "pronunciation": "코이노 주와키와 링 링 링노 스리이 코오루",
-          "translation": "사랑의 수화기는 따르릉 세 번"
-        },
-        {
-          "number": 13,
-          "original": "鳴ってから取るのよ",
-          "pronunciation": "낫테카라 토루노요",
-          "translation": "울린 뒤에 드는 거야"
-        },
-        {
           "number": 14,
-          "original": "すぐに取っちゃうと",
-          "pronunciation": "스구니 톳챠우토",
-          "translation": "바로 받아 버리면"
+          "original": "恋の受話器は　Ring Ring Ringのスリーコール",
+          "pronunciation": "코이노 주와키와 링 링 링노 스리이 코오루",
+          "translation": "사랑의 수화기는 따르릉 따르릉 따르릉, 세 번"
         },
         {
           "number": 15,
-          "original": "愛がバレバレ",
-          "pronunciation": "아이가 바레바레",
-          "translation": "좋아하는 게 다 들통나"
+          "original": "鳴ってから取るのよ",
+          "pronunciation": "낫테카라 토루노요",
+          "translation": "울리고 나서 받는 거야"
         },
         {
           "number": 16,
-          "original": "Ring Ring Ringの魔法",
-          "pronunciation": "링 링 링노 마호오",
-          "translation": "따르릉 따르릉 따르릉, 전화벨의 마법"
-        },
-        {
-          "number": 17,
-          "original": "それが大事なの",
-          "pronunciation": "소레가 다이지나노",
-          "translation": "그게 중요한 거야"
-        },
-        {
-          "number": 18,
-          "original": "だってこんなにも",
-          "pronunciation": "닷테 콘나니모",
-          "translation": "왜냐면 이렇게나"
-        },
-        {
-          "number": 19,
-          "original": "君が好きよ ハイティーンラブ",
-          "pronunciation": "키미가 스키요 하이티인 라부",
-          "translation": "네가 좋은걸, 하이틴 러브"
+          "original": "すぐに取っちゃうと　愛がバレバレ",
+          "pronunciation": "스구니 톳챠우토 아이가 바레바레",
+          "translation": "바로 받아 버리면 좋아하는 게 다 들키잖아"
         }
       ]
     },
@@ -176,22 +157,22 @@
       "number": 7,
       "lines": [
         {
-          "number": 20,
-          "original": "待ち合わせの駅前は 人で溢れてる",
-          "pronunciation": "마치아와세노 에키마에와 히토데 아후레테루",
-          "translation": "만나기로 한 역 앞은 사람들로 넘쳐나"
+          "number": 17,
+          "original": "恋は我慢よ　Ring Ring Ringの魔法",
+          "pronunciation": "코이와 가만요 링 링 링노 마호오",
+          "translation": "사랑은 참는 거야, 따르릉 따르릉 따르릉의 마법"
         },
         {
-          "number": 21,
-          "original": "まだ来ない君にヤキモキ",
-          "pronunciation": "마다 코나이 키미니 야키모키",
-          "translation": "아직 안 오는 너 때문에 안절부절"
+          "number": 18,
+          "original": "それが大事なの",
+          "pronunciation": "소레가 다이지나노",
+          "translation": "그게 중요한 거야"
         },
         {
-          "number": 22,
-          "original": "寝坊したのかしら",
-          "pronunciation": "네보오시타노카시라",
-          "translation": "늦잠이라도 잔 걸까"
+          "number": 19,
+          "original": "だって　こんなにもキミがスキよ　ハイティーン・ラブ",
+          "pronunciation": "닷테 콘나니모 키미가 스키요 하이티인 라부",
+          "translation": "그야 이렇게나 네가 좋은걸, 하이틴 러브"
         }
       ]
     },
@@ -199,16 +180,22 @@
       "number": 8,
       "lines": [
         {
-          "number": 23,
-          "original": "ああ 目立つように",
-          "pronunciation": "아아 메다츠 요오니",
-          "translation": "아아, 눈에 잘 띄도록"
+          "number": 20,
+          "original": "待ち合わせの駅前は　人で溢れてる",
+          "pronunciation": "마치아와세노 에키마에와 히토데 아후레테루",
+          "translation": "만나기로 한 역 앞은 사람들로 넘쳐"
         },
         {
-          "number": 24,
-          "original": "ああ スカーフ巻いて",
-          "pronunciation": "아아 스카아후 마이테",
-          "translation": "아아, 스카프를 두르고"
+          "number": 21,
+          "original": "マダ来ないキミにヤキモキ",
+          "pronunciation": "마다 코나이 키미니 야키모키",
+          "translation": "아직 안 오는 너 때문에 안절부절"
+        },
+        {
+          "number": 22,
+          "original": "寝坊したのかしら？",
+          "pronunciation": "네보오시타노카시라",
+          "translation": "늦잠이라도 잔 걸까?"
         }
       ]
     },
@@ -216,10 +203,16 @@
       "number": 9,
       "lines": [
         {
-          "number": 25,
-          "original": "もう待てないわ",
-          "pronunciation": "모오 마테나이와",
-          "translation": "더는 못 기다리겠어"
+          "number": 23,
+          "original": "ああ　目立つように",
+          "pronunciation": "아아 메다츠 요오니",
+          "translation": "아아, 눈에 잘 띄게"
+        },
+        {
+          "number": 24,
+          "original": "ああ　スカーフ巻いてみたけど",
+          "pronunciation": "아아 스카아후 마이테 미타케도",
+          "translation": "아아, 스카프를 두르고 나왔는데"
         }
       ]
     },
@@ -227,8 +220,20 @@
       "number": 10,
       "lines": [
         {
+          "number": 25,
+          "original": "もう待てないわ　Ring Ring Ringしちゃえ",
+          "pronunciation": "모오 마테나이와 링 링 링 시차에",
+          "translation": "이젠 못 기다려, 따르릉 따르릉 따르릉 걸어 버리자"
+        },
+        {
           "number": 26,
-          "original": "君の番号(ダイヤル)は 暗記してるの",
+          "original": "公衆電話へ",
+          "pronunciation": "코오슈우 덴와에",
+          "translation": "공중전화로"
+        },
+        {
+          "number": 27,
+          "original": "キミの番号(ダイヤル)は　暗記してるの",
           "pronunciation": "키미노 다이야루와 안키시테루노",
           "translation": "네 전화번호는 외우고 있어"
         }
@@ -238,10 +243,22 @@
       "number": 11,
       "lines": [
         {
-          "number": 27,
-          "original": "慌てて取った ワンコール",
-          "pronunciation": "아와테테 톳타 완 코오루",
-          "translation": "허둥지둥 한 번 울리자마자 받았어"
+          "number": 28,
+          "original": "慌てて取った　ワンコールの魔法",
+          "pronunciation": "아와테테 톳타 완 코오루노 마호오",
+          "translation": "허둥지둥 받은 전화, 한 번 울린 벨의 마법"
+        },
+        {
+          "number": 29,
+          "original": "寝坊しちゃったと　謝るキミを",
+          "pronunciation": "네보오시찻타토 아야마루 키미오",
+          "translation": "늦잠 잤다며 사과하는 너를"
+        },
+        {
+          "number": 30,
+          "original": "許せちゃった　テレフォン・マジック",
+          "pronunciation": "유루세챳타 테레혼 마짓쿠",
+          "translation": "용서하게 됐어, 전화의 마법"
         }
       ]
     },
@@ -249,10 +266,28 @@
       "number": 12,
       "lines": [
         {
-          "number": 28,
-          "original": "謝るキミを 許せちゃった テレフォンマジック",
-          "pronunciation": "아야마루 키미오 유루세챳타 테레폰 마짓쿠",
-          "translation": "사과하는 너를 용서하게 됐어, 전화의 마법"
+          "number": 31,
+          "original": "いつか便利な未来になっても",
+          "pronunciation": "이츠카 벤리나 미라이니 낫테모",
+          "translation": "언젠가 편리한 미래가 와도"
+        },
+        {
+          "number": 32,
+          "original": "こんな風に電話を待ってたい",
+          "pronunciation": "콘나 후우니 덴와오 맛테타이",
+          "translation": "이렇게 전화를 기다리고 싶어"
+        },
+        {
+          "number": 33,
+          "original": "もどかしい時間も　恋人たちの",
+          "pronunciation": "모도카시이 지칸모 코이비토타치노",
+          "translation": "애타는 시간도 연인들에겐"
+        },
+        {
+          "number": 34,
+          "original": "甘酸っぱいデートタイム",
+          "pronunciation": "아마즛파이 데에토 타이무",
+          "translation": "새콤달콤한 데이트 시간"
         }
       ]
     },
@@ -260,10 +295,22 @@
       "number": 13,
       "lines": [
         {
-          "number": 29,
-          "original": "いつか便利な未来になっても",
-          "pronunciation": "이츠카 벤리나 미라이니 낫테모",
-          "translation": "언젠가 더 편리한 미래가 와도"
+          "number": 35,
+          "original": "恋の受話器は　Ring Ring Ringのスリーコール",
+          "pronunciation": "코이노 주와키와 링 링 링노 스리이 코오루",
+          "translation": "사랑의 수화기는 따르릉 따르릉 따르릉, 세 번"
+        },
+        {
+          "number": 36,
+          "original": "鳴ってから取るのよ",
+          "pronunciation": "낫테카라 토루노요",
+          "translation": "울리고 나서 받는 거야"
+        },
+        {
+          "number": 37,
+          "original": "すぐに取っちゃうと　愛がバレバレ",
+          "pronunciation": "스구니 톳챠우토 아이가 바레바레",
+          "translation": "바로 받아 버리면 좋아하는 게 다 들키잖아"
         }
       ]
     },
@@ -271,75 +318,22 @@
       "number": 14,
       "lines": [
         {
-          "number": 30,
-          "original": "こんな風に電話を待ってた",
-          "pronunciation": "콘나 후우니 덴와오 맛테타",
-          "translation": "이렇게 전화를 기다리곤 했어"
-        },
-        {
-          "number": 31,
-          "original": "もどかしい時間も 恋人たちの",
-          "pronunciation": "모도카시이 지칸모 코이비토타치노",
-          "translation": "애타는 시간마저도 연인들에게는"
-        },
-        {
-          "number": 32,
-          "original": "甘酸っぱい",
-          "pronunciation": "아마즛파이",
-          "translation": "새콤달콤해"
-        }
-      ]
-    },
-    {
-      "number": 15,
-      "lines": [
-        {
-          "number": 33,
-          "original": "恋の受話器は Ring Ring Ringのスリーコール",
-          "pronunciation": "코이노 주와키와 링 링 링노 스리이 코오루",
-          "translation": "사랑의 수화기는 따르릉 세 번"
-        },
-        {
-          "number": 34,
-          "original": "鳴ってから取るのよ",
-          "pronunciation": "낫테카라 토루노요",
-          "translation": "울린 뒤에 드는 거야"
-        },
-        {
-          "number": 35,
-          "original": "すぐに取っちゃうと",
-          "pronunciation": "스구니 톳챠우토",
-          "translation": "바로 받아 버리면"
-        },
-        {
-          "number": 36,
-          "original": "愛がバレバレ",
-          "pronunciation": "아이가 바레바레",
-          "translation": "좋아하는 게 다 들통나"
-        },
-        {
-          "number": 37,
-          "original": "Ring Ring Ringの魔法",
-          "pronunciation": "링 링 링노 마호오",
-          "translation": "따르릉 따르릉 따르릉, 전화벨의 마법"
-        },
-        {
           "number": 38,
+          "original": "恋は我慢よ　Ring Ring Ringの魔法",
+          "pronunciation": "코이와 가만요 링 링 링노 마호오",
+          "translation": "사랑은 참는 거야, 따르릉 따르릉 따르릉의 마법"
+        },
+        {
+          "number": 39,
           "original": "それが大事なの",
           "pronunciation": "소레가 다이지나노",
           "translation": "그게 중요한 거야"
         },
         {
-          "number": 39,
-          "original": "だってこんなにも",
-          "pronunciation": "닷테 콘나니모",
-          "translation": "왜냐면 이렇게나"
-        },
-        {
           "number": 40,
-          "original": "君が好きよ ハイティーンラブ",
-          "pronunciation": "키미가 스키요 하이티인 라부",
-          "translation": "네가 좋은걸, 하이틴 러브"
+          "original": "だって　こんなにもキミがスキよ　ハイティーン・ラブ",
+          "pronunciation": "닷테 콘나니모 키미가 스키요 하이티인 라부",
+          "translation": "그야 이렇게나 네가 좋은걸, 하이틴 러브"
         }
       ]
     }

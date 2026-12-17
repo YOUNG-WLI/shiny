@@ -1,6 +1,6 @@
 # 한 소절
 
-샤이니 컬러즈의 일본어 가사, 한글 발음, 한국어 번역을 함께 읽는 정적 웹사이트입니다. 화면 위에서 HOPEFUL FE@THERS 31곡과 PJ: REFRAC7IONS 20곡을 전환합니다.
+샤이니 컬러즈의 일본어 가사, 한글 발음, 한국어 번역을 함께 읽는 정적 웹사이트입니다. 화면 위에서 HOPEFUL FE@THERS 31곡, PJ: REFRAC7IONS 20곡, [기타 악곡 2곡](data/review/special-01.md)을 전환합니다.
 
 ## PJ: REFRAC7IONS
 
@@ -10,19 +10,23 @@
 |---|---|---|---|
 | [I’m a Cutie Finder](data/review/refrac7ions-01.md) | 음원 태그 | 음원 태그 | [キミ恋Cue世主♡](https://www.youtube.com/watch?v=umyvkJ2is4I) |
 | [Fumage](data/review/refrac7ions-02.md) | 음원 태그 | 음원 태그 | [Monad](https://www.youtube.com/watch?v=pBRaeYBlwpk) |
-| [Sonic Heart (and Signal)](data/review/refrac7ions-03.md) | 청취 일부 | 음원 태그 | [完全上昇DAYS](https://www.youtube.com/watch?v=6eklCeWdotc) |
+| [Sonic Heart (and Signal)](data/review/refrac7ions-03.md) | 음원 청취본 | 음원 태그 | [完全上昇DAYS](https://www.youtube.com/watch?v=6eklCeWdotc) |
 | [∑ Desire](data/review/refrac7ions-04.md) | 음원 태그 | 음원 태그 | [Broken Halo](https://www.youtube.com/watch?v=ZSzA8EKbFTM) |
-| [ザ・ふたりトラベラー](data/review/refrac7ions-05.md) | 청취 일부 | 청취 일부 | [ロンリー・デイト水性白書](https://www.youtube.com/watch?v=uC8bq3u1ScU) |
-| [彼岸流](data/review/refrac7ions-06.md) | 청취 일부 | 청취 일부 | [還り水-KAERIMIZU-](https://www.youtube.com/watch?v=A0vFI9nPuHw) |
-| [No 1 feel alone](data/review/refrac7ions-07.md) | 한 소절 | 한 소절 | 미공개 |
+| [ザ・ふたりトラベラー](data/review/refrac7ions-05.md) | 음원 태그 | 음원 태그 | [ロンリー・デイト水性白書](https://www.youtube.com/watch?v=uC8bq3u1ScU) |
+| [彼岸流](data/review/refrac7ions-06.md) | 음원 태그 | 음원 태그 | [還り水-KAERIMIZU-](https://www.youtube.com/watch?v=A0vFI9nPuHw) |
+| [No 1 feel alone](data/review/refrac7ions-07.md) | 음원 태그 | 음원 태그 | 미공개 |
 
-싱글 14곡에는 歌ネット의 전체 가사와 Project iM@S Wiki의 일본어·로마자·영어 번역 표를 연결했습니다. [유닛별 검토 문서](data/review/README.md)에서 대조 당시의 위키 판도 열 수 있습니다. 신곡은 공식 미리듣기에서 한 소절씩 골라 들리는 대로 적고 해당 구간으로 연결했습니다. 청취본은 일부 구간을 생략했고 한자 표기와 발음에 추정이 포함됩니다. 원본 음원은 배포 파일에 포함되지 않습니다.
+싱글 14곡에는 歌ネット의 전체 가사와 Project iM@S Wiki의 일본어·로마자·영어 번역 표를 연결했습니다. [유닛별 검토 문서](data/review/README.md)에서 대조 당시의 위키 판도 열 수 있습니다. 신곡은 공식 미리듣기에서 한 소절씩 골라 들리는 대로 적고 해당 구간으로 연결했습니다. 「ボーダーレス・ノンストレス」는 태그가 다른 곡과 중복되어 음원을 듣고 작성했습니다. 랩과 추임새, 한자 표기는 추정이 포함됩니다. 원본 음원은 배포 파일에 포함되지 않습니다.
 
 ## 아이돌별 파트 색상
 
 PJ: REFRAC7IONS에서 **파트 색상**을 켜면 가창자가 바뀔 때 이름과 [아이돌 고유색](https://imas-db.jp/misc/color.html)이 보입니다. 일본어, 한글 발음, 한국어 번역은 흰 바탕에서 읽기 좋게 색의 밝기를 조정했습니다. 여러 명이 함께 부를 때는 이름을 나란히 표시하고 전원 합창은 ‘전원’으로 표시합니다. 한 줄에서 파트가 바뀌면 이름 사이의 화살표와 구절별 색으로 순서를 확인할 수 있습니다.
 
 싱글 14곡에 수록된 가사 일부 또는 전체에 적용했습니다. **기준과 출처**를 열면 해당 유닛의 색과 참고한 자료를 확인할 수 있습니다. 팬 자료와 음원·MV를 대조한 비공식 배정입니다. 자료가 엇갈리는 줄과 청취 추정은 별도로 표시하고 미확인 구절은 검정으로 유지했습니다. 세 번째 곡 6개는 미리듣기 한 소절의 담당을 확인하지 못했습니다. [곡별 근거와 미확인 줄](data/review/parts.md)을 참고하세요.
+
+## 기타 악곡
+
+「OVERLAY OF HOPES」와 「泡沫に染まる」는 직접 입력한 가사에 한글 발음과 번역을 붙였습니다. 「OVERLAY OF HOPES」의 유닛 구분은 [팬 파트 자료](https://gall.dcinside.com/mgallery/board/view/?id=shinycolors&no=1927058)를 따릅니다. 원문은 입력 파일을 우선했고 자료에서 구분하지 않은 구절은 미확인으로 남겼습니다.
 
 ## 콜가이드
 
@@ -37,8 +41,7 @@ PJ: REFRAC7IONS에서 **파트 색상**을 켜면 가창자가 바뀔 때 이름
 [ピーちゃんの鳥籠의 팬 콜가이드 목록](https://shiny-callguide.doorblog.jp/archives/1924004.html)을 참고해 PJ: REFRAC7IONS 13곡과 HOPEFUL FE@THERS 15곡에 한국어 안내를 붙였습니다. 공연에 따라 달라질 수 있는 비공식 예시입니다. 곡별로 참고한 원문을 열 수 있습니다.
 
 - [아이돌마스터 월드의 한국어 콜가이드](https://idolmaster.tistory.com/83)를 참고해 발음 중심 보기와 선택 콜을 표시했습니다. 이 글에서 다룬 PJ 7곡에는 한국어 가이드 링크도 있습니다.
-- 27곡은 수록한 가사에 맞춘 안내가 있습니다. 미리듣기와 청취본은 현재 적어 둔 구간만 다룹니다.
-- 「Tokyo自由系*ガール」은 수록한 한 소절에 콜이 없어 곡 전체에 대한 메모만 제공합니다.
+- 28곡은 수록한 가사에 맞춘 안내가 있습니다. 미리듣기와 청취본은 현재 적어 둔 구간만 다룹니다.
 - 「SOLAR WAY -10 colors-」는 [Team.Sol 원곡의 가이드](https://shiny-callguide.doorblog.jp/archives/1745319.html)에서 입력 가사와 공통인 구절만 참고했습니다.
 
 ## 화면
@@ -89,4 +92,4 @@ python scripts/validate_lyrics.py --write-review
 - [PJ 가창 파트 검토](data/review/parts.md)
 - [읽기·해석 검토 메모](data/review/notes.md)
 
-개발용 브라우저 검증은 `python scripts/verify_ui.py`로 실행합니다. Chrome과 `.tools/python`에 설치된 `websocket-client`가 필요합니다. 두 시리즈의 모든 곡을 열어 원문 대응, 이동 순서, 미공개곡 제외, 출처 표시, 글자 스타일, 보기 설정, 모바일 화면과 로컬 파일 접근을 확인합니다.
+개발용 브라우저 검증은 `python scripts/verify_ui.py`로 실행합니다. Chrome과 `.tools/python`에 설치된 `websocket-client`가 필요합니다. 세 시리즈의 모든 곡을 열어 원문 대응, 이동 순서, 미공개곡 제외, 출처 표시, 글자 스타일, 보기 설정, 모바일 화면과 로컬 파일 접근을 확인합니다.

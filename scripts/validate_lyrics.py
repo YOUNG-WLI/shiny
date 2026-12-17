@@ -38,7 +38,7 @@ def cell(text):
 
 def part_review(songs, parts):
     report = [
-        '# PJ: REFRAC7IONS 가창 파트 검토', '',
+        '# 가창 파트 검토', '',
         '수록한 가사의 줄 번호를 기준으로 집계했습니다. 곡 제목을 누르면 원문과 발음, 번역을 대조할 수 있습니다. '
         '같은 줄에 여러 파트가 있으면 한 번만 셉니다. 표에서 대시는 해당 줄이 없다는 뜻입니다.', '',
         '팬 자료를 참고한 비공식 배정입니다. ‘자료 차이’에는 자료끼리 배정이 엇갈리는 줄을, '
@@ -69,7 +69,7 @@ def validate(write_review=False):
     summary = [
         '# 가사 데이터 검토', '',
         'HOPEFUL FE@THERS는 기존 입력 원문을 유지했습니다. PJ: REFRAC7IONS는 음원 태그, '
-        '청취한 일부 구절과 짧은 발췌를 구분해 곡별로 출처를 표시했습니다. 미공개곡은 제외했습니다.', '',
+        '청취본과 미리듣기를 구분했습니다. 기타 악곡은 직접 입력한 파일에서 제작 정보를 제외했습니다.', '',
         '줄 수는 사이트에 표시하는 분량입니다. 한글 발음은 근사 표기이며 한국어 번역은 비공식입니다.', '',
         '| 시리즈 | 앨범·유닛 | 곡 수 | 가사 줄 수 | 검토 문서 |',
         '|---|---|---:|---:|---|'
@@ -88,7 +88,7 @@ def validate(write_review=False):
         if 'sourceType' in album['tracks'][0]:
             review += [f"[싱글 수록 정보 · {album['catalogNumber']}]({album['url']}) · "
                        "01과 02는 싱글 수록곡입니다. 03은 유닛의 세 번째 곡을 뜻합니다.", '',
-                       '청취본에는 생략한 구간이 있습니다. 한자 표기와 한글 발음은 추정이 포함되어 있습니다.', '']
+                       '한자 표기와 한글 발음에는 추정이 포함되어 있습니다.', '']
         else:
             review += ['원문 · 한글 발음 · 한국어 번역. 원문 파일의 연 구분과 반복을 유지했습니다.', '']
         for track in album['tracks']:
@@ -113,7 +113,13 @@ def validate(write_review=False):
                     seen_wiki.add(url)
             source = source_for(track)
             raw = source.read_bytes()
-            original_stanzas = stanzas_from_text(raw.decode('utf-8-sig'))
+            text = raw.decode('utf-8-sig')
+            if track.get('headerLines'):
+                header = text.splitlines()[:track['headerLines']]
+                require(len(header) == 8 and header[0] == track['title'] and not header[-1]
+                        and header[6].startswith('この曲の表示回数'), f'{track_id}: check credits')
+                text = '\n'.join(text.splitlines()[len(header):])
+            original_stanzas = stanzas_from_text(text)
             relative_path = track.get('lyricsFile')
             require(relative_path == f'lyrics/{track_id}.json', f'{track_id}: incorrect lyricsFile')
             path = ROOT / 'data' / relative_path
@@ -131,7 +137,8 @@ def validate(write_review=False):
             require(data['title'] == track['title'] and data['vocal'] == track['vocal'], f'{track_id}: metadata mismatch')
             require(data['source']['type'] == track.get('sourceType', 'user-provided'), f'{track_id}: source mismatch')
             require(data['source']['originalFile'] == track_id + '.original.txt', f'{track_id}: snapshot path')
-            require(data['source']['inputFile'] == source.relative_to(ROOT).as_posix(), f'{track_id}: wrong input path')
+            logical = source.parent.parent / source.name if source.parent.name == 'solo2' else source
+            require(data['source']['inputFile'] == logical.relative_to(ROOT).as_posix(), f'{track_id}: wrong input path')
             require(data['source']['sha256'] == hashlib.sha256(raw).hexdigest(), f'{track_id}: changed input')
             require((path.parent / data['source']['originalFile']).read_bytes() == raw, f'{track_id}: changed original snapshot')
             require([[l['original'] for l in s['lines']] for s in data['stanzas']] == original_stanzas,
@@ -155,7 +162,7 @@ def validate(write_review=False):
             stanza_count += len(data['stanzas'])
             review += [f"## {track['number']:02}. {track['title']}", '',
                        f"가창: {track['vocal']} · {len(lines)}줄 · {len(data['stanzas'])}연", '',
-                       f"[JSON](../{relative_path}) · [입력 원문](../../{source.relative_to(ROOT).as_posix()})", '']
+                       f"[JSON](../{relative_path}) · [입력 원문](../../{logical.relative_to(ROOT).as_posix()})", '']
             if 'sourceType' in track:
                 label, url = reference(track)
                 links = [SOURCE_LABELS[track['sourceType']], f'[{label}]({url})']
@@ -186,7 +193,7 @@ def validate(write_review=False):
     calls = compile_calls(songs)
     print(f"PASS call guides: {len(calls)} songs, {sum(len(g['lines']) for g in calls.values())} annotated lines")
     summary += ['', f'총 **{song_count}곡 · {line_count}줄 · {stanza_count}연**.', '',
-                '[PJ: REFRAC7IONS 가창 파트 검토](parts.md)', '',
+                '[가창 파트 검토](parts.md)', '',
                 '[곡별 검토 메모](notes.md)', '',
                 '검증: 곡 매핑, 원문 SHA-256, 원본 사본의 바이트 일치, 연·줄 순서, '
                 '일본어·발음·번역 필드, 반복 구절 일관성을 확인했습니다. 이 검증은 번역 품질이나 실제 가창 일치의 보증은 아닙니다.', '',

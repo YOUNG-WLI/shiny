@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "special-01-01",
+  "albumId": "special-01",
+  "trackNumber": 1,
+  "title": "OVERLAY OF HOPES",
+  "vocal": "シャイニーカラーズ",
+  "source": {
+    "type": "user-provided",
+    "receivedAt": "2026-12-18",
+    "inputFile": "manual_input/OVERLAY OF HOPES.txt",
+    "sha256": "08151d0cc0235f29b9a07f141bc36bf835ca9d8e6d5539df11481620f5c13f3c",
+    "originalFile": "special-01-01.original.txt",
+    "normalization": "입력 파일 전체를 보존하고 제목과 제작 정보가 있는 첫 8줄을 제외한 가사를 연과 줄 단위로 표시합니다.",
+    "headerLines": 8
+  },
+  "pronunciation": {
+    "language": "ko",
+    "method": "원문의 문맥에 따른 한글 근사 발음. 장음을 모음으로 표시하고 영어도 한글로 표기. 실제 가창 미검증.",
+    "audioVerified": false
+  },
+  "translation": {
+    "language": "ko",
+    "method": "원문 줄별 문맥 번역",
+    "official": false
+  },
+  "notes": [
+    "팬 게시물에서는 파트만 참고했습니다. 円 등 표기는 직접 입력한 원문을 따릅니다. 색이 없는 구절은 배정을 유보했습니다."
+  ],
+  "stanzas": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "number": 1,
+          "original": "言葉を編む糸を解くたびに残る",
+          "pronunciation": "코토바오 아무 이토오 호도쿠 타비니 노코루",
+          "translation": "말을 엮는 실을 풀 때마다 남는 것"
+        },
+        {
+          "number": 2,
+          "original": "点を結ぶ円を開く　そして出逢う",
+          "pronunciation": "텐오 무스부 엔오 히라쿠 소시테 데아우",
+          "translation": "점을 잇는 원을 열고, 그리고 서로 만나"
+        },
+        {
+          "number": 3,
+          "original": "日々を映す瞳を識るほどに遠く",
+          "pronunciation": "히비오 우츠스 히토미오 시루호도니 토오쿠",
+          "translation": "나날을 비추는 눈동자를 알아갈수록 멀리"
+        },
+        {
+          "number": 4,
+          "original": "布を羽織る刻に隠す夢は揺れる",
+          "pronunciation": "누노오 하오루 토키니 카쿠스 유메와 유레루",
+          "translation": "천을 걸치는 순간에 감춘 꿈은 흔들려"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 5,
+          "original": "私は定まらない　だからまだ記していない",
+          "pronunciation": "와타시와 사다마라나이 다카라 마다 시루시테 이나이",
+          "translation": "나는 아직 정해지지 않았어, 그래서 아직 적어 두지 않았어"
+        },
+        {
+          "number": 6,
+          "original": "ただ願いは絶えない　鮮やかなまま謳い……手を伸ばす",
+          "pronunciation": "타다 네가이와 타에나이 아자야카나 마마 우타이 테오 노바스",
+          "translation": "다만 바람은 끊이지 않아, 선명한 그대로 노래하며…… 손을 뻗어"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 7,
+          "original": "ここにいる自分という想いを　繋いでいこう",
+          "pronunciation": "코코니 이루 지분토 이우 오모이오 츠나이데 이코오",
+          "translation": "여기 있는 나라는 마음을 이어 가자"
+        },
+        {
+          "number": 8,
+          "original": "ここにいない自分のいたい未来",
+          "pronunciation": "코코니 이나이 지분노 이타이 미라이",
+          "translation": "지금 여기 없는 내가 머물고 싶은 미래"
+        },
+        {
+          "number": 9,
+          "original": "いくつもの夢想を閉じ込めて仕舞っても　創り出せない",
+          "pronunciation": "이쿠츠모노 무소오오 토지코메테 시맛테모 츠쿠리다세나이",
+          "translation": "수많은 꿈을 가두어 둔다 해도 만들어 낼 수 없는"
+        },
+        {
+          "number": 10,
+          "original": "その余白を　また惑うまま　美しいまま　描いてみたい",
+          "pronunciation": "소노 요하쿠오 마타 마도우 마마 우츠쿠시이 마마 에가이테 미타이",
+          "translation": "그 여백을 다시 헤매는 채로, 아름다운 채로 그려 보고 싶어"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 11,
+          "original": "眠って見る　目覚めて視る　夢に浮かぶ",
+          "pronunciation": "네뭇테 미루 메자메테 미루 유메니 우카부",
+          "translation": "잠들어 보고 깨어서 보는 꿈에 떠올라"
+        },
+        {
+          "number": 12,
+          "original": "悲しいという　嬉しいという　現に問う",
+          "pronunciation": "카나시이토 이우 우레시이토 이우 우츠츠니 토우",
+          "translation": "슬프다고, 기쁘다고 말하는 현실에 물어"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 13,
+          "original": "光は留まらない　だからこそ覚えていたい",
+          "pronunciation": "히카리와 토도마라나이 다카라코소 오보에테 이타이",
+          "translation": "빛은 머물지 않아, 그렇기에 기억하고 싶어"
+        },
+        {
+          "number": 14,
+          "original": "ただ私は知りたい　窓の向こうの世界",
+          "pronunciation": "타다 와타시와 시리타이 마도노 무코오노 세카이",
+          "translation": "그저 나는 알고 싶어, 창 너머의 세계를"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 15,
+          "original": "あの空は　真新しい朝(あした)",
+          "pronunciation": "아노 소라와 마아타라시이 아시타",
+          "translation": "저 하늘은 아주 새로운 아침"
+        },
+        {
+          "number": 16,
+          "original": "迷いのない私でいたい　境のない色彩を見たい",
+          "pronunciation": "마요이노 나이 와타시데 이타이 사카이노 나이 시키사이오 미타이",
+          "translation": "망설임 없는 나로 있고 싶어, 경계 없는 빛깔을 보고 싶어"
+        },
+        {
+          "number": 17,
+          "original": "あの空は　真新しい朝(あした)",
+          "pronunciation": "아노 소라와 마아타라시이 아시타",
+          "translation": "저 하늘은 아주 새로운 아침"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 18,
+          "original": "生きてきて見えてくることを",
+          "pronunciation": "이키테키테 미에테쿠루 코토오",
+          "translation": "살아오며 비로소 보이는 것들을"
+        },
+        {
+          "number": 19,
+          "original": "微睡の希望を……重ねて",
+          "pronunciation": "마도로미노 키보오오 카사네테",
+          "translation": "선잠 속의 희망을…… 포개어"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 20,
+          "original": "ここにいる自分という想いで繋いで　形にしたい",
+          "pronunciation": "코코니 이루 지분토 이우 오모이데 츠나이데 카타치니 시타이",
+          "translation": "여기 있는 나라는 마음으로 이어서 형태를 빚고 싶어"
+        },
+        {
+          "number": 21,
+          "original": "その祈りは　まだ惑うまま　美しいまま",
+          "pronunciation": "소노 이노리와 마다 마도우 마마 우츠쿠시이 마마",
+          "translation": "그 기도는 아직 헤매는 채로, 아름다운 채로"
+        },
+        {
+          "number": 22,
+          "original": "描いていたい　私は願う　果てない愛",
+          "pronunciation": "에가이테 이타이 와타시와 네가우 하테나이 아이",
+          "translation": "계속 그리고 싶어, 나는 바라, 끝없는 사랑을"
+        }
+      ]
+    }
+  ]
+}

@@ -6,10 +6,10 @@
   "title": "Tokyo自由系*ガール",
   "vocal": "No 1 feel alone",
   "source": {
-    "type": "lyrics-excerpt",
-    "receivedAt": "2026-12-16",
+    "type": "local-tag",
+    "receivedAt": "2026-12-18",
     "inputFile": "manual_input/refrac7ions/refrac7ions-07-01.txt",
-    "sha256": "208164cf13ce399e59bd0552dd81e2d738bdd0354f0070e991f4de2db503529c",
+    "sha256": "09e53fe77dcafcf16afa501a27387f4b20d133607df0aa3b0fb3172449c34f1f",
     "originalFile": "refrac7ions-07-01.original.txt",
     "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
   },
@@ -23,18 +23,458 @@
     "method": "원문 줄별 문맥 번역",
     "official": false
   },
-  "notes": [
-    "歌ネット에 실린 풀버전 가사에서 짧게 발췌했습니다."
-  ],
+  "notes": [],
   "stanzas": [
     {
       "number": 1,
       "lines": [
         {
           "number": 1,
+          "original": "(Hey, good mood baby！)",
+          "pronunciation": "(헤이 굿 무드 베이비)",
+          "translation": "(헤이, 기분 좋은데 베이비!)"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 2,
+          "original": "ZipperとKey Holder　じゃらじゃら",
+          "pronunciation": "짓파아토 키이 호루다아 자라자라",
+          "translation": "지퍼랑 열쇠고리가 주렁주렁"
+        },
+        {
+          "number": 3,
+          "original": "ガラクタ製Kawaiiは　ちゃらんぽらん？",
+          "pronunciation": "가라쿠타세이 카와이이와 차란포란",
+          "translation": "잡동사니로 만든 귀여움은 좀 엉망진창인가?"
+        },
+        {
+          "number": 4,
+          "original": "無駄バナシではしゃぐ喉カラカラ",
+          "pronunciation": "무다바나시데 하샤구 노도 카라카라",
+          "translation": "시답잖은 얘기로 신나게 떠들어 목이 바싹바싹"
+        },
+        {
+          "number": 5,
+          "original": "レモンスカッシュってテンション上がるから",
+          "pronunciation": "레몬 스캇슛테 텐숀 아가루카라",
+          "translation": "레몬 소다를 마시면 기분이 들뜨니까"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 6,
+          "original": "無駄を省くって歌をなくすと同じ",
+          "pronunciation": "무다오 하부쿳테 우타오 나쿠스토 오나지",
+          "translation": "쓸데없는 걸 없애는 건 노래를 없애는 거나 마찬가지"
+        },
+        {
+          "number": 7,
           "original": "無駄かも？無駄じゃない！",
-          "pronunciation": "무다카모 무다자 나이",
-          "translation": "헛수고일지도? 헛수고가 아니야!"
+          "pronunciation": "무다카모 무다자나이",
+          "translation": "쓸데없을지도? 쓸데없지 않아!"
+        },
+        {
+          "number": 8,
+          "original": "くだらないってロマンじゃん",
+          "pronunciation": "쿠다라나잇테 로만잔",
+          "translation": "시시한 게 또 낭만이잖아"
+        },
+        {
+          "number": 9,
+          "original": "『あー言えばこー言う』って話",
+          "pronunciation": "아아 이에바 코오 이웃테 하나시",
+          "translation": "“이렇게 말하면 저렇게 받아친다”는 얘기"
+        },
+        {
+          "number": 10,
+          "original": "一発ここで、乗らせてもらいまーす★(ハーイ)",
+          "pronunciation": "잇파츠 코코데 노라세테 모라이마아스 (하아이)",
+          "translation": "여기서 한 번 장단 좀 맞춰 볼게요★ (네에)"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 11,
+          "original": "手間かけるミルフィーユ",
+          "pronunciation": "테마 카케루 미루휘이유",
+          "translation": "정성 들여 만든 밀푀유"
+        },
+        {
+          "number": 12,
+          "original": "ぺろっとひとくち目",
+          "pronunciation": "페롯토 히토쿠치메",
+          "translation": "낼름 첫 한입"
+        },
+        {
+          "number": 13,
+          "original": "Sweet sweet time yum yum yum :)",
+          "pronunciation": "스위트 스위트 타임 얌 얌 얌",
+          "translation": "달콤한 시간, 냠냠냠 :)"
+        },
+        {
+          "number": 14,
+          "original": "頬張るティーパーティー！",
+          "pronunciation": "호오바루 티이 파아티이",
+          "translation": "입안 가득 베어 무는 티 파티!"
+        },
+        {
+          "number": 15,
+          "original": "他じゃ出せない",
+          "pronunciation": "호카자 다세나이",
+          "translation": "다른 데선 낼 수 없는"
+        },
+        {
+          "number": 16,
+          "original": "癖になる良い味　まるで異端児",
+          "pronunciation": "쿠세니 나루 이이 아지 마루데 이탄지",
+          "translation": "자꾸 생각나는 맛, 완전 별종 같아"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 17,
+          "original": "寄り道の意味",
+          "pronunciation": "요리미치노 이미",
+          "translation": "돌아가는 길의 의미"
+        },
+        {
+          "number": 18,
+          "original": "答えは未来に",
+          "pronunciation": "코타에와 미라이니",
+          "translation": "그 답은 미래에"
+        },
+        {
+          "number": 19,
+          "original": "そんなことばっか",
+          "pronunciation": "손나 코토밧카",
+          "translation": "온통 그런 일들뿐"
+        },
+        {
+          "number": 20,
+          "original": "だから今日もあっていいじゃん",
+          "pronunciation": "다카라 쿄오모 앗테 이이잔",
+          "translation": "그러니 오늘도 그런 일이 있어도 좋잖아"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 21,
+          "original": "50歩100歩",
+          "pronunciation": "고줏포 햣포",
+          "translation": "오십 보 백 보"
+        },
+        {
+          "number": 22,
+          "original": "ALL OK",
+          "pronunciation": "올 오케이",
+          "translation": "다 괜찮아"
+        },
+        {
+          "number": 23,
+          "original": "なるようになる",
+          "pronunciation": "나루 요오니 나루",
+          "translation": "어떻게든 되겠지"
+        },
+        {
+          "number": 24,
+          "original": "I don't care",
+          "pronunciation": "아이 돈 케어",
+          "translation": "난 신경 안 써"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 25,
+          "original": "くだらない日でも　イッツオーライ",
+          "pronunciation": "쿠다라나이 히데모 잇츠 오오라이",
+          "translation": "시답잖은 날이어도 괜찮아"
+        },
+        {
+          "number": 26,
+          "original": "話はずんで　モーマンタイ　ん～！",
+          "pronunciation": "하나시 하즌데 모오만타이 응",
+          "translation": "수다가 술술 풀리면 문제없지, 음!"
+        },
+        {
+          "number": 27,
+          "original": "ちょうど良い　このちょうど良い",
+          "pronunciation": "초오도 이이 코노 초오도 이이",
+          "translation": "딱 좋아, 이 딱 좋은 느낌"
+        },
+        {
+          "number": 28,
+          "original": "day by day",
+          "pronunciation": "데이 바이 데이",
+          "translation": "하루하루"
+        },
+        {
+          "number": 29,
+          "original": "カフェオレをほら　choose & set",
+          "pronunciation": "카페오레오 호라 추즈 앤 셋",
+          "translation": "자, 카페오레를 골라 곁들여"
+        },
+        {
+          "number": 30,
+          "original": "スニーカー or ドレスを選び選ぼう",
+          "pronunciation": "스니이카아 오어 도레스오 에라비 에라보오",
+          "translation": "운동화든 드레스든 고르고 또 고르자"
+        },
+        {
+          "number": 31,
+          "original": "(向かう新天地　それが私たち)",
+          "pronunciation": "(무카우 신텐치 소레가 와타시타치)",
+          "translation": "(새로운 땅으로 향하는 게 우리야)"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 32,
+          "original": "Tokyo自由系*ガール",
+          "pronunciation": "토오쿄오 지유우케이 가아루",
+          "translation": "도쿄 자유계 소녀"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 33,
+          "original": "思い通りいかないなって突っ伏した夜",
+          "pronunciation": "오모이도오리 이카나이낫테 츳푸시타 요루",
+          "translation": "마음대로 안 된다며 푹 엎드렸던 밤"
+        },
+        {
+          "number": 34,
+          "original": "サクセスストーリー　ベタな話　やけに沁みた脳",
+          "pronunciation": "사쿠세스 스토오리이 베타나 하나시 야케니 시미타 노오",
+          "translation": "성공담, 뻔한 얘기가 유난히 머릿속 깊이 스며들었어"
+        },
+        {
+          "number": 35,
+          "original": "伸るか反るかツキ回り次第",
+          "pronunciation": "노루카 소루카 츠키마와리 시다이",
+          "translation": "되느냐 마느냐는 운에 달렸지"
+        },
+        {
+          "number": 36,
+          "original": "手のひらで踊るならフリースタイル一択",
+          "pronunciation": "테노히라데 오도루나라 후리이 스타이루 잇타쿠",
+          "translation": "누군가의 손바닥 위에서 춤출 거면 무조건 프리스타일"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "lines": [
+        {
+          "number": 37,
+          "original": "色付いたグラス越しで世界見てちゃ惜しい",
+          "pronunciation": "이로즈이타 구라스고시데 세카이 미테차 오시이",
+          "translation": "색안경 너머로만 세상을 보기엔 아깝잖아"
+        },
+        {
+          "number": 38,
+          "original": "ないものねだりほっぽってit's going",
+          "pronunciation": "나이모노네다리 홋폿테 잇츠 고잉",
+          "translation": "없는 걸 조르는 건 관두고, 계속 가는 거야"
+        },
+        {
+          "number": 39,
+          "original": "流れる知らないヒットナンバーは良い調子",
+          "pronunciation": "나가레루 시라나이 힛토 난바아와 이이 초오시",
+          "translation": "흘러나오는 낯선 히트곡, 장단이 좋은걸"
+        },
+        {
+          "number": 40,
+          "original": "良いように音に乗れ",
+          "pronunciation": "이이 요오니 오토니 노레",
+          "translation": "마음 가는 대로 리듬을 타"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "lines": [
+        {
+          "number": 41,
+          "original": "手間かけるミルフィーユ",
+          "pronunciation": "테마 카케루 미루휘이유",
+          "translation": "정성 들여 만든 밀푀유"
+        },
+        {
+          "number": 42,
+          "original": "ぺろっとひとくち目",
+          "pronunciation": "페롯토 히토쿠치메",
+          "translation": "낼름 첫 한입"
+        },
+        {
+          "number": 43,
+          "original": "Sweet sweet time yum yum yum :)",
+          "pronunciation": "스위트 스위트 타임 얌 얌 얌",
+          "translation": "달콤한 시간, 냠냠냠 :)"
+        },
+        {
+          "number": 44,
+          "original": "頬張るティーパーティー！",
+          "pronunciation": "호오바루 티이 파아티이",
+          "translation": "입안 가득 베어 무는 티 파티!"
+        },
+        {
+          "number": 45,
+          "original": "他じゃ出せない",
+          "pronunciation": "호카자 다세나이",
+          "translation": "다른 데선 낼 수 없는"
+        },
+        {
+          "number": 46,
+          "original": "癖になる良い味　まるで異端児",
+          "pronunciation": "쿠세니 나루 이이 아지 마루데 이탄지",
+          "translation": "자꾸 생각나는 맛, 완전 별종 같아"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "lines": [
+        {
+          "number": 47,
+          "original": "寄り道の意味",
+          "pronunciation": "요리미치노 이미",
+          "translation": "돌아가는 길의 의미"
+        },
+        {
+          "number": 48,
+          "original": "答えは未来に",
+          "pronunciation": "코타에와 미라이니",
+          "translation": "그 답은 미래에"
+        },
+        {
+          "number": 49,
+          "original": "そんなことばっか",
+          "pronunciation": "손나 코토밧카",
+          "translation": "온통 그런 일들뿐"
+        },
+        {
+          "number": 50,
+          "original": "だから今日もあっていいじゃん",
+          "pronunciation": "다카라 쿄오모 앗테 이이잔",
+          "translation": "그러니 오늘도 그런 일이 있어도 좋잖아"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "lines": [
+        {
+          "number": 51,
+          "original": "50歩100歩",
+          "pronunciation": "고줏포 햣포",
+          "translation": "오십 보 백 보"
+        },
+        {
+          "number": 52,
+          "original": "ALL OK",
+          "pronunciation": "올 오케이",
+          "translation": "다 괜찮아"
+        },
+        {
+          "number": 53,
+          "original": "なるようになる",
+          "pronunciation": "나루 요오니 나루",
+          "translation": "어떻게든 되겠지"
+        },
+        {
+          "number": 54,
+          "original": "I don't care",
+          "pronunciation": "아이 돈 케어",
+          "translation": "난 신경 안 써"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "lines": [
+        {
+          "number": 55,
+          "original": "くだらない日でも　イッツオーライ",
+          "pronunciation": "쿠다라나이 히데모 잇츠 오오라이",
+          "translation": "시답잖은 날이어도 괜찮아"
+        },
+        {
+          "number": 56,
+          "original": "話はずんで　モーマンタイ　ん～！",
+          "pronunciation": "하나시 하즌데 모오만타이 응",
+          "translation": "수다가 술술 풀리면 문제없지, 음!"
+        },
+        {
+          "number": 57,
+          "original": "ちょうど良い　このちょうど良い",
+          "pronunciation": "초오도 이이 코노 초오도 이이",
+          "translation": "딱 좋아, 이 딱 좋은 느낌"
+        },
+        {
+          "number": 58,
+          "original": "day by day",
+          "pronunciation": "데이 바이 데이",
+          "translation": "하루하루"
+        },
+        {
+          "number": 59,
+          "original": "カフェオレをほら　choose & set",
+          "pronunciation": "카페오레오 호라 추즈 앤 셋",
+          "translation": "자, 카페오레를 골라 곁들여"
+        },
+        {
+          "number": 60,
+          "original": "スニーカー or ドレスを選び選ぼう",
+          "pronunciation": "스니이카아 오어 도레스오 에라비 에라보오",
+          "translation": "운동화든 드레스든 고르고 또 고르자"
+        },
+        {
+          "number": 61,
+          "original": "(向かう新天地　それが私たち)",
+          "pronunciation": "(무카우 신텐치 소레가 와타시타치)",
+          "translation": "(새로운 땅으로 향하는 게 우리야)"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "lines": [
+        {
+          "number": 62,
+          "original": "Tokyo自由系*ガール",
+          "pronunciation": "토오쿄오 지유우케이 가아루",
+          "translation": "도쿄 자유계 소녀"
+        },
+        {
+          "number": 63,
+          "original": "(Hey, good mood baby！)",
+          "pronunciation": "(헤이 굿 무드 베이비)",
+          "translation": "(헤이, 기분 좋은데 베이비!)"
         }
       ]
     }

@@ -6,10 +6,10 @@
   "title": "My time",
   "vocal": "No 1 feel alone",
   "source": {
-    "type": "lyrics-excerpt",
-    "receivedAt": "2026-12-16",
+    "type": "local-tag",
+    "receivedAt": "2026-12-18",
     "inputFile": "manual_input/refrac7ions/refrac7ions-07-02.txt",
-    "sha256": "4c8b575461d7231424a7259567151280282420cbea7538c41a554578254d794b",
+    "sha256": "2dc81f0105a9f8ec4554f193f5fe2a01f8c9c513193c2abcf8ae492f2cef8c4a",
     "originalFile": "refrac7ions-07-02.original.txt",
     "normalization": "원본 파일을 바이트 그대로 별도 보관. JSON은 줄바꿈으로 분리하고 빈 줄을 연 구분으로 처리하며 각 가사 줄의 공백과 문장부호를 유지."
   },
@@ -23,18 +23,332 @@
     "method": "원문 줄별 문맥 번역",
     "official": false
   },
-  "notes": [
-    "歌ネット에 실린 풀버전 가사에서 짧게 발췌했습니다."
-  ],
+  "notes": [],
   "stanzas": [
     {
       "number": 1,
       "lines": [
         {
           "number": 1,
+          "original": "Ney Ney Ney",
+          "pronunciation": "네이 네이 네이",
+          "translation": "있잖아, 있잖아, 있잖아"
+        },
+        {
+          "number": 2,
+          "original": "ねぇビルが奪うわ空",
+          "pronunciation": "네에 비루가 우바우와 소라",
+          "translation": "저기, 빌딩이 하늘을 빼앗아 가"
+        },
+        {
+          "number": 3,
+          "original": "心だけが藍いcolor",
+          "pronunciation": "코코로다케가 아이이 카라아",
+          "translation": "마음만이 짙푸른 남빛"
+        },
+        {
+          "number": 4,
+          "original": "あの路地裏の静けさ",
+          "pronunciation": "아노 로지우라노 시즈케사",
+          "translation": "저 뒷골목의 고요함"
+        },
+        {
+          "number": 5,
           "original": "カフェラテが冷めてく時間だ",
           "pronunciation": "카페라테가 사메테쿠 지칸다",
           "translation": "카페라테가 식어 가는 시간이야"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "number": 6,
+          "original": "午前10時なんて　夢にいちゃって",
+          "pronunciation": "고젠 주우지난테 유메니 이찻테",
+          "translation": "오전 열 시쯤엔 아직 꿈속에 있고"
+        },
+        {
+          "number": 7,
+          "original": "誰かの“好き”より自分でいたくて",
+          "pronunciation": "다레카노 스키요리 지분데 이타쿠테",
+          "translation": "누군가의 취향에 맞추기보다 나로 있고 싶어서"
+        },
+        {
+          "number": 8,
+          "original": "微熱っぽいこの街の隅",
+          "pronunciation": "비네츳포이 코노 마치노 스미",
+          "translation": "미열이 도는 듯한 이 거리 한구석"
+        },
+        {
+          "number": 9,
+          "original": "ちょっと笑えたらいいくらいでいい",
+          "pronunciation": "촛토 와라에타라 이이 쿠라이데 이이",
+          "translation": "조금 웃을 수 있으면 그 정도로 충분해"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "number": 10,
+          "original": "ラフに崩す髪型",
+          "pronunciation": "라후니 쿠즈스 카미가타",
+          "translation": "가볍게 흐트러뜨린 머리"
+        },
+        {
+          "number": 11,
+          "original": "眠たい目で世界を見てたんだ",
+          "pronunciation": "네무타이 메데 세카이오 미테탄다",
+          "translation": "졸린 눈으로 세상을 바라봤어"
+        },
+        {
+          "number": 12,
+          "original": "なんか空白の心で書く",
+          "pronunciation": "난카 쿠우하쿠노 코코로데 카쿠",
+          "translation": "어쩐지 텅 빈 마음으로 써 내려가는"
+        },
+        {
+          "number": 13,
+          "original": "真面目な予定カレンダー",
+          "pronunciation": "마지메나 요테이 카렌다아",
+          "translation": "꼬박꼬박 일정을 적은 달력"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "number": 14,
+          "original": "風に揺られるmy life",
+          "pronunciation": "카제니 유라레루 마이 라이프",
+          "translation": "바람에 흔들리는 내 삶"
+        },
+        {
+          "number": 15,
+          "original": "君に会えばちょっとsmile",
+          "pronunciation": "키미니 아에바 촛토 스마일",
+          "translation": "널 만나면 살짝 미소를 지어"
+        },
+        {
+          "number": 16,
+          "original": "答えはないな　焦らず　ま、いっか",
+          "pronunciation": "코타에와 나이나 아세라즈 마 잇카",
+          "translation": "답은 없네, 서두르지 말고 뭐, 괜찮겠지"
+        },
+        {
+          "number": 17,
+          "original": "少しだけ光るmy time",
+          "pronunciation": "스코시다케 히카루 마이 타임",
+          "translation": "아주 조금 빛나는 나만의 시간"
+        },
+        {
+          "number": 18,
+          "original": "それで私は正解",
+          "pronunciation": "소레데 와타시와 세이카이",
+          "translation": "내겐 그게 정답이야"
+        },
+        {
+          "number": 19,
+          "original": "孤独な気分は　おそろいな気がしてるよ",
+          "pronunciation": "코도쿠나 키분와 오소로이나 키가 시테루요",
+          "translation": "외로운 기분은 우리 둘이 꼭 닮은 것 같아"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "number": 20,
+          "original": "太陽が反射する風景　綺麗だな",
+          "pronunciation": "타이요오가 한샤스루 후우케이 키레이다나",
+          "translation": "햇빛이 반사되는 풍경, 아름답네"
+        },
+        {
+          "number": 21,
+          "original": "近くを歩いてたって知り合いじゃないんだな",
+          "pronunciation": "치카쿠오 아루이테탓테 시리아이자 나인다나",
+          "translation": "가까이서 걷고 있어도 서로 모르는 사이구나"
+        },
+        {
+          "number": 22,
+          "original": "衝動が　感情が　どこにもきっと溢れている",
+          "pronunciation": "쇼오도오가 칸조오가 도코니모 킷토 아후레테이루",
+          "translation": "충동이, 감정이, 분명 어디에나 넘쳐흐르고 있어"
+        },
+        {
+          "number": 23,
+          "original": "隠されちゃったんだ",
+          "pronunciation": "카쿠사레찻탄다",
+          "translation": "감춰져 버린 거야"
+        },
+        {
+          "number": 24,
+          "original": "それもいいのかも",
+          "pronunciation": "소레모 이이노카모",
+          "translation": "그것도 괜찮을지 몰라"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "number": 25,
+          "original": "新しくなる歩道",
+          "pronunciation": "아타라시쿠 나루 호도오",
+          "translation": "새로 단장하는 보도"
+        },
+        {
+          "number": 26,
+          "original": "いつのまにかここに迷い込んだ",
+          "pronunciation": "이츠노 마니카 코코니 마요이콘다",
+          "translation": "어느새 여기에 헤매다 들어왔어"
+        },
+        {
+          "number": 27,
+          "original": "なんか降る流行りの音楽に",
+          "pronunciation": "난카 후루 하야리노 온가쿠니",
+          "translation": "어디선가 쏟아지는 유행 음악에"
+        },
+        {
+          "number": 28,
+          "original": "からだを預けたいなぁ",
+          "pronunciation": "카라다오 아즈케타이나아",
+          "translation": "몸을 맡기고 싶어"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "number": 29,
+          "original": "風に揺られるmy life",
+          "pronunciation": "카제니 유라레루 마이 라이프",
+          "translation": "바람에 흔들리는 내 삶"
+        },
+        {
+          "number": 30,
+          "original": "君に会えばちょっとsmile",
+          "pronunciation": "키미니 아에바 촛토 스마일",
+          "translation": "널 만나면 살짝 미소를 지어"
+        },
+        {
+          "number": 31,
+          "original": "答えは無いな　焦らず　ま、いっか",
+          "pronunciation": "코타에와 나이나 아세라즈 마 잇카",
+          "translation": "답은 없네, 서두르지 말고 뭐, 괜찮겠지"
+        },
+        {
+          "number": 32,
+          "original": "少しだけ光るmy time",
+          "pronunciation": "스코시다케 히카루 마이 타임",
+          "translation": "아주 조금 빛나는 나만의 시간"
+        },
+        {
+          "number": 33,
+          "original": "それで私は正解",
+          "pronunciation": "소레데 와타시와 세이카이",
+          "translation": "내겐 그게 정답이야"
+        },
+        {
+          "number": 34,
+          "original": "孤独な気分は　おそろいな気がしてるよ",
+          "pronunciation": "코도쿠나 키분와 오소로이나 키가 시테루요",
+          "translation": "외로운 기분은 우리 둘이 꼭 닮은 것 같아"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        {
+          "number": 35,
+          "original": "時なんて戻らない",
+          "pronunciation": "토키난테 모도라나이",
+          "translation": "시간은 돌아오지 않는다고"
+        },
+        {
+          "number": 36,
+          "original": "言うけどリアルじゃない",
+          "pronunciation": "이우케도 리아루자 나이",
+          "translation": "말하지만 실감이 안 나"
+        },
+        {
+          "number": 37,
+          "original": "いっこ　いっこ",
+          "pronunciation": "잇코 잇코",
+          "translation": "하나하나"
+        },
+        {
+          "number": 38,
+          "original": "今　ぜんぶ感じてる",
+          "pronunciation": "이마 젠부 칸지테루",
+          "translation": "지금 전부 느끼고 있어"
+        },
+        {
+          "number": 39,
+          "original": "薄くても続いているmy way",
+          "pronunciation": "우스쿠테모 츠즈이테이루 마이 웨이",
+          "translation": "희미해도 이어지는 내 길"
+        },
+        {
+          "number": 40,
+          "original": "足音乱したりしないで",
+          "pronunciation": "아시오토 미다시타리 시나이데",
+          "translation": "발걸음의 리듬을 흐트러뜨리지 말아 줘"
+        },
+        {
+          "number": 41,
+          "original": "悪くないmy life",
+          "pronunciation": "와루쿠나이 마이 라이프",
+          "translation": "나쁘지 않은 내 삶"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        {
+          "number": 42,
+          "original": "風に揺られるmy life",
+          "pronunciation": "카제니 유라레루 마이 라이프",
+          "translation": "바람에 흔들리는 내 삶"
+        },
+        {
+          "number": 43,
+          "original": "君に会えばちょっとsmile",
+          "pronunciation": "키미니 아에바 촛토 스마일",
+          "translation": "널 만나면 살짝 미소를 지어"
+        },
+        {
+          "number": 44,
+          "original": "答えはないな　焦らず　ま、いっか",
+          "pronunciation": "코타에와 나이나 아세라즈 마 잇카",
+          "translation": "답은 없네, 서두르지 말고 뭐, 괜찮겠지"
+        },
+        {
+          "number": 45,
+          "original": "少しだけ光るmy time",
+          "pronunciation": "스코시다케 히카루 마이 타임",
+          "translation": "아주 조금 빛나는 나만의 시간"
+        },
+        {
+          "number": 46,
+          "original": "それで私は正解",
+          "pronunciation": "소레데 와타시와 세이카이",
+          "translation": "내겐 그게 정답이야"
+        },
+        {
+          "number": 47,
+          "original": "孤独な気分は　おそろいな気がしてるよ",
+          "pronunciation": "코도쿠나 키분와 오소로이나 키가 시테루요",
+          "translation": "외로운 기분은 우리 둘이 꼭 닮은 것 같아"
         }
       ]
     }

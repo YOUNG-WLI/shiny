@@ -120,20 +120,20 @@
       },
       "parts": {
         "2": "kaho",
-        "8": "hinana",
-        "9": "kogane",
-        "10": {"voices":["kogane","all"],"cuts":[["いっせ","잇세","하나"]]},
-        "16": {"voices":["all","meguru+kaho"],"cuts":[["ロック","롯쿤","로큰"]]},
-        "21": {"voices":["kogane","hinana","meguru","kaho"],"cuts":[["(","(","("],["飛べ (","토베 (","날아 ("],["(","(","("]]},
-        "33": "hinana",
-        "1,7,24-25": "meguru",
-        "13,28,34": "meguru+kaho",
-        "14,29": "hinana+kogane",
-        "17,35": {"voices":["meguru","kaho","kogane","hinana"],"cuts":[["(","(","("],["飛べ (","토베 (","날아 ("],["(","(","("]]},
-        "19,32": "kogane",
-        "3-6,11-12,15,18,20,22-23,26-27,30-31,36-39": "all"
+        "16": "hinana",
+        "25": "kogane",
+        "27": {"voices":["kogane","all"],"cuts":[["いっせ","잇세","하나"]]},
+        "35": {"voices":["all","meguru+kaho"],"cuts":[["ロック","롯쿤","로큰"]]},
+        "61": {"voices":["kogane","hinana","meguru","kaho"],"cuts":[["(","(","("],["飛べ (","토베 (","날아 ("],["(","(","("]]},
+        "82": "hinana",
+        "1,11,70,71": "meguru",
+        "30,74,83": "meguru+kaho",
+        "31,75": "hinana+kogane",
+        "37,85": {"voices":["meguru","kaho","kogane","hinana"],"cuts":[["(","(","("],["飛べ (","토베 (","날아 ("],["(","(","("]]},
+        "43,81": "kogane",
+        "3,4,5,6,28,29,33,38,58,62,63,72,73,77,79,86,87,88,89": "all"
       },
-      "disputed": "8,19"
+      "disputed": "16,43"
     },
     "refrac7ions-03-02": {
       "sources": {
@@ -210,11 +210,13 @@
         "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110"
       },
       "parts": {
-        "28": {"voices":["all","mano"],"cuts":[["許せ","유루세","용서"]]},
-        "33": {"voices":["all","haruki"],"cuts":[["Ring Ring","링 링 링노","따르릉"]]},
-        "1-2,12-13,16-18,25,27,31,37,40": "all",
-        "3-5,11,19,23,26,30,32,34,38": "haruki",
-        "6-10,14-15,20-22,24,29,35-36,39": "mano"
+        "9-12,16,20-22,24,30-31,37": "mano",
+        "35": {"voices":["all","haruki"],"cuts":[["Ring Ring","링 링 링노","따르릉"]]},
+        "19": {"voices":["all","haruki"],"cuts":[["キミ","키미","네가"]]},
+        "40": {"voices":["mano","all"],"cuts":[["キミ","키미","네가"]]},
+        "5-8,13,23,27,32,34,36,39": "haruki",
+        "4,14-15,17-18,25,28-29,33,38": "all",
+        "1": "all"
       }
     },
     "refrac7ions-05-02": {
@@ -223,9 +225,10 @@
       },
       "parts": {
         "5": {"voices":["mano","haruki"],"cuts":[["(あの","(아노","(그"]]},
-        "1-2,6-7,13": "mano",
-        "3-4,10,14": "haruki",
-        "8-9,11-12": "all"
+        "6": {"voices":["mano","unknown"],"cuts":[["(癖","(쿠세","(버릇"]]},
+        "1-2,7,14-15": "mano",
+        "3-4,10-11,16": "haruki",
+        "8-9,12-13": "all"
       }
     },
     "refrac7ions-06-01": {
@@ -234,20 +237,28 @@
         "게임 MV": "https://www.youtube.com/watch?v=8WjMWPK-N7E"
       },
       "parts": {
-        "3,27": "sakuya",
+        "3,28": "sakuya",
         "5-6": "hiori",
-        "12,24,42": "chiyuki",
-        "22-23": "mei",
-        "33-34,46": "natsuha"
+        "14,45": "chiyuki",
+        "25": {"voices":["unknown","chiyuki","unknown"],"cuts":[["その","소노","그때"],["私","와타시","내가"]]},
+        "24": "mei",
+        "36": {"voices":["unknown","natsuha"],"cuts":[["今","이마","지금"]]},
+        "37": "natsuha",
+        "47": {"voices":["unknown","natsuha"],"cuts":[["咲","사이타","피어났어"]]}
       },
       "estimates": {
-        "1-2": "chiyuki",
-        "4,41": "hiori",
-        "7": {"voices":["mei","natsuha"],"cuts":[["駆けゆく","카케유쿠","달려가네"]]},
-        "8-9,15,40": "natsuha",
-        "17,32": "sakuya",
-        "31,37": "mei",
-        "10-11,13-14,25-26,28-29,35-36,38-39": "all"
+        "1": "chiyuki",
+        "2": {"voices":["chiyuki","sakuya"],"cuts":[["縋","스가루","매달리듯"]]},
+        "4,44": "hiori",
+        "8": {"voices":["unknown","mei"],"cuts":[["ゆら","유라","일렁"]]},
+        "9-11,17,43": "natsuha",
+        "19": "sakuya",
+        "33": {"voices":["unknown","mei"],"cuts":[["ひら","히라","나풀"]]},
+        "34": {"voices":["unknown","sakuya"],"cuts":[["夜","요루","밤의"]]},
+        "35": {"voices":["sakuya","unknown"],"cuts":[["朽","쿠치","스러"]]},
+        "40": "mei",
+        "12-13,15-16,26-27,30,38-39,41-42": "all",
+        "29": {"voices":["unknown","all"],"cuts":[["いつか","이츠카","언젠가"]]}
       }
     },
     "refrac7ions-06-02": {
@@ -255,12 +266,13 @@
         "게임 MV": "https://www.youtube.com/watch?v=qw2SzzvSvGY"
       },
       "estimates": {
-        "1": "sakuya",
-        "3": "natsuha",
-        "4-5": "hiori",
-        "6,9": "chiyuki",
-        "7": "mei",
-        "8,11": "all"
+        "1-2": "sakuya",
+        "5": "natsuha",
+        "6-7": "hiori",
+        "8,15": "chiyuki",
+        "13": "mei",
+        "14": {"voices":["unknown","all"],"cuts":[["咲","사카","피워"]]},
+        "19": {"voices":["unknown","all"],"cuts":[["儚","하카","덧없"]]}
       }
     },
     "refrac7ions-07-01": {
@@ -269,7 +281,7 @@
         "팬 해설": "https://note.com/ze3rx/n/n20a48e8cb110"
       },
       "parts": {
-        "1": "amana"
+        "7": "amana"
       }
     },
     "refrac7ions-07-02": {
@@ -277,7 +289,46 @@
         "게임 MV": "https://www.youtube.com/watch?v=qhugiBf68XY&t=21s"
       },
       "estimates": {
-        "1": "yuika"
+        "5": "yuika"
+      }
+    },
+    "special-01-01": {
+      "groups": {
+        "fum": {"name":"Fumage","ja":"Fumage","color":"#2a5d79"},
+        "sig": {"name":"∑ Desire","ja":"∑ Desire","color":"#282928"},
+        "tra": {"name":"ザ・ふたりトラベラー","ja":"ザ・ふたりトラベラー","color":"#fbc600"},
+        "hig": {"name":"彼岸流","ja":"彼岸流","color":"#e7001d"},
+        "no": {"name":"No 1 feel alone","ja":"No 1 feel alone","color":"#afcbeb"},
+        "cut": {"name":"I'm a Cutie Finder","ja":"I'm a Cutie Finder","color":"#ffd4f5"},
+        "son": {"name":"Sonic Heart (and Signal)","ja":"Sonic Heart (and Signal)","color":"#fff700"},
+        "al": {"name":"알스트로메리아","ja":"알스트로메리아","color":"#ffaac9"},
+        "co": {"name":"코메틱","ja":"코메틱","color":"#282828"},
+        "an": {"name":"안티카","ja":"안티카","color":"#843a99"},
+        "sh": {"name":"시즈","ja":"시즈","color":"#12916a"},
+        "ho": {"name":"방과후 클라이맥스 걸즈","ja":"방과후 클라이맥스 걸즈","color":"#ffaa5b"},
+        "st": {"name":"스트레이라이트","ja":"스트레이라이트","color":"#a4181c"},
+        "noct": {"name":"녹칠","ja":"녹칠","color":"#a9bbfd"},
+        "il": {"name":"일루미네이션 스타즈","ja":"일루미네이션 스타즈","color":"#ffe462"}
+      },
+      "sources": {
+        "유닛 파트 구분 · 샤이니 컬러즈 갤러리": "https://gall.dcinside.com/mgallery/board/view/?id=shinycolors&no=1927058"
+      },
+      "colorSource": "https://gall.dcinside.com/mgallery/board/view/?id=shinycolors&no=1927058",
+      "parts": {
+        "1,14": "fum",
+        "2": "sig",
+        "3": "tra",
+        "4": "hig",
+        "5": {"voices":["no","cut"],"cuts":[["だから","다카라","그래서"]]},
+        "6": {"voices":["son","unknown"],"cuts":[["手を","테오","손을"]]},
+        "11": "no",
+        "12": "cut",
+        "13": {"voices":["son","hig"],"cuts":[["だから","다카라","그렇기에"]]},
+        "15": {"voices":["al","co"],"cuts":[["真新","마아","아주"]]},
+        "16": {"voices":["an","sh","ho","st"],"cuts":[["私で","와타시데","나로"],["境の","사카이","경계"],["色彩","시키사이","빛깔"]]},
+        "17": {"voices":["noct","il"],"cuts":[["真新","마아","아주"]]},
+        "18": "al",
+        "19": {"voices":["sh","co"],"cuts":[["重ねて","카사네테","포개어"]]}
       }
     }
   }

@@ -74,12 +74,17 @@ def compile_parts(songs):
         idol['ink'] = ink_for(idol['color'])
     result = {}
     for song_id, song in songs.items():
-        if song['albumId'] not in units:
+        track = tracks.get(song_id, {})
+        if 'groups' in track:
+            members = track['groups']
+            for group in members.values():
+                group['ink'] = ink_for(group['color'])
+        elif song['albumId'] in units:
+            members = {key: idols[key] for key in units[song['albumId']]}
+        else:
             if song_id in tracks:
                 raise ValueError(f'{song_id}: no matching unit')
             continue
-        members = {key: idols[key] for key in units[song['albumId']]}
-        track = tracks.get(song_id, {})
         lines = [line for stanza in song['stanzas'] for line in stanza['lines']]
         parts = {}
         sources = track.get('sources', {})
@@ -105,7 +110,9 @@ def compile_parts(songs):
                     raise ValueError(f'{song_id}: invalid disputed line {n}')
                 parts[n]['status'] = 'disputed'
         result[song_id] = {'members': members, 'lines': parts, 'sources': sources,
-                           'colorSource': book['colorSource']}
+                           'colorSource': track.get('colorSource', book['colorSource'])}
+        if 'groups' in track:
+            result[song_id]['unitParts'] = True
     print(f"PASS parts: {sum(bool(v['lines']) for v in result.values())}/{len(result)} tracks, "
           f"{sum(len(v['lines']) for v in result.values())} lines with assignments")
     return result
